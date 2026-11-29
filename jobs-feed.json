@@ -1,6 +1,6 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-11-29T07:23:36+00:00",
+  "updatedAt": "2026-11-29T20:29:26+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
@@ -14,30 +14,12 @@
     },
     {
       "organization": "Tax Zone- Bogra (TAXBOG)",
-      "title": "গাড়ি চালক",
-      "openings": "01",
-      "deadline": "2026-12-10T11:00:00.000Z",
-      "url": "https://taxbog.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15415"
-    },
-    {
-      "organization": "Tax Zone- Bogra (TAXBOG)",
       "title": "অফিস সহকারী কাম- কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "10",
       "deadline": "2026-12-10T11:00:00.000Z",
       "url": "https://taxbog.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15414"
-    },
-    {
-      "organization": "Tax Zone- Bogra (TAXBOG)",
-      "title": "সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর",
-      "openings": "10",
-      "deadline": "2026-12-10T11:00:00.000Z",
-      "url": "https://taxbog.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15413"
     },
     {
       "organization": "Tax Zone- Bogra (TAXBOG)",
@@ -58,96 +40,6 @@
       "jobId": "15411"
     },
     {
-      "organization": "কমাড্যান্ট পুলিশ সুপারের কার্যালয় নেত্রকোনা",
-      "title": "ডাটা এন্ট্রি অপারেটর",
-      "openings": "01",
-      "deadline": "2026-12-10T11:00:00.000Z",
-      "url": "https://itcnetrokona.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15396"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৪ ঢাকা",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "09",
-      "deadline": "2026-12-13T11:00:00.000Z",
-      "url": "https://tax14.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15375"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৪ ঢাকা",
-      "title": "অফিস সহায়ক",
-      "openings": "11",
-      "deadline": "2026-12-13T11:00:00.000Z",
-      "url": "https://tax14.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15372"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৫ ঢাকা",
-      "title": "অফিস সহায়ক",
-      "openings": "05",
-      "deadline": "2026-12-14T10:00:00.000Z",
-      "url": "https://tax15.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15383"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৫ ঢাকা",
-      "title": "গাড়ি চালক",
-      "openings": "01",
-      "deadline": "2026-12-14T10:00:00.000Z",
-      "url": "https://tax15.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15382"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৫ ঢাকা",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "05",
-      "deadline": "2026-12-14T10:00:00.000Z",
-      "url": "https://tax15.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15381"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৫ ঢাকা",
-      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
-      "openings": "16",
-      "deadline": "2026-12-14T10:00:00.000Z",
-      "url": "https://tax15.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15380"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৫ ঢাকা",
-      "title": "উচ্চমান সহকারী",
-      "openings": "06",
-      "deadline": "2026-12-14T10:00:00.000Z",
-      "url": "https://tax15.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15379"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৫ ঢাকা",
-      "title": "প্রধান সহকারী",
-      "openings": "08",
-      "deadline": "2026-12-14T10:00:00.000Z",
-      "url": "https://tax15.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15378"
-    },
-    {
-      "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল ১৫ ঢাকা",
-      "title": "কম্পিউটার অপারেটর",
-      "openings": "01",
-      "deadline": "2026-12-14T10:00:00.000Z",
-      "url": "https://tax15.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15377"
-    },
-    {
       "organization": "Dhaka South City Corporation (DSCC)",
       "title": "রেজিস্ট্রেশন সহকারী (জন্ম-মৃত্যু নিবন্ধিকরণ)",
       "openings": "06",
@@ -155,15 +47,6 @@
       "url": "https://dscc.teletalk.com.bd/dscc_2024_2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15391"
-    },
-    {
-      "organization": "DC Office Sirajganj (DCSIRAJGANJ)",
-      "title": "নিরাপত্তা প্রহরী",
-      "openings": "11",
-      "deadline": "2026-12-15T11:00:00.000Z",
-      "url": "https://dcsirajganj.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15404"
     },
     {
       "organization": "DC Office Sirajganj (DCSIRAJGANJ)",
@@ -185,39 +68,12 @@
     },
     {
       "organization": "DC Office Sirajganj (DCSIRAJGANJ)",
-      "title": "পরিচ্ছন্নতাকর্মী",
-      "openings": "04",
-      "deadline": "2026-12-15T11:00:00.000Z",
-      "url": "https://dcsirajganj.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15406"
-    },
-    {
-      "organization": "DC Office Sirajganj (DCSIRAJGANJ)",
       "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "05",
       "deadline": "2026-12-15T11:00:00.000Z",
       "url": "https://dcsirajganj.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15401"
-    },
-    {
-      "organization": "বাংলাদেশ পেট্রোলিয়াম কর্পোরেশন",
-      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "06",
-      "deadline": "2026-12-19T11:00:00.000Z",
-      "url": "https://bpc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15365"
-    },
-    {
-      "organization": "DC Office Rangamati (DCRANGAMATI)",
-      "title": "অফিস সহায়ক",
-      "openings": "06",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://dcrangamati.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15395"
     },
     {
       "organization": "Taxes Zone-10,Dhaka (TAX10)",
@@ -230,15 +86,6 @@
     },
     {
       "organization": "Taxes Zone-10,Dhaka (TAX10)",
-      "title": "সাঁট মুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
-      "openings": "15",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax10.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15387"
-    },
-    {
-      "organization": "Taxes Zone-10,Dhaka (TAX10)",
       "title": "উচ্চমান সহকারী",
       "openings": "05",
       "deadline": "2026-12-21T10:00:00.000Z",
@@ -248,30 +95,12 @@
     },
     {
       "organization": "Taxes Zone-10,Dhaka (TAX10)",
-      "title": "অফিস সহায়ক",
-      "openings": "17",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax10.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15390"
-    },
-    {
-      "organization": "Taxes Zone-10,Dhaka (TAX10)",
       "title": "প্রধান সহকারী",
       "openings": "06",
       "deadline": "2026-12-21T10:00:00.000Z",
       "url": "https://tax10.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15385"
-    },
-    {
-      "organization": "Taxes Zone-10,Dhaka (TAX10)",
-      "title": "ব্যক্তিগত সহকারী",
-      "openings": "02",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax10.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15384"
     },
     {
       "organization": "কর অঞ্চল-২৪ ঢাকা",
@@ -290,15 +119,6 @@
       "url": "https://tax24.teletalk.com.bd/tax24_2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15429"
-    },
-    {
-      "organization": "কর অঞ্চল-২৪ ঢাকা",
-      "title": "সাঁট-মুদ্রাক্ষরিক কাম-কম্পিউটার অপারেটর",
-      "openings": "10",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax24.teletalk.com.bd/tax24_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15428"
     },
     {
       "organization": "কর অঞ্চল-২৪ ঢাকা",
@@ -328,24 +148,6 @@
       "jobId": "15425"
     },
     {
-      "organization": "Bangladesh Competition Commission(CCB)",
-      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "04",
-      "deadline": "2026-12-21T11:00:00.000Z",
-      "url": "https://ccb.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15367"
-    },
-    {
-      "organization": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
-      "title": "পরিচ্ছন্নতাকর্মী",
-      "openings": "02",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15400",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15400"
-    },
-    {
       "organization": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
       "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "05",
@@ -353,87 +155,6 @@
       "url": "https://alljobs.teletalk.com.bd/jobs/government/15397",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15397"
-    },
-    {
-      "organization": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
-      "title": "নিরাপত্তা প্রহরী",
-      "openings": "01",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15399",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15399"
-    },
-    {
-      "organization": "Office of the Divisional Commissioner, Barishal (DIVCOMBSL)",
-      "title": "অফিস সহায়ক",
-      "openings": "03",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15398",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15398"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
-      "title": "লাইন গ্যাং লস্কর",
-      "openings": "13",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://biwtc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15410"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
-      "title": "উপ-নৌ অধীক্ষক",
-      "openings": "01",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://biwtc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15407"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
-      "title": "২য় শ্রেণির মাস্টার",
-      "openings": "16",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://biwtc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15409"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
-      "title": "১ম শ্রেণির মাস্টার",
-      "openings": "03",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://biwtc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15408"
-    },
-    {
-      "organization": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ",
-      "title": "নিরাপত্তা কর্মকর্তা",
-      "openings": "03",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://bepza.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15392"
-    },
-    {
-      "organization": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ",
-      "title": "অফিস সহায়ক",
-      "openings": "129",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://bepza.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15394"
-    },
-    {
-      "organization": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ",
-      "title": "নিরাপত্তা প্রহরী",
-      "openings": "200",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://bepza.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15393"
     },
     {
       "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
@@ -446,42 +167,6 @@
     },
     {
       "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "স্বাস্থ্য সহকারী",
-      "openings": "155",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15423"
-    },
-    {
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "ওয়ার্ড মাষ্টার",
-      "openings": "01",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15421"
-    },
-    {
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "কীটতত্ত্বীয় টেকনিশিয়ান",
-      "openings": "02",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15420"
-    },
-    {
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "কোল্ড চেইন টেকনিশিয়ান",
-      "openings": "01",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15419"
-    },
-    {
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
       "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "04",
       "deadline": "2026-12-25T10:00:00.000Z",
@@ -491,21 +176,417 @@
     },
     {
       "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "পরিসংখ্যানবিদ",
-      "openings": "06",
+      "title": "স্বাস্থ্য সহকারী",
+      "openings": "155",
       "deadline": "2026-12-25T10:00:00.000Z",
       "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15417"
+      "jobId": "15423"
     },
     {
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "স্টোর কিপার",
-      "openings": "02",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (জামালপুর প্রধান ডাকঘর)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15422"
+      "jobId": "15499"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (টাঙ্গাইল প্রধান ডাকঘর)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15498"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (ময়মনসিংহ প্রধান ডাকঘর)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15497"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (আরএমএস ভি-বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15496"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (কিশোরগঞ্জ বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15495"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (টাঙ্গাইল বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15494"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (ময়মনসিংহ বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15493"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "নিরাপত্তা প্রহরী (ঢাকা বিভাগ)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15492"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "রানার (ময়মনসিংহ প্রধান ডাকঘর)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15491"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "রানার (জামালপুর বিভাগ)",
+      "openings": "09",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15490"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "রানার (টাঙ্গাইল বিভাগ)",
+      "openings": "7",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15489"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "রানার (ময়মনসিংহ বিভাগ)",
+      "openings": "20",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15488"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "রানার (ঢাকা বিভাগ)",
+      "openings": "90",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15487",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15487"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পরিচ্ছন্নতা কর্মী (সুইপার) (জামালপুর প্রধান ডাকঘর)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15486"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পরিচ্ছন্নতা কর্মী (সুইপার) (আরএমএস ভি-বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15485"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পরিচ্ছন্নতা কর্মী (সুইপার) (টাঙ্গাইল বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15484"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পরিচ্ছন্নতা কর্মী (সুইপার) (ময়মনসিংহ বিভাগ)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15483"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পরিচ্ছন্নতা কর্মী (সুইপার) (ঢাকা বিভাগ)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15482"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "বাবুর্চি/এটেনডেন্ট",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15481"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহায়ক (জামালপুর প্রধান ডাকঘর)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15480"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহায়ক (জামালপুর বিভাগ)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15477"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "প্যাকার-কাম-মেইল ক্যারিয়ার (কিশোরগঞ্জ প্রধান ডাকঘর)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15474"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "প্যাকার-কাম-মেইল ক্যারিয়ার (জামালপুর বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15473"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "প্যাকার-কাম-মেইল ক্যারিয়ার (ময়মনসিংহ বিভাগ)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15472"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহায়ক (আরএমএস ভি- বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15479"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহায়ক (কিশোরগঞ্জ বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15478"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহায়ক (ঢাকা বিভাগ)",
+      "openings": "03",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15476"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহায়ক (সার্কেল অফিস)",
+      "openings": "04",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15475"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "প্যাকার (সার্কেল অফিস)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15462"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (কিশোরগঞ্জ প্রধান ডাকঘর)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15453"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (কিশোরগঞ্জ বিভাগ)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15452"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (সার্কেল অফিস)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15451"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "মেইল অপারেটর (আরএমএস-ভি বিভাগ)",
+      "openings": "113",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15445"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (কিশোরগঞ্জ প্রধান ডাকঘর)",
+      "openings": "04",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15444"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (জামালপুর প্রধান ডাকঘর)",
+      "openings": "05",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15443"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (টাঙ্গাইল প্রধান ডাকঘর)",
+      "openings": "05",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15442"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (ময়মনসিংহ প্রধান ডাকঘর)",
+      "openings": "12",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15441"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (কিশোরগঞ্জ বিভাগ)",
+      "openings": "08",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15440"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (জামালপুর বিভাগ)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15439"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (টাঙ্গাইল বিভাগ)",
+      "openings": "03",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15438"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (ময়মনসিংহ বিভাগ)",
+      "openings": "15",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15437"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "পোস্টাল অপারেটর (ঢাকা বিভাগ)",
+      "openings": "04",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15436"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "ক্যাশিয়ার (সার্কেল অফিস)",
+      "openings": "01",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15435"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "উচ্চমান সহকারী (সার্কেল অফিস)",
+      "openings": "10",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15434"
+    },
+    {
+      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
+      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর (স্টেনোটাইপিস্ট) (সার্কেল অফিস)",
+      "openings": "02",
+      "deadline": "2026-12-30T11:00:00.000Z",
+      "url": "https://pmgcc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15431"
     }
   ]
 }
