@@ -1,53 +1,8 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-11-30T08:16:39+00:00",
+  "updatedAt": "2026-12-01T01:58:44+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
-    {
-      "organization": "Tax Zone- Bogra (TAXBOG)",
-      "title": "অফিস সহকারী কাম- কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "10",
-      "deadline": "2026-12-10T11:00:00.000Z",
-      "url": "https://taxbog.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15414"
-    },
-    {
-      "organization": "Tax Zone- Bogra (TAXBOG)",
-      "title": "উচ্চমান সহকারী",
-      "openings": "04",
-      "deadline": "2026-12-10T11:00:00.000Z",
-      "url": "https://taxbog.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15412"
-    },
-    {
-      "organization": "Tax Zone- Bogra (TAXBOG)",
-      "title": "প্রধান সহকারী",
-      "openings": "08",
-      "deadline": "2026-12-10T11:00:00.000Z",
-      "url": "https://taxbog.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15411"
-    },
-    {
-      "organization": "DC Office Sirajganj (DCSIRAJGANJ)",
-      "title": "হিসাব সহকারী",
-      "openings": "01",
-      "deadline": "2026-12-15T11:00:00.000Z",
-      "url": "https://dcsirajganj.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15402"
-    },
-    {
-      "organization": "DC Office Sirajganj (DCSIRAJGANJ)",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "05",
-      "deadline": "2026-12-15T11:00:00.000Z",
-      "url": "https://dcsirajganj.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15401"
-    },
     {
       "organization": "Ministry of Social Welfare (MSW)",
       "title": "অফিস সহায়ক",
@@ -85,33 +40,6 @@
       "jobId": "15505"
     },
     {
-      "organization": "Ministry of Social Welfare (MSW)",
-      "title": "ক্যাশিয়ার",
-      "openings": "01",
-      "deadline": "2026-12-20T11:00:00.000Z",
-      "url": "https://msw.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15504"
-    },
-    {
-      "organization": "Ministry of Social Welfare (MSW)",
-      "title": "কম্পিউটার অপারেটর",
-      "openings": "02",
-      "deadline": "2026-12-20T11:00:00.000Z",
-      "url": "https://msw.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15503"
-    },
-    {
-      "organization": "Ministry of Social Welfare (MSW)",
-      "title": "সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর",
-      "openings": "04",
-      "deadline": "2026-12-20T11:00:00.000Z",
-      "url": "https://msw.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15502"
-    },
-    {
       "organization": "Taxes Zone-9, Dhaka (TAX9)",
       "title": "অফিস সহায়ক",
       "openings": "03",
@@ -119,15 +47,6 @@
       "url": "https://tax9.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15501"
-    },
-    {
-      "organization": "Taxes Zone-9, Dhaka (TAX9)",
-      "title": "প্রধান সহকারী",
-      "openings": "08",
-      "deadline": "2026-12-20T11:00:00.000Z",
-      "url": "https://tax9.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15500"
     },
     {
       "organization": "কর কমিশনারের কার্যালয় কর অঞ্চল খুলনা",
@@ -175,175 +94,292 @@
       "jobId": "15509"
     },
     {
-      "organization": "কর অঞ্চল-২৪ ঢাকা",
+      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
       "title": "অফিস সহায়ক",
-      "openings": "10",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax24.teletalk.com.bd/tax24_2026/",
+      "openings": "05",
+      "deadline": "2026-12-21T11:00:00.000Z",
+      "url": "https://dgi.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15430"
+      "jobId": "15582"
     },
     {
-      "organization": "কর অঞ্চল-২৪ ঢাকা",
+      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
+      "title": "গাড়ি চালক",
+      "openings": "02",
+      "deadline": "2026-12-21T11:00:00.000Z",
+      "url": "https://dgi.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15581"
+    },
+    {
+      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
       "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "14",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax24.teletalk.com.bd/tax24_2026/",
+      "openings": "01",
+      "deadline": "2026-12-21T11:00:00.000Z",
+      "url": "https://dgi.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15429"
+      "jobId": "15580"
     },
     {
-      "organization": "কর অঞ্চল-২৪ ঢাকা",
+      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
+      "title": "সাঁট মুদ্রাক্ষরিক কাম-কম্পিউটার অপারেটর",
+      "openings": "08",
+      "deadline": "2026-12-21T11:00:00.000Z",
+      "url": "https://dgi.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15579"
+    },
+    {
+      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
       "title": "উচ্চমান সহকারী",
-      "openings": "13",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax24.teletalk.com.bd/tax24_2026/",
+      "openings": "01",
+      "deadline": "2026-12-21T11:00:00.000Z",
+      "url": "https://dgi.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15427"
+      "jobId": "15578"
     },
     {
-      "organization": "কর অঞ্চল-২৪ ঢাকা",
-      "title": "প্রধান সহকারী",
-      "openings": "10",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax24.teletalk.com.bd/tax24_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15426"
-    },
-    {
-      "organization": "কর অঞ্চল-২৪ ঢাকা",
+      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
       "title": "ব্যক্তিগত সহকারী",
       "openings": "02",
-      "deadline": "2026-12-21T10:00:00.000Z",
-      "url": "https://tax24.teletalk.com.bd/tax24_2026/",
+      "deadline": "2026-12-21T11:00:00.000Z",
+      "url": "https://dgi.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15425"
+      "jobId": "15577"
     },
     {
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "স্বাস্থ্য সহকারী",
-      "openings": "155",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15423"
-    },
-    {
-      "organization": "Civil Surgeon Office, Sylhet (CSSYLHET)",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "04",
-      "deadline": "2026-12-25T10:00:00.000Z",
-      "url": "https://cssylhet.teletalk.com.bd/cssylhet2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15418"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (জামালপুর প্রধান ডাকঘর)",
-      "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15499"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (টাঙ্গাইল প্রধান ডাকঘর)",
-      "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15498"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (ময়মনসিংহ প্রধান ডাকঘর)",
+      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
+      "title": "সাঁটলিপিকার কাম-কম্পিউটার অপারেটর",
       "openings": "02",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-21T11:00:00.000Z",
+      "url": "https://dgi.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15497"
+      "jobId": "15576"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (আরএমএস ভি-বিভাগ)",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "প্রাথমিক বিদ্যালয়: সহকারী শিক্ষক (ইংরেজি)",
       "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15496"
+      "jobId": "15575"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (কিশোরগঞ্জ বিভাগ)",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক-বিজ্ঞান (পদার্থ বিজ্ঞান)",
       "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15495"
+      "jobId": "15574"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (টাঙ্গাইল বিভাগ)",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "প্রাথমিক বিদ্যালয়: সহকারী শিক্ষক (চারু ও কারু কলা)",
       "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15494"
+      "jobId": "15573"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (ময়মনসিংহ বিভাগ)",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
       "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15493"
+      "jobId": "15572"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "নিরাপত্তা প্রহরী (ঢাকা বিভাগ)",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "প্রাথমিক বিদ্যালয়: সহকারী শিক্ষক (বিজ্ঞান)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15571"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "প্রাথমিক বিদ্যালয়: সহকারী শিক্ষক (গণিত)",
       "openings": "02",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15492"
+      "jobId": "15570"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "রানার (ময়মনসিংহ প্রধান ডাকঘর)",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "প্রাথমিক বিদ্যালয়: সহকারী শিক্ষক (ইংরেজি)",
       "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15491"
+      "jobId": "15569"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "রানার (জামালপুর বিভাগ)",
-      "openings": "09",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "ক্যাশিয়ার",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15490"
+      "jobId": "15568"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "রানার (টাঙ্গাইল বিভাগ)",
-      "openings": "7",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক (আইসিটি",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15489"
+      "jobId": "15567"
     },
     {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "রানার (ময়মনসিংহ বিভাগ)",
-      "openings": "20",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক-বিজ্ঞান (পদার্থ বিজ্ঞান)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15488"
+      "jobId": "15566"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক (বাংলা)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15565"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অধ্যক্ষ (মাধ্যমিক বিদ্যালয়)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15564"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "প্রাথমিক বিদ্যালয়:সহকারী শিক্ষক (ইংরেজি)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15563"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক-বিজ্ঞান (পদার্থ বিজ্ঞান)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15562"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক (গণিত)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15561"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক (ইংরেজি)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15560"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15559"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "প্রাথমিক বিদ্যালয়: সহকারী শিক্ষক (সাধারণ)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15558"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক-বিজ্ঞান (পদার্থ বিজ্ঞান)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15552"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অধ্যক্ষ (কলেজ)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15542"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15540"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15529"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অধ্যক্ষ (নিম্ন মাধ্যমিক বিদ্যালয়)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15516"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15515"
+    },
+    {
+      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
+      "title": "মাধ্যমিক বিদ্যালয়: সহকারী শিক্ষক (ব্যবসায় শিক্ষা)",
+      "openings": "01",
+      "deadline": "2026-12-24T11:00:00.000Z",
+      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15557"
     },
     {
       "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
@@ -407,78 +443,6 @@
       "url": "https://pmgcc.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15462"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (কিশোরগঞ্জ প্রধান ডাকঘর)",
-      "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15453"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "রানার (ঢাকা বিভাগ)",
-      "openings": "90",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15487",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15487"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "পরিচ্ছন্নতা কর্মী (সুইপার) (জামালপুর প্রধান ডাকঘর)",
-      "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15486"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (কিশোরগঞ্জ বিভাগ)",
-      "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15452"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (সার্কেল অফিস)",
-      "openings": "02",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15451"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "ক্যাশিয়ার (সার্কেল অফিস)",
-      "openings": "01",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15435"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "উচ্চমান সহকারী (সার্কেল অফিস)",
-      "openings": "10",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15434"
-    },
-    {
-      "organization": "বাংলাদেশ ডাক বিভাগ পোস্টমাস্টার জেনারেল এর কার্যালয়",
-      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর (স্টেনোটাইপিস্ট) (সার্কেল অফিস)",
-      "openings": "02",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://pmgcc.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15431"
     }
   ]
 }
