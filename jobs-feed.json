@@ -1,6 +1,6 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-08T01:58:08+00:00",
+  "updatedAt": "2026-12-08T18:20:18+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
@@ -50,48 +50,12 @@
     },
     {
       "organization": "জেলা প্রশাসকের কার্যালয় চট্টগ্রাম",
-      "title": "নাজির কাম ক্যাশিয়ার",
-      "openings": "03",
-      "deadline": "2026-12-15T10:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15598",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15598"
-    },
-    {
-      "organization": "জেলা প্রশাসকের কার্যালয় চট্টগ্রাম",
-      "title": "ড্রাফটম্যান",
-      "openings": "01",
-      "deadline": "2026-12-15T10:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15597",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15597"
-    },
-    {
-      "organization": "জেলা প্রশাসকের কার্যালয় চট্টগ্রাম",
       "title": "অফিস সহায়ক",
       "openings": "57",
       "deadline": "2026-12-15T10:00:00.000Z",
       "url": "https://alljobs.teletalk.com.bd/jobs/government/15596",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15596"
-    },
-    {
-      "organization": "পল্লী উন্নয়ন একাডেমি (আরডিএ) বগুড়া",
-      "title": "ডকুমেন্টেশন অ্যাসিস্ট্যান্ট",
-      "openings": "01",
-      "deadline": "2026-12-20T11:00:00.000Z",
-      "url": "https://rda.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15586"
-    },
-    {
-      "organization": "পল্লী উন্নয়ন একাডেমি (আরডিএ) বগুড়া",
-      "title": "চিত্রশিল্পী",
-      "openings": "01",
-      "deadline": "2026-12-20T11:00:00.000Z",
-      "url": "https://rda.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15583"
     },
     {
       "organization": "পল্লী উন্নয়ন একাডেমি (আরডিএ) বগুড়া",
@@ -103,15 +67,6 @@
       "jobId": "15593"
     },
     {
-      "organization": "পল্লী উন্নয়ন একাডেমি (আরডিএ) বগুড়া",
-      "title": "সহকারী গুদাম রক্ষক",
-      "openings": "01",
-      "deadline": "2026-12-20T11:00:00.000Z",
-      "url": "https://rda.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15587"
-    },
-    {
       "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
       "title": "অফিস সহায়ক",
       "openings": "05",
@@ -119,24 +74,6 @@
       "url": "https://dgi.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15582"
-    },
-    {
-      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
-      "title": "গাড়ি চালক",
-      "openings": "02",
-      "deadline": "2026-12-21T11:00:00.000Z",
-      "url": "https://dgi.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15581"
-    },
-    {
-      "organization": "মহাপরিচালকের কার্যালয়, কর পরিদর্শন পরিদপ্তর, ঢাকা",
-      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "01",
-      "deadline": "2026-12-21T11:00:00.000Z",
-      "url": "https://dgi.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15580"
     },
     {
       "organization": "Taxes Zone Sylhet(SYLTAX)",
@@ -157,24 +94,6 @@
       "jobId": "15608"
     },
     {
-      "organization": "Taxes Zone Sylhet(SYLTAX)",
-      "title": "উচ্চমান সহকারী",
-      "openings": "01",
-      "deadline": "2026-12-22T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15606",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15606"
-    },
-    {
-      "organization": "Taxes Zone Sylhet(SYLTAX)",
-      "title": "প্রধান সহকারী",
-      "openings": "04",
-      "deadline": "2026-12-22T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15605",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15605"
-    },
-    {
       "organization": "কর অঞ্চল 23 ঢাকা",
       "title": "অফিস সহায়ক",
       "openings": "11",
@@ -191,15 +110,6 @@
       "url": "https://tax23.teletalk.com.bd/tax23_2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15615"
-    },
-    {
-      "organization": "কর অঞ্চল 23 ঢাকা",
-      "title": "সাঁটমুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর",
-      "openings": "09",
-      "deadline": "2026-12-23T11:00:00.000Z",
-      "url": "https://tax23.teletalk.com.bd/tax23_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15614"
     },
     {
       "organization": "কর অঞ্চল 23 ঢাকা",
@@ -293,33 +203,6 @@
     },
     {
       "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "ফটোগ্রাফার",
-      "openings": "02",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15627"
-    },
-    {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "গাড়িচালক",
-      "openings": "12",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15631"
-    },
-    {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "কম্পিউটার টেকনিশিয়ান",
-      "openings": "01",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15626"
-    },
-    {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
       "title": "অ্যাকাউন্ট্যান্ট-কাম-ক্যাশিয়ার",
       "openings": "07",
       "deadline": "2026-12-23T14:00:00.000Z",
@@ -344,6 +227,15 @@
       "url": "https://ndr.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15623"
+    },
+    {
+      "organization": "প্রধানমন্ত্রীর কার্যালয়",
+      "title": "কম্পিউটার টেকনিশিয়ান",
+      "openings": "01",
+      "deadline": "2026-12-23T14:00:00.000Z",
+      "url": "https://ndr.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15626"
     },
     {
       "organization": "প্রধানমন্ত্রীর কার্যালয়",
@@ -373,33 +265,6 @@
       "jobId": "15619"
     },
     {
-      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
-      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
-      "openings": "01",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15572"
-    },
-    {
-      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
-      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
-      "openings": "01",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15559"
-    },
-    {
-      "organization": "বিয়াম ফাউন্ডেশন, ঢাকা",
-      "title": "অফিস সহকারী কাম-কম্পিউটার অপারেটর",
-      "openings": "01",
-      "deadline": "2026-12-24T11:00:00.000Z",
-      "url": "https://biam.teletalk.com.bd/biam2026/index.php",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15540"
-    },
-    {
       "organization": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
       "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "01",
@@ -416,6 +281,60 @@
       "url": "https://sylvat.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15636"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "ক্যাশিয়ার",
+      "openings": "01",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15653"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "ডাটা এন্ট্রি/কন্ট্রোল অপারেটর",
+      "openings": "120",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15652"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
+      "openings": "17",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15651"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর",
+      "openings": "03",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15650"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "হিসাবরক্ষক",
+      "openings": "03",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15649"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "সহকারী পরিদর্শক",
+      "openings": "15",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15648"
     },
     {
       "organization": "DC Office Rajshahi (DCRAJSHAHI)",
@@ -461,6 +380,87 @@
       "url": "https://dcjashore.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15617"
+    },
+    {
+      "organization": "কমাড্যান্ট এডিশনাল ডিআইজির এর কার্যালয় রংপুর",
+      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "01",
+      "deadline": "2027-01-07T11:00:00.000Z",
+      "url": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15655"
+    },
+    {
+      "organization": "কমাড্যান্ট এডিশনাল ডিআইজির এর কার্যালয় রংপুর",
+      "title": "ক্যাশিয়ার",
+      "openings": "01",
+      "deadline": "2027-01-07T11:00:00.000Z",
+      "url": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15654"
+    },
+    {
+      "organization": "Narail Distric (DCNARAIL)",
+      "title": "অফিস সহায়ক",
+      "openings": "27",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15660"
+    },
+    {
+      "organization": "Narail Distric (DCNARAIL)",
+      "title": "মিউটেশন-কাম-সার্টিফিকেট সহকারী",
+      "openings": "03",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15659"
+    },
+    {
+      "organization": "Narail Distric (DCNARAIL)",
+      "title": "ক্রেডিট চেকিং-কাম- সায়রাত সহকারী",
+      "openings": "02",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15658"
+    },
+    {
+      "organization": "Narail Distric (DCNARAIL)",
+      "title": "অফিস সহকারী- কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "02",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15657"
+    },
+    {
+      "organization": "Narail Distric (DCNARAIL)",
+      "title": "নাজির-কাম-ক্যাশিয়ার",
+      "openings": "01",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://dcnarail.teletalk.com.bd/dcnarail202611/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15656"
+    },
+    {
+      "organization": "রেঞ্জ ডিআইজির কার্যালয় চট্টগ্রাম",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "04",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://digctg.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15661"
+    },
+    {
+      "organization": "প্রতিরক্ষা মন্ত্রণালয়",
+      "title": "ধর্মীয় পরামর্শদানকারী কর্মকর্তা",
+      "openings": "136",
+      "deadline": "2027-01-08T17:45:00.000Z",
+      "url": "https://baccp.teletalk.com.bd/baccp202610/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15662"
     },
     {
       "organization": "Feni Distric (DCFENI)",
@@ -509,21 +509,21 @@
     },
     {
       "organization": "Feni Distric (DCFENI)",
-      "title": "নাজির কাম- ক্যাশিয়ার",
-      "openings": "03",
-      "deadline": "2027-01-17T17:45:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15639",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15639"
-    },
-    {
-      "organization": "Feni Distric (DCFENI)",
       "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "04",
       "deadline": "2027-01-17T17:45:00.000Z",
       "url": "https://alljobs.teletalk.com.bd/jobs/government/15638",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15638"
+    },
+    {
+      "organization": "Feni Distric (DCFENI)",
+      "title": "নাজির কাম- ক্যাশিয়ার",
+      "openings": "03",
+      "deadline": "2027-01-17T17:45:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15639",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15639"
     }
   ]
 }
