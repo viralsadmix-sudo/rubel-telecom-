@@ -1,4 +1,4 @@
-const CACHE_NAME = "rubel-telecom-v14";
+const CACHE_NAME = "rubel-telecom-v15";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
