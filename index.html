@@ -787,7 +787,7 @@ footer a{color:#1769e8}
 /* Archer reference recreation — Rubel Telecom + Rumin AI workspace */
 :root{--ref-green:#00f2a2;--ref-cyan:#16dfff;--ref-blue:#147cff;--ref-ink:#eafaff;--ref-muted:#a6bdd7}
 body{background:radial-gradient(ellipse at 50% 0%,#063d35 0,transparent 42%),linear-gradient(145deg,#020b12,#01050d 72%)!important;color:var(--ref-ink)}
-header,#rtAccountPanel,.menu-bar,nav.site-menu{display:none!important}
+header,.menu-bar,nav.site-menu{display:none!important}#rtAccountPanel{display:block!important;max-width:1450px!important;margin:14px auto!important;padding:0 18px!important}#home>.home-hero{display:none!important}
 #rtx-site{position:relative;overflow:hidden;border-bottom:1px solid #00dca65c;background:radial-gradient(circle at 78% 43%,#00f2a21c,transparent 28%),radial-gradient(circle at 18% 80%,#00b9ff12,transparent 35%),linear-gradient(120deg,#031a19,#020d13 65%,#021b19)}
 .rtx-nav{height:68px;max-width:1450px;margin:auto;padding:0 5.2%;display:flex;align-items:center;gap:30px;border-bottom:1px solid #00dca638}
 .rtx-brand{display:flex;align-items:center;gap:12px;margin-right:auto;font-weight:900;font-size:22px;letter-spacing:.4px;color:#f4fffc;text-decoration:none}
@@ -1511,7 +1511,7 @@ if ("serviceWorker" in navigator) {
 (()=> {
  const endpoint='https://starter-function-bs1o.nyc.appwrite.run';
  const log=document.getElementById('rtx-chatlog'),input=document.getElementById('rtx-question'),send=document.getElementById('rtx-send'),state=document.getElementById('rtx-chatstate'),mic=document.getElementById('rtx-mic'),stop=document.getElementById('rtx-stop');
- if(!log||!input||!send)return;
+ if(!log||!input||!send)return; const account=document.getElementById('rtAccountPanel'),dash=document.getElementById('rtx-dashboard');if(account&&dash)dash.after(account);
  const history=[];let busy=false,voiceOn=false,recognition=null;
  function bubble(text,who){const el=document.createElement('div');el.className='rtx-bubble'+(who==='me'?' me':'');const label=document.createElement('small');label.textContent=who==='me'?'আপনি':'Rumin AI';el.append(label,document.createTextNode(text));log.appendChild(el);log.scrollTop=log.scrollHeight;return el}
  async function ask(q,fromVoice=false){q=String(q||'').trim();if(!q||busy)return;busy=true;bubble(q,'me');input.value='';send.disabled=true;state.textContent='Thinking…';const pending=bubble('রুমিন উত্তর তৈরি করছে…','ai');try{const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,history:history.slice(-10)})});let data={};try{data=await res.json()}catch{}if(!res.ok)throw new Error(data.error||'AI সার্ভার ত্রুটি ('+res.status+')');const answer=String(data.answer||data.reply||data.response||'AI থেকে উত্তর পাওয়া যায়নি।');pending.replaceChildren();const l=document.createElement('small');l.textContent='Rumin AI';pending.append(l,document.createTextNode(answer));history.push({role:'user',content:q},{role:'assistant',content:answer});state.textContent='Connected';if(fromVoice||voiceOn)say(answer)}catch(err){pending.replaceChildren();const l=document.createElement('small');l.textContent='Connection issue';pending.append(l,document.createTextNode('Rumin AI সার্ভারে সংযোগ করা যায়নি: '+(err.message||'Network error')));state.textContent='Offline'}finally{busy=false;send.disabled=false;input.focus();if(voiceOn&&!('speechSynthesis'in window))startListening()}}
