@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="bn"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#031b12"><meta name="description" content="Rumin AI — Rubel Telecom-এর বাংলা AI সহকারী। লিখে বা কণ্ঠে কথা বলুন।">
+<link rel="icon" type="image/svg+xml" href="./logo.svg"><link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./rubel-neon.css?v=2">
+<title>Rumin AI — Rubel Telecom</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;min-height:100vh}
+.top{max-width:1180px;margin:auto;padding:16px 20px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #155c43}
+.logo{width:48px;height:48px;border:1px solid #00f0a0;border-radius:15px;display:grid;place-items:center;color:#00f0a0;font-size:25px;box-shadow:0 0 24px #00f0a044}
+.top h1{font-size:21px;margin:0}.top p{margin:2px 0 0;font-size:12px}.online{margin-left:auto;color:#7dffca;font-size:12px;border:1px solid #176a4a;border-radius:99px;padding:6px 10px}
+.layout{max-width:1180px;margin:20px auto;padding:0 18px 30px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(245px,.7fr);gap:16px}
+.panel{border:1px solid #155c43;border-radius:22px;background:linear-gradient(145deg,#071b16,#03110b);overflow:hidden;box-shadow:0 18px 48px #0007}
+.panelhead{padding:17px 19px;border-bottom:1px solid #155c43;font-weight:800;color:#9dffd5}.sub{font-size:12px;color:#a6cbb9;font-weight:400;margin-top:4px}
+.messages{height:390px;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:12px}
+.bubble{max-width:90%;border:1px solid #1b6445;background:#0a291c;padding:12px 14px;border-radius:15px;line-height:1.6;color:#eafff5;white-space:pre-wrap;overflow-wrap:anywhere}
+.bubble.me{align-self:flex-end;background:#075337;border-color:#00b87a}.bubble small{display:block;color:#75e9b7;font-size:11px;margin-bottom:4px}
+.composer{padding:14px;border-top:1px solid #155c43}.composer textarea{width:100%;min-height:65px;resize:vertical}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}.actions .btn{flex:1}
+.btn.alt{background:linear-gradient(135deg,#0b3022,#092116)!important;color:#c9ffe6!important;border:1px solid #28784f!important}
+.voicebox{padding:22px;text-align:center}.orb{width:142px;height:142px;margin:10px auto 18px;border-radius:50%;display:grid;place-items:center;font-size:46px;color:#d9fff0;background:radial-gradient(circle,#0a6946 0 22%,#063722 43%,#03150d 70%);border:1px solid #00e99a;box-shadow:0 0 0 12px #00e99a0d,0 0 0 26px #00e99a08,0 0 38px #00e99a55;animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 18px #00e99a0d,0 0 0 38px #00e99a05,0 0 55px #00e99a88}}
+.voice-status{min-height:44px;color:#a6cbb9;font-size:13px}.voice-btn{width:72px;height:72px;border-radius:50%!important;font-size:27px!important}
+.smallprint{padding:14px;color:#91b8a3;font-size:11px;line-height:1.65}
+@media(max-width:760px){.layout{grid-template-columns:1fr;margin-top:10px;padding:0 11px 24px}.messages{height:330px}.top{padding:12px}.orb{width:120px;height:120px}}
+</style></head><body>
+<header class="top"><div class="logo">R</div><div><h1>Rumin AI</h1><p>Rubel Telecom · আপনার বাংলা AI সহকারী</p></div><span class="online">● Online UI</span></header>
+<main class="layout">
+<section class="panel">
+<div class="panelhead">💬 Rumin-এর সঙ্গে কথা বলুন<div class="sub">বাংলায় লিখুন অথবা পাশে মাইক্রোফোন চালু করে বলুন।</div></div>
+<div class="messages" id="messages" aria-live="polite"><div class="bubble"><small>Rumin AI</small>আসসালামু আলাইকুম! আমি রুমিন। কীভাবে সাহায্য করতে পারি, বস?</div></div>
+<div class="composer"><textarea id="question" rows="2" placeholder="আপনার কথা লিখুন…"></textarea><div class="actions"><button class="btn" id="send" type="button">পাঠান ↗</button><button class="btn alt" id="clear" type="button">চ্যাট পরিষ্কার</button></div></div>
+</section>
+<aside class="panel">
+<div class="panelhead">🎙️ Voice Conversation<div class="sub">কথা বলুন — Rumin উত্তরটি কণ্ঠে পড়ে শোনাবে।</div></div>
+<div class="voicebox"><div class="orb">R</div><button class="btn voice-btn" id="voiceToggle" type="button" aria-label="ভয়েস চালু করুন">🎙️</button><p id="voiceStatus" class="voice-status">মাইক্রোফোন চালু করতে চাপ দিন।</p><button class="btn alt" id="stopVoice" type="button">ভয়েস বন্ধ করুন</button></div>
+<div class="smallprint">ভয়েস মোডে ব্রাউজারের বাংলা Speech Recognition ও Text-to-Speech ব্যবহার হয়। মাইক্রোফোনের অনুমতি লাগবে। এটি এখনো Gemini Live-এর সরাসরি অডিও স্ট্রিম নয়; সেটির জন্য আলাদা নিরাপদ Live API backend সংযোগ বাকি।</div>
+</aside>
+</main>
+<script>
+(function(){
+const ENDPOINT='https://starter-function-bs1o.nyc.appwrite.run';
+const messages=document.getElementById('messages'),question=document.getElementById('question'),send=document.getElementById('send');
+const voiceToggle=document.getElementById('voiceToggle'),stopVoice=document.getElementById('stopVoice'),voiceStatus=document.getElementById('voiceStatus');
+const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+const history=[];let recognition=null,voiceOn=false,busy=false;
+function bubble(text,who){const d=document.createElement('div');d.className='bubble'+(who==='me'?' me':'');const label=document.createElement('small');label.textContent=who==='me'?'আপনি':'Rumin AI';d.append(label,document.createTextNode(text));messages.appendChild(d);messages.scrollTop=messages.scrollHeight;return d}
+function say(text){if(!('speechSynthesis'in window))return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='bn-BD';u.rate=1;u.pitch=1;u.onend=()=>{if(voiceOn&&!busy)setTimeout(startRecognition,450)};window.speechSynthesis.speak(u)}
+function setupRecognition(){if(!SpeechRecognition){voiceStatus.textContent='এই ব্রাউজারে Speech Recognition নেই। Chrome-এ চেষ্টা করুন অথবা লিখে পাঠান।';return false}
+recognition=new SpeechRecognition();recognition.lang='bn-BD';recognition.continuous=false;recognition.interimResults=true;
+let finalText='';
+recognition.onstart=()=>{voiceStatus.textContent='শুনছি… এখন বাংলায় বলুন।'};
+recognition.onresult=(event)=>{let interim='';for(let i=event.resultIndex;i<event.results.length;i++){const t=event.results[i][0].transcript;if(event.results[i].isFinal)finalText+=t;else interim+=t}voiceStatus.textContent=finalText||interim||'শুনছি…'};
+recognition.onerror=(event)=>{voiceStatus.textContent='মাইক্রোফোন সমস্যা: '+event.error+'. অনুমতি ও ব্রাউজার সেটিংস দেখুন।'};
+recognition.onend=()=>{if(!voiceOn||busy)return;const text=finalText.trim();finalText='';if(text){question.value=text;sendQuestion(text,true)}else setTimeout(startRecognition,500)};
+return true}
+function startRecognition(){if(!voiceOn||busy||!recognition)return;try{recognition.start()}catch(e){}}
+async function sendQuestion(q,fromVoice){if(!q||busy)return;busy=true;bubble(q,'me');question.value='';send.disabled=true;send.textContent='উত্তর আসছে…';const pending=bubble('Rumin উত্তর তৈরি করছে…','ai');
+try{const response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,history:history.slice(-10)})});let data={};try{data=await response.json()}catch{}if(!response.ok)throw new Error(data.error||'AI সার্ভার ত্রুটি ('+response.status+')');const answer=String(data.answer||data.reply||'AI থেকে উত্তর পাওয়া যায়নি।');pending.replaceChildren();const l=document.createElement('small');l.textContent='Rumin AI';pending.append(l,document.createTextNode(answer));history.push({role:'user',content:q},{role:'assistant',content:answer});if(fromVoice||voiceOn)say(answer)}catch(e){pending.replaceChildren();const l=document.createElement('small');l.textContent='সংযোগ সমস্যা';pending.append(l,document.createTextNode('Rumin AI সার্ভারে সংযোগ করা যায়নি। '+(e.message||'নেটওয়ার্ক সমস্যা')));if(voiceOn)say('দুঃখিত বস, এখন সার্ভারে সংযোগ করা যাচ্ছে না।')}finally{busy=false;send.disabled=false;send.textContent='পাঠান ↗';if(voiceOn&&!('speechSynthesis'in window))startRecognition()}}
+send.addEventListener('click',()=>sendQuestion(question.value.trim(),false));
+question.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send.click()}});
+document.getElementById('clear').addEventListener('click',()=>{history.length=0;messages.replaceChildren();bubble('নতুন কথোপকথন শুরু হয়েছে।','ai')});
+voiceToggle.addEventListener('click',()=>{if(voiceOn){voiceOn=false;if(recognition)recognition.stop();if('speechSynthesis'in window)window.speechSynthesis.cancel();voiceStatus.textContent='ভয়েস মোড বন্ধ।';voiceToggle.textContent='🎙️';return}if(!recognition&&!setupRecognition())return;voiceOn=true;voiceToggle.textContent='⏹';startRecognition()});
+stopVoice.addEventListener('click',()=>{voiceOn=false;if(recognition)recognition.stop();if('speechSynthesis'in window)window.speechSynthesis.cancel();voiceToggle.textContent='🎙️';voiceStatus.textContent='ভয়েস মোড বন্ধ হয়েছে।'});
+if(!SpeechRecognition){voiceToggle.disabled=true;voiceStatus.textContent='এই ব্রাউজারে voice input নেই; লিখে চ্যাট ব্যবহার করতে পারবেন।'}
+})();
+</script></body></html>
