@@ -78,12 +78,19 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
 @media(max-width:760px){.dash-preview{transform:none;padding:7px;border-radius:14px}.dash-body{grid-template-columns:.75fr 1.35fr .8fr;gap:5px;padding:6px 0}.dash-left,.dash-chat{padding:7px 5px}.task-line{font-size:8px;padding:5px 0}.node-stack{gap:5px}.node-stack span{padding:7px 3px;font-size:11px}.node-stack b{font-size:8px}.brain-core{min-height:90px}.brain-ring{width:46px;height:46px;font-size:29px}.agent-art{height:65px}.live-globe{height:56px;font-size:43px}.dash-top{font-size:8px}.dash-foot{font-size:6px}.chat-bubble{font-size:7px;padding:5px}}
 @media(max-width:420px){.dash-preview{margin:0 -4px;width:calc(100% + 8px)}.dash-body{grid-template-columns:.72fr 1.25fr .78fr;gap:4px}.dash-left,.dash-chat{padding:6px 4px}.dash-left>b,.dash-chat>b{font-size:9px}.task-line{font-size:7px}.node-stack span{font-size:10px}.node-stack b{font-size:7px}.dash-foot{letter-spacing:0}.dash-top small{font-size:7px}}
 
+
+.photo-upload-card{max-width:760px;margin:0 auto;padding:clamp(18px,4vw,30px);border:1px solid #0b987b;border-radius:18px;background:linear-gradient(145deg,#061c19,#07172a);box-shadow:0 0 26px #00d9a322}
+.photo-upload-card form{display:grid;gap:14px}.photo-upload-card label{font-weight:700;color:#a6ffe0}.photo-upload-card input[type=file]{width:100%;padding:14px;border:1px solid #287a91;border-radius:12px;background:#07162b;color:#eafff7}
+.photo-upload-card button{justify-self:start;cursor:pointer}.photo-upload-card button:disabled{opacity:.55;cursor:wait}
+.photo-upload-preview{color:#91cbbb;font-size:13px;overflow-wrap:anywhere}.photo-upload-preview img{display:block;max-width:100%;max-height:260px;margin-top:10px;border-radius:12px;border:1px solid #1b7c70}
+#customerPhotoStatus{min-height:1.4em;margin:0;color:#a8ffdb}
+
 </style>
 </head>
 <body>
 <nav class="topbar" aria-label="প্রধান মেনু">
  <a class="brand" href="./index.html"><span class="brandmark">✦</span> RUMIN AI</a>
- <div class="navlinks"><a href="#home">হোম</a><a href="#about-rumin">ফিচার</a><a href="#downloads">ডাউনলোড</a><a href="#chat-link">চ্যাট</a></div>
+ <div class="navlinks"><a href="#home">হোম</a><a href="#about-rumin">ফিচার</a><a href="#downloads">ডাউনলোড</a><a href="#customer-photo-upload">ছবি জমা</a><a href="#chat-link">চ্যাট</a></div>
  <a class="pill" href="./rumin-ai.html">Get Started →</a>
 </nav>
 <main id="home">
@@ -94,14 +101,27 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
   <h2>Your Personal AI Assistant</h2>
   <p class="tagline">Smarter. Faster. More Powerful.</p>
   <p class="intro">আপনার ব্যক্তিগত AI সহকারী। কথা বলুন, পরিকল্পনা করুন এবং আপনার ডিজিটাল কাজ সহজ করুন—একটি AI, আপনার ফোন ও ওয়েবের জন্য।</p>
-  <div class="hero-actions"><a class="pill" href="./rumin-ai.html">🎙️ Rumin AI-এর সঙ্গে কথা বলুন</a><a class="outline" href="#downloads">⬇️ অ্যাপ ডাউনলোড</a></div>
+  <div class="hero-actions"><a class="pill" href="./rumin-ai.html">🎙️ Rumin AI-এর সঙ্গে কথা বলুন</a><a class="outline" href="#customer-photo-upload">📷 ছবি / ডকুমেন্ট জমা</a></div>
  </div>
  <div class="orbit">
   <div class="dash-preview">
    <div class="dash-top"><span><i></i> RUMIN AI 3.0 · AGENT DASHBOARD</span><small>INTERFACE PREVIEW</small></div>
    <div class="dash-body">
     <aside class="dash-left"><b>Tasks &amp; Notes</b><div class="task-line"><i></i><span>Smart planning</span></div><div class="task-line"><i></i><span>Daily assistance</span></div><div class="task-line"><i></i><span>Task follow-up</span></div><div class="live-globe">◎</div><small>LIVE ACTIVITY</small></aside>
-    <div class="dash-center"><div class="node-stack"><span>▤ <b>Memory</b></span><span>♡ <b>Soul</b></span><span>✣ <b>Skills</b></span><span>⚙ <b>Settings</b></span></div><div class="brain-core"><div class="brain-ring">✦</div><b>RUMIN AI CORE</b><small>Personal AI Agent</small></div><div class="agent-screen"><div class="agent-head">◉ AGENT VIEW <small>Workspace · Analysis · Log</small></div><div class="agent-art"><div class="agent-orb"></div><div class="agent-horizon"></div><span>YOUR AI WORKSPACE</span></div></div></div>
+    <div class="dash-center"><div class="node-stack"><span>▤ <b>Memory</b></span><span>♡ <b>Soul</b></span><span>✣ <b>Skills</b></span><span>⚙ <b>Settings</b></span></div><div class="brain-core"><d
+<section class="section" id="customer-photo-upload">
+ <div class="section-head"><h2>📷 কাস্টমারের ছবি / ডকুমেন্ট জমা</h2><p>এখানে শুধু ছবি বা PDF ফাইল পাঠাতে পারবেন। নাম-ঠিকানার তথ্য পরে যোগ করা হবে।</p></div>
+ <div class="photo-upload-card">
+  <form id="customerPhotoForm">
+   <label for="customerPhotoFile">ছবি বা PDF নির্বাচন করুন (সর্বোচ্চ ১০ MB)</label>
+   <input id="customerPhotoFile" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required>
+   <div id="customerPhotoPreview" class="photo-upload-preview" aria-live="polite"></div>
+   <button class="pill" id="customerPhotoSubmit" type="submit">ছবি / ডকুমেন্ট জমা দিন</button>
+   <p id="customerPhotoStatus" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+iv class="brain-ring">✦</div><b>RUMIN AI CORE</b><small>Personal AI Agent</small></div><div class="agent-screen"><div class="agent-head">◉ AGENT VIEW <small>Workspace · Analysis · Log</small></div><div class="agent-art"><div class="agent-orb"></div><div class="agent-horizon"></div><span>YOUR AI WORKSPACE</span></div></div></div>
     <aside class="dash-chat"><b>▣ Rumin AI Chat</b><div class="chat-bubble user-bubble">বস, কীভাবে সাহায্য করব?</div><div class="chat-bubble ai-bubble">আমি প্রস্তুত আছি। আপনার নির্দেশ দিন।</div><div class="chat-input">Type a command… <span>➤</span></div></aside>
    </div>
    <div class="dash-foot"><span>✦ MEMORY</span><span>⌘ ANDROID AGENT</span><span>◈ SMART AI</span><span>◎ PERSONAL ASSISTANT</span></div>
@@ -131,7 +151,39 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
  </div>
 </section>
 <section class="section" id="chat-link"><div class="section-head"><h2>🎙️ Rumin AI-এর সঙ্গে কথা বলুন</h2><p>চ্যাট ও ভয়েস অভিজ্ঞতা</p></div><div style="padding:22px"><p style="color:#b1cfc2;margin-top:0">Rumin AI খুলে আপনার প্রশ্ন করুন, বাংলায় কথা বলুন এবং উপলব্ধ সহায়তা ব্যবহার করুন।</p><a class="pill" href="./rumin-ai.html">Rumin AI Chat খুলুন →</a></div></section>
-<footer>Rumin AI · Developed by Rubel Telecom</footer></main><script src="https://cdn.jsdelivr.net/npm/appwrite@28.3.0"></script>
+<footer>Rumin AI · Developed by Rubel Telecom</footer></main>
+
+<script src="https://cdn.jsdelivr.net/npm/appwrite@28.3.0"></script>
+<script>
+(()=>{
+ const form=document.getElementById('customerPhotoForm');if(!form)return;
+ const fileInput=document.getElementById('customerPhotoFile'),button=document.getElementById('customerPhotoSubmit'),status=document.getElementById('customerPhotoStatus'),preview=document.getElementById('customerPhotoPreview');
+ fileInput.addEventListener('change',()=>{
+  const file=fileInput.files&&fileInput.files[0];preview.replaceChildren();if(!file)return;
+  const info=document.createElement('span');info.textContent='নির্বাচিত ফাইল: '+file.name+' ('+(file.size/1024/1024).toFixed(2)+' MB)';preview.appendChild(info);
+  if(file.type.startsWith('image/')){const img=document.createElement('img');img.alt='নির্বাচিত ছবির প্রিভিউ';img.src=URL.createObjectURL(file);preview.appendChild(img)}
+ });
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();const file=fileInput.files&&fileInput.files[0];
+  if(!file){status.textContent='আগে একটি ছবি বা PDF নির্বাচন করুন।';return}
+  if(file.size>10*1024*1024){status.textContent='ফাইল ১০ MB-এর বেশি। ছোট ফাইল নির্বাচন করুন।';return}
+  if(!['image/jpeg','image/png','image/webp','application/pdf'].includes(file.type)){status.textContent='শুধু JPG, PNG, WEBP অথবা PDF ফাইল পাঠানো যাবে।';return}
+  button.disabled=true;status.textContent='ফাইল আপলোড হচ্ছে…';
+  try{
+   const A=window.Appwrite;if(!A)throw new Error('Appwrite SDK লোড হয়নি');
+   const client=new A.Client().setEndpoint('https://nyc.cloud.appwrite.io/v1').setProject('6aceec5b0017856576f7');
+   const storage=new A.Storage(client);
+   await storage.createFile({bucketId:'6aceef430035c78dd682',fileId:A.ID.unique(),file});
+   status.textContent='✅ ফাইল সফলভাবে জমা হয়েছে।';status.style.color='#9affd0';form.reset();preview.replaceChildren();
+  }catch(err){
+   const msg=String(err&&err.message?err.message:err);
+   status.textContent='❌ জমা হয়নি: '+(/permission|authorized/i.test(msg)?'Appwrite Storage Bucket-এর Create permission পরীক্ষা করতে হবে।':msg.includes('Failed to fetch')?'ইন্টারনেট বা Appwrite domain permission পরীক্ষা করুন।':msg);
+   status.style.color='#ffb4b4';
+  }finally{button.disabled=false}
+ });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/appwrite@28.3.0"></script>
 <script>
 (async()=>{
  const apk=document.getElementById('apkDownloadLink'),desc=document.getElementById('apkDescription');
