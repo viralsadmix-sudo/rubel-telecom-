@@ -42,6 +42,42 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
 @media(max-width:760px){.topbar{padding:10px 14px;gap:10px}.navlinks{gap:13px}.navlinks a{font-size:12px}.topbar>.pill{font-size:12px;padding:8px 12px}.brand{font-size:16px}.brandmark{width:32px;height:32px}.hero{grid-template-columns:1fr;padding:27px 20px 22px;gap:0}.orbit{min-height:240px}.core{width:160px;height:160px}.star{font-size:68px}.section-head{padding:16px}.upload-layout{grid-template-columns:1fr;padding:16px}.upload-note{order:-1}.capabilities{grid-template-columns:repeat(2,minmax(0,1fr));padding:15px}.downloads{padding:15px;gap:10px}.download-card{padding:15px}}
 @media(max-width:430px){.navlinks{gap:9px}.navlinks a{font-size:11px}.topbar>.pill{padding:7px 9px}.hero h1{font-size:44px}.capabilities,.downloads{grid-template-columns:1fr}.orbit{min-height:220px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+
+/* Archer-style dashboard preview: decorative only, not a live device-control surface */
+.dash-preview{width:100%;max-width:590px;position:relative;z-index:2;padding:10px;border:1px solid #08d8b5;border-radius:19px;background:linear-gradient(145deg,#061a2b,#020b18 60%,#031d19);box-shadow:0 0 35px #00d9a333,0 22px 55px #0009,inset 0 0 25px #0b5b5933;transform:perspective(1000px) rotateY(-5deg)}
+.dash-top{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 9px;border:1px solid #15506b;border-radius:10px;background:#06182a;color:#c7fff0;font-size:10px;letter-spacing:.5px}
+.dash-top i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#00efa4;box-shadow:0 0 9px #00efa4}
+.dash-top small{font-size:8px;color:#73b9b0}
+.dash-body{display:grid;grid-template-columns:.78fr 1.45fr .82fr;gap:8px;padding:9px 0}
+.dash-left,.dash-chat{min-width:0;padding:9px 7px;border:1px solid #164f67;border-radius:11px;background:linear-gradient(160deg,#071c30,#04121f);font-size:10px;color:#d9fff4}
+.dash-left>b,.dash-chat>b{display:block;font-size:11px;color:#a9fce0;margin-bottom:9px}
+.task-line{display:flex;align-items:center;gap:5px;padding:6px 2px;border-bottom:1px solid #16374b;color:#b5d2d5;font-size:9px}
+.task-line i{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#00e6a0;box-shadow:0 0 8px #00e6a0}
+.live-globe{height:72px;margin:11px auto 3px;display:grid;place-items:center;font-size:58px;color:#19cfff;text-shadow:0 0 20px #008cff; background:radial-gradient(circle,#07517a55,transparent 65%);border-radius:50%}
+.dash-left>small{display:block;text-align:center;color:#54c9dc;font-size:8px;letter-spacing:1px}
+.dash-center{min-width:0;display:grid;grid-template-columns:.75fr 1.25fr;gap:7px;align-items:center}
+.node-stack{display:grid;gap:7px}
+.node-stack span{padding:9px 5px;border:1px solid #176b65;border-radius:9px;background:#061e2b;color:#5feaff;font-size:13px;box-shadow:0 0 12px #00bda522}
+.node-stack span:nth-child(2){color:#ff69d4;border-color:#793b83}.node-stack span:nth-child(3){color:#7dffbf;border-color:#207a62}.node-stack span:nth-child(4){color:#b7a0ff;border-color:#51468c}
+.node-stack b{font-size:9px;color:#e3fff6}
+.brain-core{grid-column:2;grid-row:1;min-height:105px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid #146b7a;border-radius:12px;background:radial-gradient(circle,#07516a,#041626 70%);box-shadow:inset 0 0 22px #00d9ff22,0 0 16px #00d9ff22}
+.brain-ring{width:57px;height:57px;display:grid;place-items:center;border:1px solid #16e8ed;border-radius:50%;font-size:36px;color:#56faff;text-shadow:0 0 14px #00dfff;box-shadow:0 0 19px #00dfff55;animation:brainpulse 3s ease-in-out infinite}
+.brain-core>b{font-size:9px;letter-spacing:.7px;color:#a8fff0;margin-top:5px}.brain-core>small{font-size:8px;color:#7faebc}
+@keyframes brainpulse{50%{box-shadow:0 0 30px #00dfff99;transform:scale(1.04)}}
+.agent-screen{grid-column:1/3;border:1px solid #15516d;border-radius:10px;padding:7px;background:#04101e}
+.agent-head{font-size:9px;color:#bfffee}.agent-head small{float:right;color:#6ba7bc;font-size:7px}
+.agent-art{height:86px;margin-top:6px;position:relative;overflow:hidden;border-radius:7px;background:radial-gradient(ellipse at 50% 100%,#05b9b7aa,transparent 35%),linear-gradient(150deg,#071b38,#061a29 60%,#05372e)}
+.agent-orb{position:absolute;width:54px;height:54px;border:1px solid #20efff;border-radius:50%;left:50%;top:5px;transform:translateX(-50%);box-shadow:0 0 24px #00dfff,inset 0 0 17px #00dfff66}
+.agent-horizon{position:absolute;bottom:-25px;left:15%;width:70%;height:55px;border:2px solid #05e8c7;border-radius:50%;box-shadow:0 0 14px #00f4c4}
+.agent-art>span{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:8px;letter-spacing:1.3px;color:#b4fff1}
+.dash-chat{display:flex;flex-direction:column;gap:8px}
+.chat-bubble{padding:7px;border-radius:9px;font-size:8px;line-height:1.5}
+.user-bubble{background:#124d9e;color:white;align-self:flex-end}.ai-bubble{background:#172b42;color:#d6eaff}
+.chat-input{margin-top:auto;border:1px solid #1b5571;border-radius:8px;padding:7px 5px;color:#8daab8;font-size:8px}.chat-input span{float:right;color:#16dfff}
+.dash-foot{display:flex;justify-content:space-around;gap:5px;padding:7px 3px;border-top:1px solid #17495a;color:#75e8d1;font-size:7px;letter-spacing:.5px}
+@media(max-width:760px){.dash-preview{transform:none;padding:7px;border-radius:14px}.dash-body{grid-template-columns:.75fr 1.35fr .8fr;gap:5px;padding:6px 0}.dash-left,.dash-chat{padding:7px 5px}.task-line{font-size:8px;padding:5px 0}.node-stack{gap:5px}.node-stack span{padding:7px 3px;font-size:11px}.node-stack b{font-size:8px}.brain-core{min-height:90px}.brain-ring{width:46px;height:46px;font-size:29px}.agent-art{height:65px}.live-globe{height:56px;font-size:43px}.dash-top{font-size:8px}.dash-foot{font-size:6px}.chat-bubble{font-size:7px;padding:5px}}
+@media(max-width:420px){.dash-preview{margin:0 -4px;width:calc(100% + 8px)}.dash-body{grid-template-columns:.72fr 1.25fr .78fr;gap:4px}.dash-left,.dash-chat{padding:6px 4px}.dash-left>b,.dash-chat>b{font-size:9px}.task-line{font-size:7px}.node-stack span{font-size:10px}.node-stack b{font-size:7px}.dash-foot{letter-spacing:0}.dash-top small{font-size:7px}}
+
 </style>
 </head>
 <body>
@@ -60,7 +96,18 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
   <p class="intro">আপনার ডিজিটাল কাজের সহকারী Rumin AI। কথা বলুন, নির্দেশ দিন এবং নিজের কাজ সহজ করুন—Rubel Telecom-এর এক জায়গার অভিজ্ঞতায়।</p>
   <div class="hero-actions"><a class="pill" href="./rumin-ai.html">🎙️ Rumin AI-এর সঙ্গে কথা বলুন</a><a class="outline" href="#customer-upload">📤 ছবি/ডকুমেন্ট পাঠান</a></div>
  </div>
- <div class="orbit"><div class="core"><div class="star">✦</div><b>RUMIN AI</b></div><div class="orbit-caption">One AI. Your Phone. Your Web.</div></div>
+ <div class="orbit">
+  <div class="dash-preview">
+   <div class="dash-top"><span><i></i> RUMIN AI 3.0 · AGENT DASHBOARD</span><small>INTERFACE PREVIEW</small></div>
+   <div class="dash-body">
+    <aside class="dash-left"><b>Tasks &amp; Notes</b><div class="task-line"><i></i><span>Smart planning</span></div><div class="task-line"><i></i><span>Daily assistance</span></div><div class="task-line"><i></i><span>Task follow-up</span></div><div class="live-globe">◎</div><small>LIVE ACTIVITY</small></aside>
+    <div class="dash-center"><div class="node-stack"><span>▤ <b>Memory</b></span><span>♡ <b>Soul</b></span><span>✣ <b>Skills</b></span><span>⚙ <b>Settings</b></span></div><div class="brain-core"><div class="brain-ring">✦</div><b>RUMIN AI CORE</b><small>Personal AI Agent</small></div><div class="agent-screen"><div class="agent-head">◉ AGENT VIEW <small>Workspace · Analysis · Log</small></div><div class="agent-art"><div class="agent-orb"></div><div class="agent-horizon"></div><span>YOUR AI WORKSPACE</span></div></div></div>
+    <aside class="dash-chat"><b>▣ Rumin AI Chat</b><div class="chat-bubble user-bubble">বস, কীভাবে সাহায্য করব?</div><div class="chat-bubble ai-bubble">আমি প্রস্তুত আছি। আপনার নির্দেশ দিন।</div><div class="chat-input">Type a command… <span>➤</span></div></aside>
+   </div>
+   <div class="dash-foot"><span>✦ MEMORY</span><span>⌘ ANDROID AGENT</span><span>◈ SMART AI</span><span>◎ PERSONAL ASSISTANT</span></div>
+  </div>
+  <div class="orbit-caption">One AI. Your Phone. Your Web.</div>
+ </div>
 </section>
 
 <section class="section" id="customer-upload">
@@ -94,7 +141,7 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
 <section class="section" id="downloads">
  <div class="section-head"><h2>⬇️ Rumin AI ডাউনলোড</h2><p>আপনার ডিভাইস নির্বাচন করুন</p></div>
  <div class="downloads">
-  <article class="download-card"><div class="capicon">📱</div><h3>Android মোবাইল</h3><p id="apkDescription">Rumin AI / Rubel Telecom-এর সর্বশেষ Android APK লিংক লোড হচ্ছে…</p><a class="download-action" id="apkDownloadLink" href="#apk-link-not-set">Android APK ডাউনলোড</a></article>
+  <article class="download-card"><div class="capicon">📱</div><h3>Android মোবাইল</h3><p id="apkDescription">সর্বশেষ প্রকাশিত সংস্করণ: Rumin AI 3.0 · Build 1113</p><a class="download-action" id="apkDownloadLink" href="https://github.com/viralsadmix-sudo/Rumin-AI-3.0./releases/download/v3.0.1113/app-release.apk" target="_blank" rel="noopener">Rumin AI 3.0 · Build 1113 APK ডাউনলোড ↗</a></article>
   <article class="download-card"><div class="capicon">🖥️</div><h3>Windows / PC</h3><p>PC সংস্করণ এখনো প্রকাশ করা হয়নি। প্রস্তুত হলে এখানেই ডাউনলোড লিংক দেওয়া হবে।</p><span class="download-action disabled" aria-disabled="true">শীঘ্রই আসছে</span></article>
  </div>
 </section>
@@ -130,7 +177,7 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
  try{
   const result=await tables.listRows({databaseId:'6acef39300396782af9e',tableId:'6ad1fc8a0021938fb676',queries:[Query.equal('title',['__RT_APK_DOWNLOAD_SETTING__']),Query.limit(1)]});
   const row=(result.rows||[])[0];if(row){const cfg=JSON.parse(row.prompt_text||'{}');if(cfg.url&&/^https:\/\//i.test(cfg.url)){apk.href=cfg.url;apk.target='_blank';apk.rel='noopener';apk.textContent=(cfg.name||'Android APK')+(cfg.version?' · '+cfg.version:'')+' ডাউনলোড করুন ↗';desc.textContent=cfg.version?'সর্বশেষ ভার্সন: '+cfg.version:'অ্যাডমিন প্যানেলে সংরক্ষিত APK লিংক।'}}
- }catch(e){desc.textContent='APK লিংক লোড করা যায়নি। পরে আবার চেষ্টা করুন।'}
+ }catch(e){desc.textContent='অ্যাডমিনের কাস্টম লিংক লোড হয়নি; সর্বশেষ প্রকাশিত APK লিংক চালু আছে।'}
 })();
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
 </script>
