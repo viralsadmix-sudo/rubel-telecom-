@@ -85,12 +85,25 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
 .photo-upload-preview{color:#91cbbb;font-size:13px;overflow-wrap:anywhere}.photo-upload-preview img{display:block;max-width:100%;max-height:260px;margin-top:10px;border-radius:12px;border:1px solid #1b7c70}
 #customerPhotoStatus{min-height:1.4em;margin:0;color:#a8ffdb}
 
+
+.upload-dropdown{max-width:900px;margin:22px auto 0;border:1px solid #087f6d;border-radius:16px;background:linear-gradient(145deg,#061d1a,#07172a);box-shadow:0 0 20px #00d9a31b;overflow:hidden}
+.upload-dropdown>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 20px;color:#a9ffe1;font-weight:800;font-size:clamp(15px,2vw,19px)}
+.upload-dropdown>summary::-webkit-details-marker{display:none}
+.upload-dropdown>summary:after{content:'＋';flex:0 0 auto;width:30px;height:30px;display:grid;place-items:center;border:1px solid #1d997b;border-radius:50%;color:#4fffc0;font-size:20px}
+.upload-dropdown[open]>summary:after{content:'−'}
+.upload-dropdown>summary:hover{background:#0b332b}
+.dropdown-hint{font-size:11px;font-weight:500;color:#82bcae;margin-left:auto}
+.upload-dropdown-content{padding:0 20px 20px;border-top:1px solid #174b41}
+.upload-dropdown-content>p{color:#a9cfc2;font-size:13px;margin:15px 0}
+.upload-dropdown .photo-upload-card{max-width:none;margin:0;padding:16px;background:transparent;box-shadow:none;border-color:#164f46}
+@media(max-width:560px){.upload-dropdown>summary{padding:14px;font-size:14px;flex-wrap:wrap}.dropdown-hint{width:100%;margin-left:0}.upload-dropdown-content{padding:0 12px 14px}}
+
 </style>
 </head>
 <body>
 <nav class="topbar" aria-label="প্রধান মেনু">
  <a class="brand" href="./index.html"><span class="brandmark">✦</span> RUMIN AI</a>
- <div class="navlinks"><a href="#home">হোম</a><a href="#about-rumin">ফিচার</a><a href="#downloads">ডাউনলোড</a><a href="#customer-photo-upload">ছবি জমা</a><a href="#chat-link">চ্যাট</a></div>
+ <div class="navlinks"><a href="#home">হোম</a><a href="#about-rumin">ফিচার</a><a href="#downloads">ডাউনলোড</a><a href="#chat-link">চ্যাট</a></div>
  <a class="pill" href="./rumin-ai.html">Get Started →</a>
 </nav>
 <main id="home">
@@ -101,7 +114,7 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
   <h2>Your Personal AI Assistant</h2>
   <p class="tagline">Smarter. Faster. More Powerful.</p>
   <p class="intro">আপনার ব্যক্তিগত AI সহকারী। কথা বলুন, পরিকল্পনা করুন এবং আপনার ডিজিটাল কাজ সহজ করুন—একটি AI, আপনার ফোন ও ওয়েবের জন্য।</p>
-  <div class="hero-actions"><a class="pill" href="./rumin-ai.html">🎙️ Rumin AI-এর সঙ্গে কথা বলুন</a><a class="outline" href="#customer-photo-upload">📷 ছবি / ডকুমেন্ট জমা</a></div>
+  <div class="hero-actions"><a class="pill" href="./rumin-ai.html">🎙️ Rumin AI-এর সঙ্গে কথা বলুন</a><a class="outline" href="#downloads">⬇️ ডাউনলোড দেখুন</a></div>
  </div>
  <div class="orbit">
   <div class="dash-preview">
@@ -109,27 +122,6 @@ footer{text-align:center;color:#7f9f90;font-size:12px;padding:28px 12px}footer a
    <div class="dash-body">
     <aside class="dash-left"><b>Tasks &amp; Notes</b><div class="task-line"><i></i><span>Smart planning</span></div><div class="task-line"><i></i><span>Daily assistance</span></div><div class="task-line"><i></i><span>Task follow-up</span></div><div class="live-globe">◎</div><small>LIVE ACTIVITY</small></aside>
     <div class="dash-center"><div class="node-stack"><span>▤ <b>Memory</b></span><span>♡ <b>Soul</b></span><span>✣ <b>Skills</b></span><span>⚙ <b>Settings</b></span></div><div class="brain-core"><d
-<section class="section" id="customer-photo-upload">
- <div class="section-head"><h2>📷 কাস্টমারের ছবি / ডকুমেন্ট জমা</h2><p>এখানে শুধু ছবি বা PDF ফাইল পাঠাতে পারবেন। নাম-ঠিকানার তথ্য পরে যোগ করা হবে।</p></div>
- <div class="photo-upload-card">
-  <form id="customerPhotoForm">
-   <label for="customerPhotoFile">ছবি বা PDF নির্বাচন করুন (সর্বোচ্চ ১০ MB)</label>
-   <input id="customerPhotoFile" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required>
-   <div id="customerPhotoPreview" class="photo-upload-preview" aria-live="polite"></div>
-   <button class="pill" id="customerPhotoSubmit" type="submit">ছবি / ডকুমেন্ট জমা দিন</button>
-   <p id="customerPhotoStatus" role="status" aria-live="polite"></p>
-  </form>
- </div>
-</section>
-iv class="brain-ring">✦</div><b>RUMIN AI CORE</b><small>Personal AI Agent</small></div><div class="agent-screen"><div class="agent-head">◉ AGENT VIEW <small>Workspace · Analysis · Log</small></div><div class="agent-art"><div class="agent-orb"></div><div class="agent-horizon"></div><span>YOUR AI WORKSPACE</span></div></div></div>
-    <aside class="dash-chat"><b>▣ Rumin AI Chat</b><div class="chat-bubble user-bubble">বস, কীভাবে সাহায্য করব?</div><div class="chat-bubble ai-bubble">আমি প্রস্তুত আছি। আপনার নির্দেশ দিন।</div><div class="chat-input">Type a command… <span>➤</span></div></aside>
-   </div>
-   <div class="dash-foot"><span>✦ MEMORY</span><span>⌘ ANDROID AGENT</span><span>◈ SMART AI</span><span>◎ PERSONAL ASSISTANT</span></div>
-  </div>
-  <div class="orbit-caption">One AI. Your Phone. Your Web.</div>
- </div>
-</section>
-
 <section class="section" id="about-rumin">
  <div class="section-head"><h2>✦ Rumin AI কী কী করতে পারে?</h2><p>আপনার ব্যক্তিগত AI সহকারী</p></div>
  <div class="capabilities">
@@ -150,6 +142,30 @@ iv class="brain-ring">✦</div><b>RUMIN AI CORE</b><small>Personal AI Agent</sma
   <article class="download-card"><div class="capicon">🖥️</div><h3>Windows / PC</h3><p>PC সংস্করণ এখনো প্রকাশ করা হয়নি। প্রস্তুত হলে এখানেই ডাউনলোড লিংক দেওয়া হবে।</p><span class="download-action disabled" aria-disabled="true">শীঘ্রই আসছে</span></article>
  </div>
 </section>
+ <details class="upload-dropdown" id="customer-photo-upload">
+  <summary>📷 কাস্টমারের ছবি / ডকুমেন্ট জমা দিন <span class="dropdown-hint">চাপ দিলে ফর্ম খুলবে</span></summary>
+  <div class="upload-dropdown-content">
+   <p>শুধু ছবি বা PDF ফাইল নির্বাচন করুন। নাম-ঠিকানার তথ্য পরে যোগ করা হবে।</p>
+   <div class="photo-upload-card">
+  <form id="customerPhotoForm">
+   <label for="customerPhotoFile">ছবি বা PDF নির্বাচন করুন (সর্বোচ্চ ১০ MB)</label>
+   <input id="customerPhotoFile" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" required>
+   <div id="customerPhotoPreview" class="photo-upload-preview" aria-live="polite"></div>
+   <button class="pill" id="customerPhotoSubmit" type="submit">ছবি / ডকুমেন্ট জমা দিন</button>
+   <p id="customerPhotoStatus" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+iv class="brain-ring">✦</div><b>RUMIN AI CORE</b><small>Personal AI Agent</small></div><div class="agent-screen"><div class="agent-head">◉ AGENT VIEW <small>Workspace · Analysis · Log</small></div><div class="agent-art"><div class="agent-orb"></div><div class="agent-horizon"></div><span>YOUR AI WORKSPACE</span></div></div></div>
+    <aside class="dash-chat"><b>▣ Rumin AI Chat</b><div class="chat-bubble user-bubble">বস, কীভাবে সাহায্য করব?</div><div class="chat-bubble ai-bubble">আমি প্রস্তুত আছি। আপনার নির্দেশ দিন।</div><div class="chat-input">Type a command… <span>➤</span></div></aside>
+   </div>
+   <div class="dash-foot"><span>✦ MEMORY</span><span>⌘ ANDROID AGENT</span><span>◈ SMART AI</span><span>◎ PERSONAL ASSISTANT</span></div>
+  </div>
+  <div class="orbit-caption">One AI. Your Phone. Your Web.</div>
+ </div>
+  </div>
+ </details>
+
 <section class="section" id="chat-link"><div class="section-head"><h2>🎙️ Rumin AI-এর সঙ্গে কথা বলুন</h2><p>চ্যাট ও ভয়েস অভিজ্ঞতা</p></div><div style="padding:22px"><p style="color:#b1cfc2;margin-top:0">Rumin AI খুলে আপনার প্রশ্ন করুন, বাংলায় কথা বলুন এবং উপলব্ধ সহায়তা ব্যবহার করুন।</p><a class="pill" href="./rumin-ai.html">Rumin AI Chat খুলুন →</a></div></section>
 <footer>Rumin AI · Developed by Rubel Telecom</footer></main>
 
