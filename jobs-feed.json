@@ -1,6 +1,6 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-12T09:31:12+00:00",
+  "updatedAt": "2026-12-13T04:23:11+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
@@ -425,6 +425,15 @@
       "url": "https://dphe.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15663"
+    },
+    {
+      "organization": "ভূমি মন্ত্রণালয়",
+      "title": "সার্ভেয়ার",
+      "openings": "302",
+      "deadline": "2027-01-12T11:00:00.000Z",
+      "url": "https://minlandir.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15684"
     },
     {
       "organization": "Feni Distric (DCFENI)",
