@@ -1,17 +1,8 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-13T04:23:11+00:00",
+  "updatedAt": "2026-12-13T21:29:43+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
-    {
-      "organization": "কর অঞ্চল 23 ঢাকা",
-      "title": "অফিস সহায়ক",
-      "openings": "11",
-      "deadline": "2026-12-23T11:00:00.000Z",
-      "url": "https://tax23.teletalk.com.bd/tax23_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15616"
-    },
     {
       "organization": "প্রধানমন্ত্রীর কার্যালয়",
       "title": "কম্পিউটার টেকনিশিয়ান",
@@ -185,33 +176,6 @@
     },
     {
       "organization": "Anti-Corruption Commission(ACC)",
-      "title": "ডাটা এন্ট্রি/কন্ট্রোল অপারেটর",
-      "openings": "120",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://acc.teletalk.com.bd/acc_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15652"
-    },
-    {
-      "organization": "Anti-Corruption Commission(ACC)",
-      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
-      "openings": "17",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://acc.teletalk.com.bd/acc_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15651"
-    },
-    {
-      "organization": "Anti-Corruption Commission(ACC)",
-      "title": "সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর",
-      "openings": "03",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://acc.teletalk.com.bd/acc_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15650"
-    },
-    {
-      "organization": "Anti-Corruption Commission(ACC)",
       "title": "ক্যাশিয়ার",
       "openings": "01",
       "deadline": "2026-12-31T11:00:00.000Z",
@@ -245,24 +209,6 @@
       "url": "https://dcrajshahi.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15645"
-    },
-    {
-      "organization": "জেলা প্রশাসকের কার্যালয় যশোর",
-      "title": "[নিরাপত্তা প্রহরী]",
-      "openings": "01",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dcjashore.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15618"
-    },
-    {
-      "organization": "জেলা প্রশাসকের কার্যালয় যশোর",
-      "title": "[অফিস সহায়ক]",
-      "openings": "42",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dcjashore.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15617"
     },
     {
       "organization": "মাদ্রাসা শিক্ষা অধিদপ্তর",
@@ -356,6 +302,15 @@
     },
     {
       "organization": "Narail Distric (DCNARAIL)",
+      "title": "অফিস সহকারী- কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "02",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15657"
+    },
+    {
+      "organization": "Narail Distric (DCNARAIL)",
       "title": "অফিস সহায়ক",
       "openings": "27",
       "deadline": "2027-01-08T11:00:00.000Z",
@@ -374,30 +329,21 @@
     },
     {
       "organization": "Narail Distric (DCNARAIL)",
-      "title": "ক্রেডিট চেকিং-কাম- সায়রাত সহকারী",
-      "openings": "02",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://dcnarail.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15658"
-    },
-    {
-      "organization": "Narail Distric (DCNARAIL)",
-      "title": "অফিস সহকারী- কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "02",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://dcnarail.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15657"
-    },
-    {
-      "organization": "Narail Distric (DCNARAIL)",
       "title": "নাজির-কাম-ক্যাশিয়ার",
       "openings": "01",
       "deadline": "2027-01-08T11:00:00.000Z",
       "url": "https://dcnarail.teletalk.com.bd/dcnarail202611/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15656"
+    },
+    {
+      "organization": "Narail Distric (DCNARAIL)",
+      "title": "ক্রেডিট চেকিং-কাম- সায়রাত সহকারী",
+      "openings": "02",
+      "deadline": "2027-01-08T11:00:00.000Z",
+      "url": "https://dcnarail.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15658"
     },
     {
       "organization": "রেঞ্জ ডিআইজির কার্যালয় চট্টগ্রাম",
@@ -434,6 +380,24 @@
       "url": "https://minlandir.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15684"
+    },
+    {
+      "organization": "Deputy Commissioner Office, Noakhali (DCNOAKHALI)",
+      "title": "অফিস সহকারী- কাম- কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "04",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15688",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15688"
+    },
+    {
+      "organization": "Deputy Commissioner Office, Noakhali (DCNOAKHALI)",
+      "title": "কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15687",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15687"
     },
     {
       "organization": "Feni Distric (DCFENI)",
@@ -488,6 +452,24 @@
       "url": "https://alljobs.teletalk.com.bd/jobs/government/15640",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15640"
+    },
+    {
+      "organization": "পুলিশ সুপারের কার্যালয়, বান্দরবান",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "01",
+      "deadline": "2027-01-18T17:45:00.000Z",
+      "url": "https://spbandarban.teletalk.com.bd/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15686"
+    },
+    {
+      "organization": "পুলিশ সুপারের কার্যালয়, বান্দরবান",
+      "title": "কম্পাউন্ডার",
+      "openings": "01",
+      "deadline": "2027-01-18T17:45:00.000Z",
+      "url": "https://spbandarban.teletalk.com.bd/index.php",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15685"
     }
   ]
 }
