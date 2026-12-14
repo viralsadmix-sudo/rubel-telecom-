@@ -1,385 +1,286 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-13T21:29:43+00:00",
+  "updatedAt": "2026-12-14T13:59:25+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "কম্পিউটার টেকনিশিয়ান",
-      "openings": "01",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15626"
-    },
-    {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "অ্যাকাউন্ট্যান্ট-কাম-ক্যাশিয়ার",
-      "openings": "07",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15625"
-    },
-    {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "অফিস সহায়ক",
-      "openings": "76",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15635"
-    },
-    {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "54",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15630"
-    },
-    {
-      "organization": "প্রধানমন্ত্রীর কার্যালয়",
-      "title": "ফিল্ড অফিসার",
-      "openings": "93",
-      "deadline": "2026-12-23T14:00:00.000Z",
-      "url": "https://ndr.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15622"
-    },
-    {
-      "organization": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "01",
-      "deadline": "2026-12-28T09:00:00.000Z",
-      "url": "https://sylvat.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15637"
-    },
-    {
-      "organization": "কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেট, সিলেট",
-      "title": "কম্পিউটার অপারেটর",
-      "openings": "01",
-      "deadline": "2026-12-28T09:00:00.000Z",
-      "url": "https://sylvat.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15636"
-    },
-    {
-      "organization": "Tax Zone-8 (TAX8)",
+      "organization": "শরীয়তপুর জেলা",
       "title": "অফিস সহায়ক",
-      "openings": "13",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://tax8.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15671"
-    },
-    {
-      "organization": "Tax Zone-8 (TAX8)",
-      "title": "গাড়ি চালক",
-      "openings": "02",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://tax8.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15670"
-    },
-    {
-      "organization": "Tax Zone-8 (TAX8)",
-      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "10",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://tax8.teletalk.com.bd/",
+      "deadline": "2027-01-04T11:00:00.000Z",
+      "url": "https://dcshariatpur.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15669"
+      "jobId": "15699"
     },
     {
-      "organization": "Tax Zone-8 (TAX8)",
-      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
-      "openings": "07",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://tax8.teletalk.com.bd/",
+      "organization": "শরীয়তপুর জেলা",
+      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "03",
+      "deadline": "2027-01-04T11:00:00.000Z",
+      "url": "https://dcshariatpur.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15668"
+      "jobId": "15697"
     },
     {
-      "organization": "Tax Zone-8 (TAX8)",
-      "title": "উচ্চমান সহকারী",
-      "openings": "05",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://tax8.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15667"
-    },
-    {
-      "organization": "Tax Zone-8 (TAX8)",
-      "title": "প্রধান সহকারী",
-      "openings": "08",
-      "deadline": "2026-12-30T11:00:00.000Z",
-      "url": "https://tax8.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15666"
-    },
-    {
-      "organization": "Health Engineering Department (HED)",
-      "title": "অফিস সহায়ক",
-      "openings": "59",
-      "deadline": "2026-12-31T10:00:00.000Z",
-      "url": "https://hed.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15682"
-    },
-    {
-      "organization": "Health Engineering Department (HED)",
-      "title": "গাড়িচালক",
-      "openings": "08",
-      "deadline": "2026-12-31T10:00:00.000Z",
-      "url": "https://hed.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15681"
-    },
-    {
-      "organization": "Health Engineering Department (HED)",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "42",
-      "deadline": "2026-12-31T10:00:00.000Z",
-      "url": "https://hed.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15680"
-    },
-    {
-      "organization": "Health Engineering Department (HED)",
-      "title": "উচ্চমান সহকারী",
+      "organization": "শরীয়তপুর জেলা",
+      "title": "হিসাব সহকারী",
       "openings": "01",
-      "deadline": "2026-12-31T10:00:00.000Z",
-      "url": "https://hed.teletalk.com.bd/",
+      "deadline": "2027-01-04T11:00:00.000Z",
+      "url": "https://dcshariatpur.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15679"
+      "jobId": "15698"
     },
     {
-      "organization": "Health Engineering Department (HED)",
-      "title": "সাঁটলিপিকার-কাম-কম্পিউটার-অপারেটর",
+      "organization": "জেলা প্রশাসকের কার্যালয় কুষ্টিয়া",
+      "title": "বেঞ্চ সহকারী",
       "openings": "01",
-      "deadline": "2026-12-31T10:00:00.000Z",
-      "url": "https://hed.teletalk.com.bd/",
+      "deadline": "2027-01-10T11:00:00.000Z",
+      "url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15678"
+      "jobId": "15707"
     },
     {
-      "organization": "Health Engineering Department (HED)",
+      "organization": "জেলা প্রশাসকের কার্যালয় কুষ্টিয়া",
+      "title": "সার্টিফিকেট সহকারী",
+      "openings": "01",
+      "deadline": "2027-01-10T11:00:00.000Z",
+      "url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15706"
+    },
+    {
+      "organization": "জেলা প্রশাসকের কার্যালয় কুষ্টিয়া",
       "title": "কম্পিউটার অপারেটর",
       "openings": "01",
-      "deadline": "2026-12-31T10:00:00.000Z",
-      "url": "https://hed.teletalk.com.bd/",
+      "deadline": "2027-01-10T11:00:00.000Z",
+      "url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15677"
+      "jobId": "15703"
     },
     {
-      "organization": "Anti-Corruption Commission(ACC)",
-      "title": "ক্যাশিয়ার",
+      "organization": "জেলা প্রশাসকের কার্যালয় কুষ্টিয়া",
+      "title": "লাইব্রেরি সহকারী",
       "openings": "01",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "deadline": "2027-01-10T11:00:00.000Z",
+      "url": "https://dckushtia.teletalk.com.bd/dckushtia2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15653"
+      "jobId": "15704"
     },
     {
-      "organization": "Anti-Corruption Commission(ACC)",
-      "title": "সহকারী পরিদর্শক",
-      "openings": "15",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://acc.teletalk.com.bd/acc_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15648"
-    },
-    {
-      "organization": "DC Office Rajshahi (DCRAJSHAHI)",
-      "title": "অফিস সহায়ক",
+      "organization": "RPCL-NORINCO INTL POWER LIMITED (RNPL)",
+      "title": "সহকারী ব্যবস্থাপক (ইএইচএস)",
       "openings": "01",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dcrajshahi.teletalk.com.bd/",
+      "deadline": "2027-01-13T11:00:00.000Z",
+      "url": "https://rnpl.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15646"
+      "jobId": "15692"
     },
     {
-      "organization": "DC Office Rajshahi (DCRAJSHAHI)",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "07",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dcrajshahi.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15645"
-    },
-    {
-      "organization": "মাদ্রাসা শিক্ষা অধিদপ্তর",
-      "title": "অফিস সহায়ক",
-      "openings": "02",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dme.teletalk.com.bd/dme_2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15676"
-    },
-    {
-      "organization": "মাদ্রাসা শিক্ষা অধিদপ্তর",
-      "title": "গাড়ী চালক",
+      "organization": "RPCL-NORINCO INTL POWER LIMITED (RNPL)",
+      "title": "সহকারী প্রকৌশলী (আইসিটি)",
       "openings": "01",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dme.teletalk.com.bd/dme_2026/",
+      "deadline": "2027-01-13T11:00:00.000Z",
+      "url": "https://rnpl.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15675"
+      "jobId": "15691"
     },
     {
-      "organization": "মাদ্রাসা শিক্ষা অধিদপ্তর",
-      "title": "কম্পিউটার অপারেটর কাম ল্যাব এ্যাসিসটেন্ট",
+      "organization": "RPCL-NORINCO INTL POWER LIMITED (RNPL)",
+      "title": "অফিস সহকারী (আইসিটি)",
       "openings": "01",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dme.teletalk.com.bd/dme_2026/",
+      "deadline": "2027-01-13T11:15:00.000Z",
+      "url": "https://rnpl.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15674"
+      "jobId": "15695"
     },
     {
-      "organization": "মাদ্রাসা শিক্ষা অধিদপ্তর",
-      "title": "উচ্চমান সহকারী",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "ডেসপাচ রাইডার",
       "openings": "01",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dme.teletalk.com.bd/dme_2026/",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15673"
+      "jobId": "15731"
     },
     {
-      "organization": "মাদ্রাসা শিক্ষা অধিদপ্তর",
-      "title": "প্রশাসনিক কর্মকর্তা",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "ক্যাশ সরকার",
       "openings": "01",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://dme.teletalk.com.bd/dme_2026/",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15672"
+      "jobId": "15730"
     },
     {
-      "organization": "DC Office khagrachhari ( DCKC )",
-      "title": "অফিস সহায়ক",
-      "openings": "12",
-      "deadline": "2027-01-02T10:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15683",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15683"
-    },
-    {
-      "organization": "Bangladesh Competition Commission(CCB)",
-      "title": "সহকারী পরিচালক (গবেষণা)",
-      "openings": "01",
-      "deadline": "2027-01-05T11:00:00.000Z",
-      "url": "https://ccb.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15665"
-    },
-    {
-      "organization": "Bangladesh Competition Commission(CCB)",
-      "title": "সহকারী পরিচালক",
-      "openings": "02",
-      "deadline": "2027-01-05T11:00:00.000Z",
-      "url": "https://ccb.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15664"
-    },
-    {
-      "organization": "কমাড্যান্ট এডিশনাল ডিআইজির এর কার্যালয় রংপুর",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "01",
-      "deadline": "2027-01-07T11:00:00.000Z",
-      "url": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15655"
-    },
-    {
-      "organization": "কমাড্যান্ট এডিশনাল ডিআইজির এর কার্যালয় রংপুর",
-      "title": "ক্যাশিয়ার",
-      "openings": "01",
-      "deadline": "2027-01-07T11:00:00.000Z",
-      "url": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15654"
-    },
-    {
-      "organization": "Narail Distric (DCNARAIL)",
-      "title": "অফিস সহকারী- কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "02",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://dcnarail.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15657"
-    },
-    {
-      "organization": "Narail Distric (DCNARAIL)",
-      "title": "অফিস সহায়ক",
-      "openings": "27",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://dcnarail.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15660"
-    },
-    {
-      "organization": "Narail Distric (DCNARAIL)",
-      "title": "মিউটেশন-কাম-সার্টিফিকেট সহকারী",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (ওয়েল্ডিং অ্যান্ড ফেব্রিকেশন)",
       "openings": "03",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://dcnarail.teletalk.com.bd/",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15659"
+      "jobId": "15729"
     },
     {
-      "organization": "Narail Distric (DCNARAIL)",
-      "title": "নাজির-কাম-ক্যাশিয়ার",
-      "openings": "01",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://dcnarail.teletalk.com.bd/dcnarail202611/",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (জেনারেল মেকানিক্স)",
+      "openings": "03",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15656"
+      "jobId": "15728"
     },
     {
-      "organization": "Narail Distric (DCNARAIL)",
-      "title": "ক্রেডিট চেকিং-কাম- সায়রাত সহকারী",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (অটোমোবাইল)",
       "openings": "02",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://dcnarail.teletalk.com.bd/",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15658"
+      "jobId": "15727"
     },
     {
-      "organization": "রেঞ্জ ডিআইজির কার্যালয় চট্টগ্রাম",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "04",
-      "deadline": "2027-01-08T11:00:00.000Z",
-      "url": "https://digctg.teletalk.com.bd/",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (মেশিন টুলস অপারেশন)",
+      "openings": "22",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15661"
+      "jobId": "15722"
     },
     {
-      "organization": "প্রতিরক্ষা মন্ত্রণালয়",
-      "title": "ধর্মীয় পরামর্শদানকারী কর্মকর্তা",
-      "openings": "136",
-      "deadline": "2027-01-08T17:45:00.000Z",
-      "url": "https://baccp.teletalk.com.bd/baccp202610/",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "সহকারী গুদাম রক্ষক",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15662"
+      "jobId": "15721"
     },
     {
-      "organization": "Department of Public Health Engineering (DPHE)",
-      "title": "উচ্চমান সহকারী",
-      "openings": "21",
-      "deadline": "2027-01-12T10:00:00.000Z",
-      "url": "https://dphe.teletalk.com.bd/",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "নিম্নমান সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "06",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15663"
+      "jobId": "15720"
     },
     {
-      "organization": "ভূমি মন্ত্রণালয়",
-      "title": "সার্ভেয়ার",
-      "openings": "302",
-      "deadline": "2027-01-12T11:00:00.000Z",
-      "url": "https://minlandir.teletalk.com.bd/",
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15684"
+      "jobId": "15717"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "এস্টিমেটর",
+      "openings": "03",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15716"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "ক্রয় কর্মকর্তা",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15715"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "নিরাপত্তা পরিদর্শক",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15719"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "এসিস্ট্যান্ট প্রোগ্রামার",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15711"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "সহকারী প্রকৌশলী (আইপিই)",
+      "openings": "02",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15710"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "সহকারী প্রকৌশলী (মেকাট্রনিক্স)",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15709"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "সহকারী প্রকৌশলী (মেকানিক্যাল)",
+      "openings": "02",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15708"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (উড ওয়ার্কিং)",
+      "openings": "02",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15726"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (ইলেক্ট্রনিক্স)",
+      "openings": "03",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15725"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (ইলেক্ট্রিক্যাল)",
+      "openings": "03",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15724"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "জুনিয়র টেকনিশিয়ান (রেফ্রিজারেশন এন্ড এয়ার কন্ডিশনিং)",
+      "openings": "06",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15723"
+    },
+    {
+      "organization": "Bangladesh Industrial Technical Assistance Center (BITAC)",
+      "title": "সাব-এসিস্ট্যান্ট ইঞ্জিনিয়ার (রেফ্রিজারেশন এন্ড এয়ার কন্ডিশনিং)",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://bitac.teletalk.com.bd/bitac2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15714"
     },
     {
       "organization": "Deputy Commissioner Office, Noakhali (DCNOAKHALI)",
@@ -391,85 +292,220 @@
       "jobId": "15688"
     },
     {
-      "organization": "Deputy Commissioner Office, Noakhali (DCNOAKHALI)",
-      "title": "কম্পিউটার অপারেটর",
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (টেকনিক্যাল সার্ভিস)",
       "openings": "01",
       "deadline": "2027-01-14T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15687",
+      "url": "https://erlb.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15687"
+      "jobId": "15751"
     },
     {
-      "organization": "Feni Distric (DCFENI)",
-      "title": "সার্টিফিকেট পেশকার",
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "কোয়ালিটি কন্ট্রোল অফিসার",
       "openings": "01",
-      "deadline": "2027-01-17T17:45:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15641",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15641"
+      "jobId": "15750"
     },
     {
-      "organization": "Feni Distric (DCFENI)",
-      "title": "নাজির কাম- ক্যাশিয়ার",
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "ফায়ার অফিসার",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15749"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (মাইল্ড হাইড্রোক্রাকিং)",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15748"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (কম্পিউটার এন্ড ডাটা প্রসেসিং)",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15747"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "মুভমেন্ট অফিসার",
+      "openings": "02",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15746"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (মেইন্টেন্যান্স)",
       "openings": "03",
-      "deadline": "2027-01-17T17:45:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15639",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15639"
+      "jobId": "15745"
     },
     {
-      "organization": "Feni Distric (DCFENI)",
-      "title": "অফিস সহায়ক",
-      "openings": "10",
-      "deadline": "2027-01-17T17:45:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15643",
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (ইনস্ট্রুমেন্ট)",
+      "openings": "02",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15643"
+      "jobId": "15744"
     },
     {
-      "organization": "Feni Distric (DCFENI)",
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (ইলেকট্রিক্যাল)",
+      "openings": "02",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15743"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (প্রজেক্ট)",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15742"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "অফিসার (কন্সট্রাকশন)",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15741"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "সিকিউরিটি অফিসার",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15740"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "পার্সোনেল অফিসার",
+      "openings": "01",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15739"
+    },
+    {
+      "organization": "Eastern Refinery Limited(ERLB)",
+      "title": "একাউন্টস অফিসার",
+      "openings": "04",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://erlb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15738"
+    },
+    {
+      "organization": "Local Government Engineering Department (LGED)",
+      "title": "সার্ভেয়ার",
+      "openings": "223",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15754",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15754"
+    },
+    {
+      "organization": "Local Government Engineering Department (LGED)",
+      "title": "উচ্চমান সহকারী",
+      "openings": "20",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15753",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15753"
+    },
+    {
+      "organization": "Local Government Engineering Department (LGED)",
+      "title": "হিসাবরক্ষক",
+      "openings": "20",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15752",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15752"
+    },
+    {
+      "organization": "DC Office Chandpur ( DCCHANDPUR )",
       "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
       "openings": "04",
-      "deadline": "2027-01-17T17:45:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15638",
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "url": "https://dcchandpur.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15638"
+      "jobId": "15702"
     },
     {
-      "organization": "Feni Distric (DCFENI)",
-      "title": "সার্টিফিকেট সহকারী",
+      "organization": "তিতাস গ্যাস ট্রান্সমিসন এন্ড ডিস্ট্রিবিউশন পিএলসি",
+      "title": "সহকারী শিক্ষক (বাংলা)",
       "openings": "01",
-      "deadline": "2027-01-17T17:45:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15642",
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "url": "https://tgtdplc.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15642"
+      "jobId": "15736"
     },
     {
-      "organization": "Feni Distric (DCFENI)",
-      "title": "ক্রেডিট চেকিং- কাম সায়রাত সহকারী",
+      "organization": "তিতাস গ্যাস ট্রান্সমিসন এন্ড ডিস্ট্রিবিউশন পিএলসি",
+      "title": "সহকারী শিক্ষক (ইংরেজি)",
       "openings": "01",
-      "deadline": "2027-01-17T17:45:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15640",
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "url": "https://tgtdplc.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15640"
+      "jobId": "15735"
     },
     {
-      "organization": "পুলিশ সুপারের কার্যালয়, বান্দরবান",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
+      "organization": "তিতাস গ্যাস ট্রান্সমিসন এন্ড ডিস্ট্রিবিউশন পিএলসি",
+      "title": "সহকারী শিক্ষক (ব্যবসায় শিক্ষা)",
       "openings": "01",
-      "deadline": "2027-01-18T17:45:00.000Z",
-      "url": "https://spbandarban.teletalk.com.bd/index.php",
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "url": "https://tgtdplc.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15686"
+      "jobId": "15734"
     },
     {
-      "organization": "পুলিশ সুপারের কার্যালয়, বান্দরবান",
-      "title": "কম্পাউন্ডার",
-      "openings": "01",
-      "deadline": "2027-01-18T17:45:00.000Z",
-      "url": "https://spbandarban.teletalk.com.bd/index.php",
+      "organization": "তিতাস গ্যাস ট্রান্সমিসন এন্ড ডিস্ট্রিবিউশন পিএলসি",
+      "title": "সহকারী শিক্ষক (গণিত)",
+      "openings": "02",
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "url": "https://tgtdplc.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15685"
+      "jobId": "15733"
+    },
+    {
+      "organization": "DC Office Lakshmipur (DCLAKSHMIPUR)",
+      "title": "ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা",
+      "openings": "06",
+      "deadline": "2027-01-16T11:00:00.000Z",
+      "url": "https://dclakshmipur.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15732"
+    },
+    {
+      "organization": "বাংলাদেশ পুলিশ রেঞ্জ ডিআইজি কার্যালয় রাজশাহী",
+      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "02",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://digraj.teletalk.com.bd/digraj2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15737"
     }
   ]
 }
