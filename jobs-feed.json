@@ -1,28 +1,538 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-20T04:57:06+00:00",
+  "updatedAt": "2026-12-20T12:10:44+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
-      "organization": "চলমান সরকারি নিয়োগ — Teletalk Alljobs",
-      "title": "",
-      "openings": null,
-      "url": "https://alljobs.teletalk.com.bd/bn/",
-      "source": "https://alljobs.teletalk.com.bd/bn/"
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "অফিস সহায়ক",
+      "openings": "16",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15797"
     },
     {
-      "organization": "আজ শেষ হওয়ার সরকারি চাকরি",
-      "title": "",
-      "openings": null,
-      "url": "https://alljobs.teletalk.com.bd/en/jobs/govt/deadline-today/",
-      "source": "https://alljobs.teletalk.com.bd/bn/"
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "চেইনম্যান",
+      "openings": "49",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15796"
     },
     {
-      "organization": "সরকারি নিয়োগ বিজ্ঞপ্তি ও নোটিশ",
-      "title": "",
-      "openings": null,
-      "url": "https://alljobs.teletalk.com.bd/general-notices",
-      "source": "https://alljobs.teletalk.com.bd/bn/"
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "মেশিনম্যান কাম ক্লিনার",
+      "openings": "01",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15795"
+    },
+    {
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "গাড়িচালক",
+      "openings": "01",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15794"
+    },
+    {
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "21",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15793"
+    },
+    {
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "13",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15792"
+    },
+    {
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "ইলেকট্রিশিয়ান",
+      "openings": "02",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15791"
+    },
+    {
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "জুনিয়র পরিসংখ্যান সহকারী",
+      "openings": "45",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15782"
+    },
+    {
+      "organization": "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "title": "পরিসংখ্যান সহকারী",
+      "openings": "24",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://bbs.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15781"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(গাড়ী চালক)",
+      "openings": "04",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15827",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15827"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(স্বাস্থ্য সহকারী)",
+      "openings": "171",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15826",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15826"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+      "openings": "06",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15824",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15824"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর)",
+      "openings": "01",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15820",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15820"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(কম্পিউটার অপারেটর)",
+      "openings": "03",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15819",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15819"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(স্টোর কিপার)",
+      "openings": "07",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15825",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15825"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(পরিসংখ্যানবিদ)",
+      "openings": "03",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15821",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15821"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(কোল্ড চেইন টেকনিশান)",
+      "openings": "02",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15823",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15823"
+    },
+    {
+      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
+      "title": "(কীটতত্ত্বীয় টেকনিশিয়ান)",
+      "openings": "02",
+      "deadline": "2026-12-31T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15822",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15822"
+    },
+    {
+      "organization": "Sadharan Bima Corporation(SBC)",
+      "title": "এম.এল.এস.এস. (অফিস সহায়ক)",
+      "openings": "65",
+      "deadline": "2027-01-05T11:00:00.000Z",
+      "url": "https://sbc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15778"
+    },
+    {
+      "organization": "Sadharan Bima Corporation(SBC)",
+      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "122",
+      "deadline": "2027-01-05T11:00:00.000Z",
+      "url": "https://sbc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15776"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "পরিচ্ছন্নতাকর্মী",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15818"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "মালী",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15817"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "ফিটারমেট",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15809"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "সেকশন কাটার",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15812"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "অটো ইলেকট্রিশিয়ান",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15805"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "ফটোজিওলজিক টেকনিশিয়ান",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15798"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "অফিস সহায়ক",
+      "openings": "07",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15814"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "04",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15802"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "ভূপদার্থিক সহকারী",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15801"
+    },
+    {
+      "organization": "Geological Survey of Bangladesh (GSB)",
+      "title": "পরীক্ষাগার সহকারী",
+      "openings": "01",
+      "deadline": "2027-01-06T11:00:00.000Z",
+      "url": "https://gsb.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15799"
+    },
+    {
+      "organization": "Ministry of Religious Affairs (MORA)",
+      "title": "অফিস সহায়ক",
+      "openings": "06",
+      "deadline": "2027-01-10T11:00:00.000Z",
+      "url": "https://mora.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15829"
+    },
+    {
+      "organization": "Ministry of Religious Affairs (MORA)",
+      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "04",
+      "deadline": "2027-01-10T11:00:00.000Z",
+      "url": "https://mora.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15828"
+    },
+    {
+      "organization": "Bangladesh Rice Research Institute (BRRI)",
+      "title": "অফিস সহায়ক (এমএলএসএস)",
+      "openings": "03",
+      "deadline": "2027-01-11T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15773",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15773"
+    },
+    {
+      "organization": "Bangladesh Rice Research Institute (BRRI)",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (এলডিএ-কাম-টাইপিষ্ট)",
+      "openings": "04",
+      "deadline": "2027-01-11T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15767",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15767"
+    },
+    {
+      "organization": "Bangladesh Rice Research Institute (BRRI)",
+      "title": "স্টোর অফিসার (অস্থায়ী)",
+      "openings": "02",
+      "deadline": "2027-01-11T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15761",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15761"
+    },
+    {
+      "organization": "Bangladesh Rice Research Institute (BRRI)",
+      "title": "এ্যাসিসটেন্ট একাউন্টস অফিসার",
+      "openings": "01",
+      "deadline": "2027-01-11T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15760",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15760"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "অফিস সহায়ক",
+      "openings": "10",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15831"
+    },
+    {
+      "organization": "Anti-Corruption Commission(ACC)",
+      "title": "কনস্টেবল",
+      "openings": "30",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://acc.teletalk.com.bd/acc_2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15830"
+    },
+    {
+      "organization": "Local Government Engineering Department (LGED)",
+      "title": "উচ্চমান সহকারী",
+      "openings": "20",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15753",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15753"
+    },
+    {
+      "organization": "তিতাস গ্যাস ট্রান্সমিসন এন্ড ডিস্ট্রিবিউশন পিএলসি",
+      "title": "সহকারী শিক্ষক (বাংলা)",
+      "openings": "01",
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "url": "https://tgtdplc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15736"
+    },
+    {
+      "organization": "তিতাস গ্যাস ট্রান্সমিসন এন্ড ডিস্ট্রিবিউশন পিএলসি",
+      "title": "সহকারী শিক্ষক (ইংরেজি)",
+      "openings": "01",
+      "deadline": "2027-01-15T11:00:00.000Z",
+      "url": "https://tgtdplc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15735"
+    },
+    {
+      "organization": "পুলিশ সুপারের কার্যালয় মানিকগঞ্জ",
+      "title": "অফিস সহায়ক",
+      "openings": "01",
+      "deadline": "2027-01-16T11:00:00.000Z",
+      "url": "https://spmanikganj.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15780"
+    },
+    {
+      "organization": "Magura District (DCMAGURA)",
+      "title": "অফিস সহায়ক",
+      "openings": "06",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://dcmagura.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15832"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "অফিস সহায়ক",
+      "openings": "17",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15841"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "সিপাই",
+      "openings": "70",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15840"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "গাড়িচালক",
+      "openings": "05",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15839"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "07",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15838"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
+      "openings": "02",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15837"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "ক্যাশিয়ার",
+      "openings": "01",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15836"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "উচ্চমান সহকারী",
+      "openings": "04",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15835"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15834"
+    },
+    {
+      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
+      "title": "কম্পিউটার অপারেটর",
+      "openings": "01",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://ciid.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15833"
+    },
+    {
+      "organization": "বাংলাদেশ পুলিশ রেঞ্জ ডিআইজি কার্যালয় রাজশাহী",
+      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "02",
+      "deadline": "2027-01-19T11:00:00.000Z",
+      "url": "https://digraj.teletalk.com.bd/digraj2026/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15737"
+    },
+    {
+      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "title": "অফিস সহায়ক",
+      "openings": "04",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://djmu.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15847"
+    },
+    {
+      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "title": "গাড়িচালক",
+      "openings": "02",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://djmu.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15846"
+    },
+    {
+      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "03",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://djmu.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15845"
+    },
+    {
+      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "title": "উচ্চমান সহকারী",
+      "openings": "02",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://djmu.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15844"
+    },
+    {
+      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "title": "কম্পিউটার অপারেটর",
+      "openings": "02",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://djmu.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15843"
+    },
+    {
+      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "title": "সহকারী হিসাবরক্ষণ কর্মকর্তা",
+      "openings": "01",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://djmu.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15842"
     }
   ]
 }
