@@ -1,6 +1,6 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-23T05:58:10+00:00",
+  "updatedAt": "2026-12-23T13:45:09+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
@@ -139,24 +139,6 @@
       "jobId": "15773"
     },
     {
-      "organization": "Bangladesh Rice Research Institute (BRRI)",
-      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক (এলডিএ-কাম-টাইপিষ্ট)",
-      "openings": "04",
-      "deadline": "2027-01-11T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15767",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15767"
-    },
-    {
-      "organization": "Bangladesh Rice Research Institute (BRRI)",
-      "title": "স্টোর অফিসার (অস্থায়ী)",
-      "openings": "02",
-      "deadline": "2027-01-11T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15761",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15761"
-    },
-    {
       "organization": "DC Office SYLHET (DCSYLHET)",
       "title": "হিসাব সহকারী কাম-কম্পিউটার অপারেটর",
       "openings": "05",
@@ -182,6 +164,51 @@
       "url": "https://acc.teletalk.com.bd/acc_2026/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15831"
+    },
+    {
+      "organization": "বন অধিদপ্তর",
+      "title": "অফিস সহায়ক",
+      "openings": "220",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15873"
+    },
+    {
+      "organization": "বন অধিদপ্তর",
+      "title": "অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "94",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15872"
+    },
+    {
+      "organization": "বন অধিদপ্তর",
+      "title": "সার্ভেয়ার",
+      "openings": "08",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15871"
+    },
+    {
+      "organization": "বন অধিদপ্তর",
+      "title": "ড্রাফটসম্যান (নন-ডিপ্লোমাধারী)",
+      "openings": "07",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15870"
+    },
+    {
+      "organization": "বন অধিদপ্তর",
+      "title": "সাঁটমুদ্রাক্ষরিক কাম-কম্পিউটার অপারেটর",
+      "openings": "16",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15869"
     },
     {
       "organization": "পুলিশ সুপারের কার্যালয় মানিকগঞ্জ",
@@ -212,21 +239,12 @@
     },
     {
       "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
-      "title": "সিপাই",
-      "openings": "70",
+      "title": "ক্যাশিয়ার",
+      "openings": "01",
       "deadline": "2027-01-19T11:00:00.000Z",
       "url": "https://ciid.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15840"
-    },
-    {
-      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
-      "title": "গাড়িচালক",
-      "openings": "05",
-      "deadline": "2027-01-19T11:00:00.000Z",
-      "url": "https://ciid.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15839"
+      "jobId": "15836"
     },
     {
       "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
@@ -236,24 +254,6 @@
       "url": "https://ciid.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15838"
-    },
-    {
-      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
-      "title": "সাঁটমুদ্রাক্ষরিক-কাম-কম্পিউটার অপারেটর",
-      "openings": "02",
-      "deadline": "2027-01-19T11:00:00.000Z",
-      "url": "https://ciid.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15837"
-    },
-    {
-      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
-      "title": "ক্যাশিয়ার",
-      "openings": "01",
-      "deadline": "2027-01-19T11:00:00.000Z",
-      "url": "https://ciid.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15836"
     },
     {
       "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
