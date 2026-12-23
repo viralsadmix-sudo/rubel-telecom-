@@ -1,6 +1,6 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-22T23:03:25+00:00",
+  "updatedAt": "2026-12-23T05:58:10+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
@@ -41,12 +41,12 @@
     },
     {
       "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
-      "title": "(গাড়ী চালক)",
-      "openings": "04",
+      "title": "(অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক)",
+      "openings": "06",
       "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15827",
+      "url": "https://alljobs.teletalk.com.bd/jobs/government/15824",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15827"
+      "jobId": "15824"
     },
     {
       "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
@@ -56,15 +56,6 @@
       "url": "https://alljobs.teletalk.com.bd/jobs/government/15826",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15826"
-    },
-    {
-      "organization": "সিভিল সার্জনের কার্যালয়,যশোর",
-      "title": "(অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক)",
-      "openings": "06",
-      "deadline": "2026-12-31T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15824",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15824"
     },
     {
       "organization": "Sadharan Bima Corporation(SBC)",
@@ -166,13 +157,22 @@
       "jobId": "15761"
     },
     {
-      "organization": "Bangladesh Rice Research Institute (BRRI)",
-      "title": "এ্যাসিসটেন্ট একাউন্টস অফিসার",
-      "openings": "01",
-      "deadline": "2027-01-11T11:00:00.000Z",
-      "url": "https://alljobs.teletalk.com.bd/jobs/government/15760",
+      "organization": "DC Office SYLHET (DCSYLHET)",
+      "title": "হিসাব সহকারী কাম-কম্পিউটার অপারেটর",
+      "openings": "05",
+      "deadline": "2027-01-13T11:00:00.000Z",
+      "url": "https://dcsylhet.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15760"
+      "jobId": "15866"
+    },
+    {
+      "organization": "DC Office SYLHET (DCSYLHET)",
+      "title": "ইউনিয়ন পরিষদ প্রশাসনিক কর্মকর্তা",
+      "openings": "16",
+      "deadline": "2027-01-13T11:00:00.000Z",
+      "url": "https://dcsylhet.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15865"
     },
     {
       "organization": "Anti-Corruption Commission(ACC)",
@@ -265,15 +265,6 @@
       "jobId": "15835"
     },
     {
-      "organization": "কাস্টমস গোয়েন্দা ও তদন্ত অধিদপ্তর",
-      "title": "সাঁটলিপিকার-কাম-কম্পিউটার অপারেটর",
-      "openings": "01",
-      "deadline": "2027-01-19T11:00:00.000Z",
-      "url": "https://ciid.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15834"
-    },
-    {
       "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
       "title": "অফিস সহায়ক",
       "openings": "04",
@@ -281,15 +272,6 @@
       "url": "https://djmu.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15847"
-    },
-    {
-      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
-      "title": "গাড়িচালক",
-      "openings": "02",
-      "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://djmu.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15846"
     },
     {
       "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
@@ -479,6 +461,24 @@
       "url": "https://biwta.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15848"
+    },
+    {
+      "organization": "জেলা পরিষদ, নওগাঁ",
+      "title": "অফিস সহায়ক",
+      "openings": "01",
+      "deadline": "2027-02-11T11:00:00.000Z",
+      "url": "https://zpngn.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15868"
+    },
+    {
+      "organization": "জেলা পরিষদ, নওগাঁ",
+      "title": "ডুপ্লিকেটিং মেশিন অপারেটর কাম-দপ্তরী",
+      "openings": "01",
+      "deadline": "2027-02-11T11:00:00.000Z",
+      "url": "https://zpngn.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15867"
     }
   ]
 }
