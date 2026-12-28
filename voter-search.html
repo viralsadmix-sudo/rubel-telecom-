@@ -12,6 +12,11 @@ h1{margin:0;color:#9affd9;font-size:clamp(25px,5vw,36px)}.sub{color:var(--muted)
 input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;background:#06172a;color:#fff;font:inherit;outline:none}input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #13dff022}
 .status{color:#b7e8d1;font-size:14px;margin:12px 0;white-space:pre-wrap}.results{display:grid;gap:10px;margin-top:18px}.item{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px;border:1px solid #176b4e;border-radius:13px;background:#061b14}.name{font-weight:800}.serial{white-space:nowrap;color:#7fffe0;font-weight:800}.empty{color:var(--muted);padding:16px;text-align:center;border:1px dashed #23674f;border-radius:12px}
 .notice{font-size:12px;color:#91b7a6;border-top:1px solid #174b38;margin-top:22px;padding-top:14px}
+.slip{border:1px dashed #6ad6b2;border-radius:14px;padding:13px;margin-top:10px;background:#082b20}
+.slip-head{font-weight:900;color:#9affd9;text-align:center;border-bottom:1px solid #21644c;padding-bottom:6px}
+.slip p{margin:5px 0}.slip .candidate{font-weight:800;color:#fff}.slip .symbol{font-size:18px;color:#7fffe0;font-weight:900}
+.slip button{margin-top:8px;border:0;border-radius:8px;padding:8px 12px;background:#00b982;color:#001b12;font-weight:900}
+@media print{body{background:#fff;color:#111}.top,.sub,#search,#status,.notice,.slip button{display:none!important}main{width:100%;margin:0}.card{box-shadow:none;border:0;background:#fff;color:#111}.results{display:block}.item{display:block;break-inside:avoid;border:1px solid #555;background:#fff;color:#111;margin:0 0 10px}.name,.serial{color:#111}.slip{background:#fff;color:#111;border:1px dashed #333}.slip-head,.slip .candidate,.slip .symbol{color:#111}}
 </style>
 </head>
 <body><main>
@@ -31,12 +36,12 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
  const status=document.getElementById('status'),input=document.getElementById('search'),results=document.getElementById('results');
  const A=window.Appwrite,client=new A.Client().setEndpoint('https://nyc.cloud.appwrite.io/v1').setProject('6aceec5b0017856576f7'),tables=new A.TablesDB(client);
  const DB='6acef39300396782af9e',TABLE='6ad1fc8a0021938fb676',ROW='__RT_VOTER__',ACTIVE='__RT_VOTER_ACTIVE__';
- let voters=[];
+ let voters=[],candidateInfo={candidateName:'',candidateSymbol:''};
  const say=t=>status.textContent=t;
  try{
   const pointer=await tables.listRows({databaseId:DB,tableId:TABLE,queries:[A.Query.equal('title',[ACTIVE]),A.Query.limit(1)]});
   const activeRow=(pointer.rows||[])[0];if(!activeRow)throw new Error('অ্যাডমিন এখনো কোনো ভোটার তালিকা প্রকাশ করেননি।');
-  const active=JSON.parse(activeRow.prompt_content||'{}');
+  const active=JSON.parse(activeRow.prompt_content||'{}');candidateInfo={candidateName:String(active.candidateName||''),candidateSymbol:String(active.candidateSymbol||'')};
   const all=[];for(let offset=0;;offset+=100){const page=await tables.listRows({databaseId:DB,tableId:TABLE,queries:[A.Query.equal('title',[ROW]),A.Query.limit(100),A.Query.offset(offset)]});all.push(...(page.rows||[]));if(!page.rows||page.rows.length<100)break;}
   voters=all.map(r=>{try{return JSON.parse(r.prompt_content||'{}')}catch(e){return null}}).filter(v=>v&&v.importId===active.importId&&v.name&&v.serial);
   say(voters.length?'তালিকা প্রস্তুত। মোট '+voters.length.toLocaleString('bn-BD')+'টি নাম।':'প্রকাশিত তালিকায় কোনো রেকর্ড পাওয়া যায়নি।');
@@ -47,7 +52,7 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
   if(!voters.length){results.innerHTML='<div class="empty">অনুসন্ধানের জন্য তালিকা উপলব্ধ নয়।</div>';return}
   const matches=voters.filter(v=>String(v.name).toLocaleLowerCase('bn-BD').includes(q)).slice(0,100);
   if(!matches.length){results.innerHTML='<div class="empty">মিল পাওয়া যায়নি। বানান যাচাই করে আবার চেষ্টা করুন।</div>';return}
-  for(const v of matches){const row=document.createElement('div');row.className='item';const name=document.createElement('span');name.className='name';name.textContent=v.name;const serial=document.createElement('span');serial.className='serial';serial.textContent='ক্রমিক: '+v.serial;row.append(name,serial);results.append(row)}
+  for(const v of matches){const row=document.createElement('div');row.className='item';const name=document.createElement('div');name.className='name';name.textContent=v.name;const serial=document.createElement('div');serial.className='serial';serial.textContent='ভোটার ক্রমিক নম্বর: '+v.serial;const slip=document.createElement('div');slip.className='slip';const head=document.createElement('div');head.className='slip-head';head.textContent='RUBEL TELECOM — ভোটার স্লিপ';const voter=document.createElement('p');voter.textContent='ভোটারের নাম: '+v.name;const no=document.createElement('p');no.textContent='ভোটার ক্রমিক নম্বর: '+v.serial;const cand=document.createElement('p');cand.className='candidate';cand.textContent='প্রার্থীর নাম: '+(candidateInfo.candidateName||'অ্যাডমিন সেট করেননি');const symbol=document.createElement('p');symbol.className='symbol';symbol.textContent='নির্বাচনী মার্কা: '+(candidateInfo.candidateSymbol||'অ্যাডমিন সেট করেননি');const print=document.createElement('button');print.type='button';print.textContent='স্লিপ প্রিন্ট করুন';print.addEventListener('click',()=>{document.querySelectorAll('.item').forEach(x=>x.style.display='none');row.style.display='block';window.print();document.querySelectorAll('.item').forEach(x=>x.style.display='')});slip.append(head,voter,no,cand,symbol,print);row.append(name,serial,slip);results.append(row)}
   if(matches.length===100)say('প্রথম ১০০টি মিল দেখানো হয়েছে। আরও নির্দিষ্ট নাম লিখুন।');else say('মোট '+matches.length.toLocaleString('bn-BD')+'টি মিল পাওয়া গেছে।');
  }
  input.addEventListener('input',render);
