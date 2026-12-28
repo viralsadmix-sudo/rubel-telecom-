@@ -207,8 +207,12 @@ public class MainActivity extends Activity {
             tile("🌐", "ওয়েবসাইট খুলুন", "সম্পূর্ণ ওয়েবসাইট", BASE_URL + "#home"));
 
         addTileRow(page,
-            tile("🎙️", "সাব্বির ভয়েস", "বাংলায় কথা বলুন", "sabbir://open"),
-            tile("🧭", "সেবা খুঁজুন", "ওয়েবসাইটের সেবা", BASE_URL + "#home"));
+            tile("🗳️", "ভোটার তালিকা", "নাম ও ক্রমিক নম্বর খুঁজুন", BASE_URL + "voter-search.html"),
+            tile("🎙️", "সাব্বির ভয়েস", "বাংলায় কথা বলুন", "sabbir://open"));
+
+        addTileRow(page,
+            tile("🧭", "সেবা খুঁজুন", "ওয়েবসাইটের সেবা", BASE_URL + "#home"),
+            tile("📷", "ছবি / ডকুমেন্ট", "কাস্টমার জমা", BASE_URL + "customer.html"));
 
         LinearLayout footer = new LinearLayout(this);
         footer.setOrientation(LinearLayout.VERTICAL);
