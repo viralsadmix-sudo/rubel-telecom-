@@ -86,7 +86,7 @@ jobs:
           {
             echo "Rubel Telecom bundled Android APK"
             echo "Commit: $GITHUB_SHA"
-            echo "Version: 1.0.3 (versionCode 4)"
+            echo "Version: 1.0.5 (versionCode 6)"
             echo "Build type: debug; not a Play Store release signature"
             echo "Website HTML pages are packaged in the APK assets."
             echo "Appwrite and CDN-backed features still require internet."
