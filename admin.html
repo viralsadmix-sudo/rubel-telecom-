@@ -44,7 +44,7 @@ async function openOwnerDashboard(){
  if(user.$id!==OWNER_ID){
   throw new Error('মালিকের অ্যাকাউন্ট মেলেনি। বর্তমানে লগইন করা Appwrite User ID: '+user.$id+' । নির্ধারিত মালিকের ID: '+OWNER_ID+' । এই ID মিলিয়ে নিতে হবে।');
  }
- login.classList.add('hidden');dash.classList.remove('hidden');promptPanel.classList.remove('hidden');await loadRows();await loadPrompts();await loadApkSetting();
+ login.classList.add('hidden');dash.classList.remove('hidden');voterPanel.classList.remove('hidden');promptPanel.classList.add('hidden');await loadRows();await loadPrompts();await loadApkSetting();voterPanel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 async function loadRows(){
  msg(dashStatus,'কাস্টমারের জমা লোড হচ্ছে…');records.innerHTML='';
