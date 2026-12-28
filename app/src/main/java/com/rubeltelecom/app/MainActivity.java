@@ -16,6 +16,7 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import androidx.webkit.WebViewAssetLoader;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
@@ -24,8 +25,9 @@ import android.widget.TextView;
 import android.widget.FrameLayout;
 
 public class MainActivity extends Activity {
-    private static final String HOME_URL = "https://viralsadmix-sudo.github.io/rubel-telecom-/";
-    private static final String BASE_URL = HOME_URL;
+    private static final String HOME_URL = "https://appassets.androidplatform.net/assets/index.html";
+    private static final String BASE_URL = "https://appassets.androidplatform.net/assets/";
+    private WebViewAssetLoader assetLoader;
     private static final int FILE_CHOOSER_REQUEST = 4102;
 
     private final int navy = Color.rgb(6, 17, 38);
@@ -62,6 +64,9 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(navy);
 
         webView = new WebView(this);
+        assetLoader = new WebViewAssetLoader.Builder()
+            .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
+            .build();
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -75,6 +80,14 @@ public class MainActivity extends Activity {
         webView.setBackgroundColor(navy);
 
         webView.setWebViewClient(new WebViewClient() {
+            @Override
+            public android.webkit.WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+                return assetLoader.shouldInterceptRequest(request.getUrl());
+            }
+            @Override
+            public android.webkit.WebResourceResponse shouldInterceptRequest(WebView view, String url) {
+                return assetLoader.shouldInterceptRequest(Uri.parse(url));
+            }
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 return routeUrl(request.getUrl());
@@ -261,7 +274,7 @@ public class MainActivity extends Activity {
             startActivity(new Intent(this, SabbirVoiceActivity.class));
             return true;
         }
-        if ("https".equalsIgnoreCase(scheme) && "viralsadmix-sudo.github.io".equalsIgnoreCase(uri.getHost())) {
+        if ("https".equalsIgnoreCase(scheme) && "appassets.androidplatform.net".equalsIgnoreCase(uri.getHost())) {
             return false;
         }
         if ("http".equalsIgnoreCase(scheme) || "https".equalsIgnoreCase(scheme)
