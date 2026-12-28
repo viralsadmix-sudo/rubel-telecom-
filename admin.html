@@ -154,10 +154,12 @@ const VOTER_TITLE='__RT_VOTER__',VOTER_ACTIVE='__RT_VOTER_ACTIVE__';let voterDra
 document.getElementById('showVoters').addEventListener('click',()=>{voterPanel.classList.remove('hidden');voterPanel.scrollIntoView({behavior:'smooth'});});
 function voterMsg(t,error=false){voterStatus.textContent=t;voterStatus.style.color=error?'#b42318':'#087a3e';}
 function parseVoterLine(line){
- let m=line.match(/^\s*(\d{1,7})\s*[.):-]?\s+(.{2,100}?)\s*$/);
- if(m)return {serial:m[1],name:m[2].replace(/\s{2,}/g,' ').trim()};
- m=line.match(/^\s*(.{2,100}?)\s{1,}(\d{1,7})\s*$/);
- if(m)return {serial:m[2],name:m[1].replace(/\s{2,}/g,' ').trim()};
+ const digits={'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9'};
+ const normalized=String(line||'').replace(/[০-৯]/g,ch=>digits[ch]).replace(/[\u00a0\t]+/g,' ').replace(/\s+/g,' ').trim();
+ let m=normalized.match(/^(\d{1,7})\s*[.):-]?\s+(.{2,100}?)\s*$/);
+ if(m)return {serial:m[1],name:m[2].trim()};
+ m=normalized.match(/^(.{2,100}?)\s+(\d{1,7})\s*$/);
+ if(m)return {serial:m[2],name:m[1].trim()};
  return null;
 }
 async function extractVoterPdf(file){
@@ -219,4 +221,4 @@ document.getElementById('publishVoters').addEventListener('click',async()=>{
  }catch(err){voterMsg('প্রকাশ সম্পূর্ণ হয়নি: '+niceError(err)+'. নতুন করে চেষ্টা করার আগে তালিকা/অনুমতি যাচাই করুন.',true)}
  finally{btn.disabled=false}
 });
-\n</script></body></html>
+</script></body></html>
