@@ -4,10 +4,16 @@
 *{box-sizing:border-box}body{margin:0;background:#f1f5fa;color:#17243a;font-family:system-ui,-apple-system,"Noto Sans Bengali",Arial,sans-serif;line-height:1.6}header{background:linear-gradient(135deg,#0b1e42,#102b59,#087ca7);color:#fff;text-align:center;padding:25px 15px}header h1{margin:0;font-size:27px}header p{margin:6px 0 0;color:#e6f5ff}main{max-width:900px;margin:18px auto;padding:0 14px 28px}.card{background:#fff;border:1px solid #dbe4ef;border-radius:16px;padding:20px;margin-bottom:14px;box-shadow:0 6px 20px #102b590d}h2{margin:0 0 10px;color:#102b59;font-size:21px}label{display:block;font-weight:750;margin:12px 0 5px}input,button{font:inherit;padding:12px;border:1px solid #cbd6e2;border-radius:10px}input{display:block;width:100%}button{background:#087ca7;color:white;border:0;font-weight:800;cursor:pointer}button:disabled{opacity:.6}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.row button{flex:1}.muted{font-size:14px;color:#526174}.status{white-space:pre-wrap;margin-top:10px}.hidden{display:none!important}#records{display:grid;gap:12px}.record{background:#fbfdff;border:1px solid #dbe4ef;border-radius:13px;padding:14px;overflow-wrap:anywhere}.record h3{margin:0 0 5px;font-size:18px}.record p{margin:5px 0}.record img{display:block;max-width:100%;max-height:380px;object-fit:contain;border-radius:10px;margin:10px 0}.record a{color:#087ca7;font-weight:750}.back{color:#087ca7;font-weight:750;text-decoration:none}footer{text-align:center;color:#526174;font-size:13px;padding:8px 12px 24px}
 </style><link rel="stylesheet" href="./rubel-neon.css?v=2">\n</head><body><header><h1>Rubel Telecom</h1><p>মালিকের অ্যাডমিন প্যানেল</p></header><main>
 <section class="card" id="login"><h2>🔐 মালিকের লগইন</h2><p>আপনার Appwrite অ্যাকাউন্টের ইমেইল ও পাসওয়ার্ড দিয়ে লগইন করুন।</p><form id="loginForm"><label for="email">ইমেইল</label><input id="email" type="email" autocomplete="username" required><label for="password">পাসওয়ার্ড</label><input id="password" type="password" autocomplete="current-password" required><div class="row" style="margin-top:14px"><button id="loginBtn" type="submit">লগইন করুন</button></div></form><div id="loginStatus" class="status" role="status" aria-live="polite"></div><p class="muted">পাসওয়ার্ড এই পেজে সংরক্ষণ করা হয় না।</p></section>
-<section class="card hidden" id="dashboard"><div class="row"><h2 style="flex:1;margin:0">📥 কাস্টমারের জমা</h2><button id="refresh">রিফ্রেশ</button><button id="showPrompts">✨ AI প্রম্পট</button><button id="showMovies">🎬 মুভি লিংক</button><button id="showApk" style="background:#0b7a3e;min-width:180px">📲 APK ডাউনলোড লিংক সেট করুন</button><button id="logout">লগআউট</button></div><div id="dashStatus" class="status" role="status" aria-live="polite"></div><div id="records"></div></section>
-<section class="card hidden" id="apkPanel"><h2>📲 হোম পেজের APK ডাউনলোড লিংক</h2><p class="muted">Google Drive বা অন্য ফাইল হোস্টের শেয়ার লিংক এখানে দিন।</p><form id="apkForm"><label for="apkName">অ্যাপের নাম</label><input id="apkName" maxlength="100" required value="Rubel Telecom APK"><label for="apkVersion">APK ভার্সন</label><input id="apkVersion" maxlength="40" placeholder="যেমন: v1.0.1"><label for="apkUrl">APK ডাউনলোড লিংক</label><input id="apkUrl" type="url" required placeholder="https://drive.google.com/..."><div class="row" style="margin-top:12px"><button type="submit" id="saveApk">ডাউনলোড লিংক সংরক্ষণ</button></div></form><div id="apkStatus" class="status" role="status"></div></section><section class="card hidden" id="moviePanel"><h2>🎬 মুভি/ওয়েবসাইট লিংক পরিচালনা</h2><p class="muted">সর্বোচ্চ ৩টি লিংক যোগ করুন। যোগ, সম্পাদনা ও ডিলিট করা যাবে।</p><form id="movieForm"><input type="hidden" id="movieRowId"><label for="movieName">ওয়েবসাইটের নাম</label><input id="movieName" maxlength="100" required placeholder="যেমন: Movie Website"><label for="movieType">ধরন</label><select id="movieType" required><option value="movie">মুভি</option><option value="webseries">ওয়েব সিরিজ</option><option value="drama">নাটক</option></select><label for="movieUrl">HTTPS লিংক</label><input id="movieUrl" type="url" required placeholder="https://example.com"><div class="row" style="margin-top:12px"><button type="submit" id="saveMovie">লিংক যোগ করুন</button><button type="button" id="cancelMovie">বাতিল</button></div></form><div id="movieStatus" class="status" role="status"></div><div id="movieRecords"></div></section><section class="card hidden" id="promptPanel"><h2>✨ AI প্রম্পট পরিচালনা</h2><p class="muted">এখানে যোগ করা প্রম্পট মূল ওয়েবসাইটের AI ছবি এডিট অংশে দেখাবে।</p><form id="promptForm"><label for="promptTitle">প্রম্পটের নাম</label><input id="promptTitle" maxlength="100" required placeholder="যেমন: ন্যাচারাল HD ছবি"><label for="promptText">AI প্রম্পটের লেখা</label><textarea id="promptText" maxlength="5000" required rows="6" style="width:100%;font:inherit;padding:12px;border:1px solid #cbd6e2;border-radius:10px" placeholder="এখানে সম্পূর্ণ প্রম্পট লিখুন"></textarea><div class="row" style="margin-top:12px"><button type="submit" id="savePrompt">প্রম্পট সংরক্ষণ</button><button type="button" id="cancelPrompt">বাতিল</button></div><input type="hidden" id="promptRowId"></form><div id="promptStatus" class="status" role="status"></div><div id="promptRecords"></div></section>
+<section class="card hidden" id="dashboard"><div class="row"><h2 style="flex:1;margin:0">📥 কাস্টমারের জমা</h2><button id="refresh">রিফ্রেশ</button><button id="showPrompts">✨ AI প্রম্পট</button><button id="showMovies">🎬 মুভি লিংক</button><button id="showApk" style="background:#0b7a3e;min-width:180px">📲 APK ডাউনলোড লিংক সেট করুন</button><button id="showVoters" style="background:#087a67">🗳️ ভোটার তালিকা</button><button id="logout">লগআউট</button></div><div id="dashStatus" class="status" role="status" aria-live="polite"></div><div id="records"></div></section>
+<section class="card hidden" id="voterPanel">
+<h2>🗳️ কেন্দ্রীয় ভোটার তালিকা আপলোড ও যাচাই</h2>
+<p class="muted">একটি PDF আপলোড করুন। টেক্সট-ভিত্তিক PDF থেকে নাম/ক্রমিক নম্বর বের হবে; প্রকাশের আগে প্রতিটি রেকর্ড যাচাই ও সংশোধন করুন। স্ক্যান করা ছবির PDF হলে স্বয়ংক্রিয় পাঠ কাজ নাও করতে পারে।</p>
+<form id="voterForm"><label for="voterPdf">ভোটার তালিকার PDF</label><input id="voterPdf" type="file" accept="application/pdf,.pdf" required><div class="row" style="margin-top:12px"><button id="extractVoters" type="submit">PDF পড়ুন ও যাচাইয়ের তালিকা তৈরি করুন</button></div></form>
+<div id="voterStatus" class="status" role="status" aria-live="polite"></div>
+<div id="voterReview" class="hidden"><p class="muted">নাম ও ক্রমিক নম্বর ভুল থাকলে এখানে সংশোধন করুন। ভুল/ফাঁকা রেকর্ড মুছে দিন।</p><div id="voterRows"></div><div class="row" style="margin-top:14px"><button type="button" id="publishVoters">যাচাই করা তালিকা প্রকাশ করুন</button><button type="button" id="clearVoters" style="background:#667085">বাতিল</button></div></div>
+</section>\n<section class="card hidden" id="apkPanel"><h2>📲 হোম পেজের APK ডাউনলোড লিংক</h2><p class="muted">Google Drive বা অন্য ফাইল হোস্টের শেয়ার লিংক এখানে দিন।</p><form id="apkForm"><label for="apkName">অ্যাপের নাম</label><input id="apkName" maxlength="100" required value="Rubel Telecom APK"><label for="apkVersion">APK ভার্সন</label><input id="apkVersion" maxlength="40" placeholder="যেমন: v1.0.1"><label for="apkUrl">APK ডাউনলোড লিংক</label><input id="apkUrl" type="url" required placeholder="https://drive.google.com/..."><div class="row" style="margin-top:12px"><button type="submit" id="saveApk">ডাউনলোড লিংক সংরক্ষণ</button></div></form><div id="apkStatus" class="status" role="status"></div></section><section class="card hidden" id="moviePanel"><h2>🎬 মুভি/ওয়েবসাইট লিংক পরিচালনা</h2><p class="muted">সর্বোচ্চ ৩টি লিংক যোগ করুন। যোগ, সম্পাদনা ও ডিলিট করা যাবে।</p><form id="movieForm"><input type="hidden" id="movieRowId"><label for="movieName">ওয়েবসাইটের নাম</label><input id="movieName" maxlength="100" required placeholder="যেমন: Movie Website"><label for="movieType">ধরন</label><select id="movieType" required><option value="movie">মুভি</option><option value="webseries">ওয়েব সিরিজ</option><option value="drama">নাটক</option></select><label for="movieUrl">HTTPS লিংক</label><input id="movieUrl" type="url" required placeholder="https://example.com"><div class="row" style="margin-top:12px"><button type="submit" id="saveMovie">লিংক যোগ করুন</button><button type="button" id="cancelMovie">বাতিল</button></div></form><div id="movieStatus" class="status" role="status"></div><div id="movieRecords"></div></section><section class="card hidden" id="promptPanel"><h2>✨ AI প্রম্পট পরিচালনা</h2><p class="muted">এখানে যোগ করা প্রম্পট মূল ওয়েবসাইটের AI ছবি এডিট অংশে দেখাবে।</p><form id="promptForm"><label for="promptTitle">প্রম্পটের নাম</label><input id="promptTitle" maxlength="100" required placeholder="যেমন: ন্যাচারাল HD ছবি"><label for="promptText">AI প্রম্পটের লেখা</label><textarea id="promptText" maxlength="5000" required rows="6" style="width:100%;font:inherit;padding:12px;border:1px solid #cbd6e2;border-radius:10px" placeholder="এখানে সম্পূর্ণ প্রম্পট লিখুন"></textarea><div class="row" style="margin-top:12px"><button type="submit" id="savePrompt">প্রম্পট সংরক্ষণ</button><button type="button" id="cancelPrompt">বাতিল</button></div><input type="hidden" id="promptRowId"></form><div id="promptStatus" class="status" role="status"></div><div id="promptRecords"></div></section>
 <section class="card"><a class="back" href="./index.html">← মূল ওয়েবসাইটে ফিরে যান</a></section></main><footer>© Rubel Telecom — গ্রাহকের তথ্য ব্যক্তিগত রাখুন</footer>
-<script src="https://cdn.jsdelivr.net/npm/appwrite@28.3.0"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>\n<script src="https://cdn.jsdelivr.net/npm/appwrite@28.3.0"></script>
 <script>
 const {Client,Account,Storage,TablesDB,Query,ID}=window.Appwrite;
 const client=new Client().setEndpoint('https://nyc.cloud.appwrite.io/v1').setProject('6aceec5b0017856576f7'),account=new Account(client),storage=new Storage(client),tables=new TablesDB(client);
@@ -142,4 +148,77 @@ loginForm.addEventListener('submit',async e=>{
 document.getElementById('refresh').addEventListener('click',loadRows);
 document.getElementById('logout').addEventListener('click',async()=>{try{await account.deleteSession({sessionId:'current'});}catch(e){}dash.classList.add('hidden');login.classList.remove('hidden');loginForm.reset();records.innerHTML='';msg(loginStatus,'লগআউট হয়েছে।');});
 (async()=>{try{await openOwnerDashboard();}catch(e){if(e&&e.message)msg(loginStatus,'লগইন/সেশন পরীক্ষা: '+niceError(e),true);}})();
+
+const voterPanel=document.getElementById('voterPanel'),voterForm=document.getElementById('voterForm'),voterStatus=document.getElementById('voterStatus'),voterReview=document.getElementById('voterReview'),voterRows=document.getElementById('voterRows');
+const VOTER_TITLE='__RT_VOTER__',VOTER_ACTIVE='__RT_VOTER_ACTIVE__';let voterDraft=[];
+document.getElementById('showVoters').addEventListener('click',()=>{voterPanel.classList.remove('hidden');voterPanel.scrollIntoView({behavior:'smooth'});});
+function voterMsg(t,error=false){voterStatus.textContent=t;voterStatus.style.color=error?'#b42318':'#087a3e';}
+function parseVoterLine(line){
+ const digits={'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9'};
+ const normalized=String(line||'').replace(/[০-৯]/g,ch=>digits[ch]).replace(/[\u00a0\t]+/g,' ').replace(/\s+/g,' ').trim();
+ let m=normalized.match(/^(\d{1,7})\s*[.):-]?\s+(.{2,100}?)\s*$/);
+ if(m)return {serial:m[1],name:m[2].trim()};
+ m=normalized.match(/^(.{2,100}?)\s+(\d{1,7})\s*$/);
+ if(m)return {serial:m[2],name:m[1].trim()};
+ return null;
+}
+async function extractVoterPdf(file){
+ if(!window.pdfjsLib)throw new Error('PDF পাঠক লাইব্রেরি লোড হয়নি। পেজ রিফ্রেশ করে চেষ্টা করুন।');
+ pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+ const data=new Uint8Array(await file.arrayBuffer()),pdf=await pdfjsLib.getDocument({data}).promise,lines=[];
+ for(let n=1;n<=pdf.numPages;n++){
+  const page=await pdf.getPage(n),content=await page.getTextContent(),groups=new Map();
+  for(const item of content.items){if(!item.str||!item.str.trim())continue;const y=Math.round(item.transform[5]/3)*3;const arr=groups.get(y)||[];arr.push({x:item.transform[4],text:item.str});groups.set(y,arr);}
+  for(const [,items] of [...groups.entries()].sort((a,b)=>b[0]-a[0])){const line=items.sort((a,b)=>a.x-b.x).map(x=>x.text).join(' ').replace(/\s+/g,' ').trim();if(line)lines.push(line);}
+ }
+ return lines;
+}
+function renderVoterDraft(){
+ voterRows.replaceChildren();
+ voterDraft.forEach((v,i)=>{
+  const box=document.createElement('div');box.className='record';box.style.display='grid';box.style.gridTemplateColumns='minmax(0,1fr) 110px auto';box.style.gap='8px';box.style.alignItems='center';
+  const name=document.createElement('input');name.value=v.name;name.placeholder='ভোটারের নাম';name.setAttribute('aria-label','ভোটারের নাম');name.addEventListener('input',()=>voterDraft[i].name=name.value.trim());
+  const serial=document.createElement('input');serial.value=v.serial;serial.placeholder='ক্রমিক';serial.inputMode='numeric';serial.setAttribute('aria-label','ক্রমিক নম্বর');serial.addEventListener('input',()=>voterDraft[i].serial=serial.value.trim());
+  const del=document.createElement('button');del.type='button';del.textContent='বাদ';del.style.background='#b42318';del.addEventListener('click',()=>{voterDraft.splice(i,1);renderVoterDraft()});
+  box.append(name,serial,del);voterRows.append(box);
+ });
+}
+voterForm.addEventListener('submit',async e=>{
+ e.preventDefault();const file=document.getElementById('voterPdf').files[0];if(!file)return;
+ if(file.type!=='application/pdf'&&!file.name.toLowerCase().endsWith('.pdf')){voterMsg('শুধু PDF ফাইল দিন।',true);return}
+ if(file.size>30*1024*1024){voterMsg('PDF সর্বোচ্চ ৩০ MB হতে পারবে।',true);return}
+ const btn=document.getElementById('extractVoters');btn.disabled=true;voterMsg('PDF-এর লেখা পড়া হচ্ছে…');
+ try{
+  const lines=await extractVoterPdf(file),seen=new Set(),parsed=[];
+  for(const line of lines){const v=parseVoterLine(line);if(!v)continue;const key=v.serial+'|'+v.name.toLocaleLowerCase('bn-BD');if(!seen.has(key)){seen.add(key);parsed.push(v)}}
+  if(!parsed.length)throw new Error('PDF থেকে নাম ও ক্রমিক নম্বরের মতো কোনো লাইন পাওয়া যায়নি। এটি স্ক্যান PDF হতে পারে অথবা তালিকার বিন্যাস আলাদা।');
+  voterDraft=parsed;renderVoterDraft();voterReview.classList.remove('hidden');voterMsg('মোট '+parsed.length+'টি সম্ভাব্য রেকর্ড বের হয়েছে। প্রকাশের আগে যাচাই করুন।');
+ }catch(err){voterMsg(err.message||String(err),true)}finally{btn.disabled=false}
+});
+document.getElementById('clearVoters').addEventListener('click',()=>{voterDraft=[];voterReview.classList.add('hidden');voterRows.replaceChildren();voterForm.reset();voterMsg('যাচাইয়ের তালিকা বাতিল করা হয়েছে।')});
+document.getElementById('publishVoters').addEventListener('click',async()=>{
+ const clean=voterDraft.map(v=>({name:String(v.name||'').trim(),serial:String(v.serial||'').trim()})).filter(v=>v.name&&v.serial);
+ if(!clean.length){voterMsg('প্রকাশের মতো কোনো বৈধ রেকর্ড নেই।',true);return}
+ if(clean.length!==voterDraft.length&&!confirm('নাম/ক্রমিক ফাঁকা থাকা '+(voterDraft.length-clean.length)+'টি রেকর্ড বাদ দিয়ে বাকি '+clean.length+'টি প্রকাশ করবেন?'))return;
+ if(!confirm('যাচাই করা '+clean.length+'টি নাম ও ক্রমিক নম্বর প্রকাশ করবেন? আগের তালিকা নতুন তালিকা দিয়ে প্রতিস্থাপিত হবে।'))return;
+ const btn=document.getElementById('publishVoters');btn.disabled=true;const importId=ID.unique();let written=[];
+ try{
+  for(let i=0;i<clean.length;i++){
+   const v=clean[i],payload=JSON.stringify({name:v.name,serial:v.serial,importId});
+   const made=await tables.createRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:ID.unique(),data:{title:VOTER_TITLE,prompt_text:v.name,prompt_content:payload}});
+   written.push(made.$id);if((i+1)%25===0||i===clean.length-1)voterMsg('সংরক্ষণ হচ্ছে: '+(i+1)+' / '+clean.length);
+  }
+  const oldPointer=await tables.listRows({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,queries:[Query.equal('title',[VOTER_ACTIVE]),Query.limit(1)]});
+  const pointerData={title:VOTER_ACTIVE,prompt_text:importId,prompt_content:JSON.stringify({importId,count:clean.length})};
+  if(oldPointer.rows&&oldPointer.rows[0])await tables.updateRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:oldPointer.rows[0].$id,data:pointerData});
+  else await tables.createRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:ID.unique(),data:pointerData});
+  voterMsg('প্রকাশ সফল: '+clean.length+'টি নাম ও ক্রমিক নম্বর এখন সার্চ পেজে পাওয়া যাবে।');
+  voterReview.classList.add('hidden');voterForm.reset();voterDraft=[];
+  try{
+   const old=await tables.listRows({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,queries:[Query.equal('title',[VOTER_TITLE]),Query.limit(5000)]});
+   for(const row of old.rows||[]){let data={};try{data=JSON.parse(row.prompt_content||'{}')}catch(e){}if(data.importId!==importId)await tables.deleteRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:row.$id});}
+  }catch(cleanErr){voterMsg('তালিকা প্রকাশ হয়েছে, তবে পুরোনো রেকর্ড পরিষ্কারের সময় সমস্যা হয়েছে: '+niceError(cleanErr),true)}
+ }catch(err){voterMsg('প্রকাশ সম্পূর্ণ হয়নি: '+niceError(err)+'. নতুন করে চেষ্টা করার আগে তালিকা/অনুমতি যাচাই করুন.',true)}
+ finally{btn.disabled=false}
+});
 </script></body></html>
