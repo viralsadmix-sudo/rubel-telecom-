@@ -27,8 +27,8 @@ import android.widget.TextView;
 import android.widget.FrameLayout;
 
 public class MainActivity extends Activity {
-    private static final String HOME_URL = "https://appassets.androidplatform.net/assets/index.html";
-    private static final String BASE_URL = "https://appassets.androidplatform.net/assets/";
+    private static final String HOME_URL = "https://viralsadmix-sudo.github.io/assets/index.html";
+    private static final String BASE_URL = "https://viralsadmix-sudo.github.io/assets/";
     private WebViewAssetLoader assetLoader;
     private static final int FILE_CHOOSER_REQUEST = 4102;
 
@@ -67,6 +67,9 @@ public class MainActivity extends Activity {
 
         webView = new WebView(this);
         assetLoader = new WebViewAssetLoader.Builder()
+            // Use the already-authorized Appwrite Web hostname as the local asset origin.
+            // The /assets/ paths are still served from the APK, not fetched from GitHub Pages.
+            .setDomain("viralsadmix-sudo.github.io")
             .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
             .build();
         WebSettings settings = webView.getSettings();
@@ -331,7 +334,7 @@ public class MainActivity extends Activity {
             startActivity(new Intent(this, SabbirVoiceActivity.class));
             return true;
         }
-        if ("https".equalsIgnoreCase(scheme) && "appassets.androidplatform.net".equalsIgnoreCase(uri.getHost())) {
+        if ("https".equalsIgnoreCase(scheme) && "viralsadmix-sudo.github.io".equalsIgnoreCase(uri.getHost())) {
             return false;
         }
         if ("http".equalsIgnoreCase(scheme) || "https".equalsIgnoreCase(scheme)) {
