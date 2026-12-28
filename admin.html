@@ -12,7 +12,7 @@
 <h3 style="margin:0;color:#102b59">🗳️ ভোটার স্লিপে প্রার্থীর তথ্য</h3>
 <label for="candidateName">প্রার্থীর পূর্ণ নাম</label><input id="candidateName" maxlength="160" placeholder="প্রার্থীর নাম লিখুন" required>
 <label for="candidateSymbol">নির্বাচনী মার্কা</label><input id="candidateSymbol" maxlength="100" placeholder="যেমন: নৌকা / ফুটবল / কলম" required>
-<p class="muted">এই দুই তথ্য যাচাই করা ভোটার স্লিপে প্রিন্ট হবে। ভুল নাম বা মার্কা যেন প্রকাশ না হয়, প্রকাশের আগে মিলিয়ে নিন।</p>
+<p class="muted">এই দুই তথ্য যাচাই করা ভোটার স্লিপে প্রিন্ট হবে। ভুল নাম বা মার্কা যেন প্রকাশ না হয়, প্রকাশের আগে মিলিয়ে নিন।</p><button type="button" id="saveCandidateInfo" style="margin-top:8px;background:#102b59">প্রার্থীর তথ্য সংরক্ষণ / আপডেট</button>
 </div>
 <form id="voterForm"><label for="voterPdf">ভোটার তালিকার PDF</label><input id="voterPdf" type="file" accept="application/pdf,.pdf" required><div class="row" style="margin-top:12px"><button id="extractVoters" type="submit">PDF পড়ুন ও যাচাইয়ের তালিকা তৈরি করুন</button></div></form>
 <div id="voterStatus" class="status" role="status" aria-live="polite"></div>
@@ -159,6 +159,18 @@ const voterPanel=document.getElementById('voterPanel'),voterForm=document.getEle
 const VOTER_TITLE='__RT_VOTER__',VOTER_ACTIVE='__RT_VOTER_ACTIVE__';let voterDraft=[];
 document.getElementById('showVoters').addEventListener('click',()=>{voterPanel.classList.remove('hidden');voterPanel.scrollIntoView({behavior:'smooth'});});
 function voterMsg(t,error=false){voterStatus.textContent=t;voterStatus.style.color=error?'#b42318':'#087a3e';}
+document.getElementById('saveCandidateInfo').addEventListener('click',async()=>{
+ const candidateName=document.getElementById('candidateName').value.trim(),candidateSymbol=document.getElementById('candidateSymbol').value.trim();
+ if(!candidateName||!candidateSymbol){voterMsg('প্রার্থীর নাম ও নির্বাচনী মার্কা পূরণ করুন।',true);return}
+ const btn=document.getElementById('saveCandidateInfo');btn.disabled=true;
+ try{
+  const found=await tables.listRows({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,queries:[Query.equal('title',[VOTER_ACTIVE]),Query.limit(1)]});
+  const row=found.rows&&found.rows[0];if(!row)throw new Error('আগে PDF আপলোড করে ভোটার তালিকা প্রকাশ করুন।');
+  const meta=JSON.parse(row.prompt_content||'{}');meta.candidateName=candidateName;meta.candidateSymbol=candidateSymbol;
+  await tables.updateRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:row.$id,data:{title:VOTER_ACTIVE,prompt_text:meta.importId||'',prompt_content:JSON.stringify(meta)}});
+  voterMsg('প্রার্থীর নাম ও নির্বাচনী মার্কা সংরক্ষিত হয়েছে। এখন ভোটার স্লিপে নতুন তথ্য দেখাবে।');
+ }catch(e){voterMsg('তথ্য সংরক্ষণ হয়নি: '+niceError(e),true)}finally{btn.disabled=false}
+});
 function parseVoterLine(line){
  const digits={'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9'};
  const normalized=String(line||'').replace(/[০-৯]/g,ch=>digits[ch]).replace(/[\u00a0\t]+/g,' ').replace(/\s+/g,' ').trim();
