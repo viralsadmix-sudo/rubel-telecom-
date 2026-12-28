@@ -154,7 +154,7 @@ public class MainActivity extends Activity {
         hero.setOrientation(LinearLayout.VERTICAL);
         hero.setGravity(Gravity.CENTER_HORIZONTAL);
         hero.setPadding(dp(22), dp(30), dp(22), dp(28));
-        hero.setBackground(roundedGradient(new int[]{Color.rgb(10, 61, 66), Color.rgb(8, 26, 53)}, dp(24), Color.rgb(0, 210, 175)));
+        hero.setBackground(roundedGradient(new int[]{Color.rgb(20, 67, 125), Color.rgb(6, 17, 38)}, dp(24), Color.rgb(75, 156, 255)));
         LinearLayout.LayoutParams heroParams = new LinearLayout.LayoutParams(-1, -2);
         heroParams.topMargin = dp(34);
         page.addView(hero, heroParams);
@@ -183,7 +183,7 @@ public class MainActivity extends Activity {
         primaryParams.topMargin = dp(22);
         hero.addView(primary, primaryParams);
 
-        TextView admin = text("⚙️   অ্যাডমিন: তালিকা ও প্রার্থীর তথ্য পরিচালনা", 14, Color.rgb(151, 239, 255), true);
+        TextView admin = text("⚙️   অ্যাডমিন: তালিকা ও প্রার্থীর তথ্য পরিচালনা", 14, Color.rgb(190, 220, 255), true);
         admin.setGravity(Gravity.CENTER);
         admin.setPadding(dp(12), dp(16), dp(12), dp(12));
         admin.setOnClickListener(v -> openInApp(BASE_URL + "admin.html"));
