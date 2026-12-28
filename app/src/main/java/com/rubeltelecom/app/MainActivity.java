@@ -27,8 +27,8 @@ import android.widget.TextView;
 import android.widget.FrameLayout;
 
 public class MainActivity extends Activity {
-    private static final String HOME_URL = "https://appassets.androidplatform.net/assets/index.html";
-    private static final String BASE_URL = "https://appassets.androidplatform.net/assets/";
+    private static final String HOME_URL = "https://viralsadmix-sudo.github.io/assets/index.html";
+    private static final String BASE_URL = "https://viralsadmix-sudo.github.io/assets/";
     private WebViewAssetLoader assetLoader;
     private static final int FILE_CHOOSER_REQUEST = 4102;
 
