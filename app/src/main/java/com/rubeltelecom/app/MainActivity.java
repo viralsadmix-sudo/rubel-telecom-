@@ -122,7 +122,37 @@ public class MainActivity extends Activity {
         });
 
         nativeHome = buildNativeHome();
-        root.addView(webView, new FrameLayout.LayoutParams(
+        LinearLayout webShell = new LinearLayout(this);
+        webShell.setOrientation(LinearLayout.VERTICAL);
+        webShell.setBackgroundColor(Color.rgb(239, 245, 241));
+
+        LinearLayout appNav = new LinearLayout(this);
+        appNav.setOrientation(LinearLayout.HORIZONTAL);
+        appNav.setGravity(Gravity.CENTER_VERTICAL);
+        appNav.setPadding(dp(10), dp(5), dp(10), dp(5));
+        appNav.setBackgroundColor(Color.rgb(5, 91, 67));
+
+        TextView navHome = text("⌂  হোম", 15, Color.WHITE, true);
+        navHome.setGravity(Gravity.CENTER);
+        navHome.setPadding(dp(15), dp(9), dp(15), dp(9));
+        navHome.setBackground(roundedGradient(new int[]{Color.rgb(14, 100, 73), Color.rgb(5, 70, 53)}, dp(10), Color.rgb(180, 230, 210)));
+        navHome.setOnClickListener(v -> showNativeHome());
+        appNav.addView(navHome);
+
+        TextView navBack = text("←  পেছনে", 14, Color.WHITE, true);
+        navBack.setGravity(Gravity.CENTER);
+        navBack.setPadding(dp(14), dp(9), dp(14), dp(9));
+        LinearLayout.LayoutParams backParams = new LinearLayout.LayoutParams(-2, -2);
+        backParams.leftMargin = dp(8);
+        appNav.addView(navBack, backParams);
+        navBack.setOnClickListener(v -> {
+            if (webView != null && webView.canGoBack()) webView.goBack();
+            else showNativeHome();
+        });
+
+        webShell.addView(appNav, new LinearLayout.LayoutParams(-1, -2));
+        webShell.addView(webView, new LinearLayout.LayoutParams(-1, 0, 1));
+        root.addView(webShell, new FrameLayout.LayoutParams(
             FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT
         ));
         root.addView(nativeHome, new FrameLayout.LayoutParams(
