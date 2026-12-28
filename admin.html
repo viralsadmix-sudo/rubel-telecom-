@@ -197,8 +197,9 @@ async function extractVoterPdf(file){
 function renderVoterDraft(){
  voterRows.replaceChildren();
  voterDraft.forEach((v,i)=>{
-  const box=document.createElement('div');box.className='record';box.style.display='grid';box.style.gridTemplateColumns='minmax(0,1fr) 110px auto';box.style.gap='8px';box.style.alignItems='center';
+  const box=document.createElement('div');box.className='record';box.style.display='grid';box.style.gridTemplateColumns='minmax(0,1fr) minmax(0,1fr) 110px auto';box.style.gap='8px';box.style.alignItems='center';
   const name=document.createElement('input');name.value=v.name;name.placeholder='ভোটারের নাম';name.setAttribute('aria-label','ভোটারের নাম');name.addEventListener('input',()=>voterDraft[i].name=name.value.trim());
+  const father=document.createElement('input');father.value=v.fatherName||'';father.placeholder='পিতার নাম লিখুন';father.setAttribute('aria-label','পিতার নাম');father.addEventListener('input',()=>voterDraft[i].fatherName=father.value.trim());
   const serial=document.createElement('input');serial.value=v.serial;serial.placeholder='ক্রমিক';serial.inputMode='numeric';serial.setAttribute('aria-label','ক্রমিক নম্বর');serial.addEventListener('input',()=>voterDraft[i].serial=serial.value.trim());
   const del=document.createElement('button');del.type='button';del.textContent='বাদ';del.style.background='#b42318';del.addEventListener('click',()=>{voterDraft.splice(i,1);renderVoterDraft()});
   box.append(name,father,serial,del);voterRows.append(box);
@@ -213,7 +214,7 @@ voterForm.addEventListener('submit',async e=>{
   const lines=await extractVoterPdf(file),seen=new Set(),parsed=[];
   for(const line of lines){const v=parseVoterLine(line);if(!v)continue;const key=v.serial+'|'+v.name.toLocaleLowerCase('bn-BD');if(!seen.has(key)){seen.add(key);parsed.push(v)}}
   if(!parsed.length)throw new Error('PDF থেকে নাম ও ক্রমিক নম্বরের মতো কোনো লাইন পাওয়া যায়নি। এটি স্ক্যান PDF হতে পারে অথবা তালিকার বিন্যাস আলাদা।');
-  voterDraft=parsed;renderVoterDraft();voterReview.classList.remove('hidden');voterMsg('মোট '+parsed.length+'টি সম্ভাব্য রেকর্ড বের হয়েছে। প্রকাশের আগে যাচাই করুন।');
+  voterDraft=parsed;renderVoterDraft();voterReview.classList.remove('hidden');voterMsg('মোট '+parsed.length+'টি সম্ভাব্য রেকর্ড বের হয়েছে। পিতার নাম PDF থেকে না এলে হাতে লিখুন; প্রকাশের আগে সব তথ্য যাচাই করুন।');
  }catch(err){voterMsg(err.message||String(err),true)}finally{btn.disabled=false}
 });
 document.getElementById('clearVoters').addEventListener('click',()=>{voterDraft=[];voterReview.classList.add('hidden');voterRows.replaceChildren();voterForm.reset();voterMsg('যাচাইয়ের তালিকা বাতিল করা হয়েছে।')});
@@ -222,11 +223,11 @@ document.getElementById('publishVoters').addEventListener('click',async()=>{
  if(!clean.length){voterMsg('প্রকাশের মতো কোনো বৈধ রেকর্ড নেই।',true);return}
  const candidateName=document.getElementById('candidateName').value.trim(),candidateSymbol=document.getElementById('candidateSymbol').value.trim();if(!candidateName||!candidateSymbol){voterMsg('প্রার্থীর নাম ও নির্বাচনী মার্কা পূরণ করুন।',true);return}
  if(clean.length!==voterDraft.length&&!confirm('নাম/ক্রমিক ফাঁকা থাকা '+(voterDraft.length-clean.length)+'টি রেকর্ড বাদ দিয়ে বাকি '+clean.length+'টি প্রকাশ করবেন?'))return;
- if(!confirm('যাচাই করা '+clean.length+'টি নাম ও ক্রমিক নম্বর প্রকাশ করবেন? আগের তালিকা নতুন তালিকা দিয়ে প্রতিস্থাপিত হবে।'))return;
+ if(!confirm('যাচাই করা '+clean.length+'টি নাম, পিতার নাম ও ক্রমিক নম্বর প্রকাশ করবেন? আগের তালিকা নতুন তালিকা দিয়ে প্রতিস্থাপিত হবে।'))return;
  const btn=document.getElementById('publishVoters');btn.disabled=true;const importId=ID.unique();let written=[];
  try{
   for(let i=0;i<clean.length;i++){
-   const v=clean[i],payload=JSON.stringify({name:v.name,serial:v.serial,importId});
+   const v=clean[i],payload=JSON.stringify({name:v.name,fatherName:v.fatherName,serial:v.serial,importId});
    const made=await tables.createRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:ID.unique(),data:{title:VOTER_TITLE,prompt_text:v.name,prompt_content:payload}});
    written.push(made.$id);if((i+1)%25===0||i===clean.length-1)voterMsg('সংরক্ষণ হচ্ছে: '+(i+1)+' / '+clean.length);
   }
