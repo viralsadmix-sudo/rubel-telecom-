@@ -83,10 +83,11 @@ jobs:
           sha256sum "$APK" | tee build-info/app-debug.apk.sha256
           unzip -l "$APK" | grep -q "assets/index.html"
           unzip -l "$APK" | grep -q "assets/voter-search.html"
+          unzip -l "$APK" | grep -q "assets/admin.html"
           {
             echo "Rubel Telecom bundled Android APK"
             echo "Commit: $GITHUB_SHA"
-            echo "Version: 1.0.5 (versionCode 6)"
+            echo "Version: 1.0.6 (versionCode 7)"
             echo "Build type: debug; not a Play Store release signature"
             echo "Website HTML pages are packaged in the APK assets."
             echo "Appwrite and CDN-backed features still require internet."
