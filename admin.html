@@ -8,6 +8,12 @@
 <section class="card hidden" id="voterPanel">
 <h2>🗳️ কেন্দ্রীয় ভোটার তালিকা আপলোড ও যাচাই</h2>
 <p class="muted">একটি PDF আপলোড করুন। টেক্সট-ভিত্তিক PDF থেকে নাম/ক্রমিক নম্বর বের হবে; প্রকাশের আগে প্রতিটি রেকর্ড যাচাই ও সংশোধন করুন। স্ক্যান করা ছবির PDF হলে স্বয়ংক্রিয় পাঠ কাজ নাও করতে পারে।</p>
+<div class="card" style="background:#f3f8ff;border-color:#b9d4ed;margin:14px 0">
+<h3 style="margin:0;color:#102b59">🗳️ ভোটার স্লিপে প্রার্থীর তথ্য</h3>
+<label for="candidateName">প্রার্থীর পূর্ণ নাম</label><input id="candidateName" maxlength="160" placeholder="প্রার্থীর নাম লিখুন" required>
+<label for="candidateSymbol">নির্বাচনী মার্কা</label><input id="candidateSymbol" maxlength="100" placeholder="যেমন: নৌকা / ফুটবল / কলম" required>
+<p class="muted">এই দুই তথ্য যাচাই করা ভোটার স্লিপে প্রিন্ট হবে। ভুল নাম বা মার্কা যেন প্রকাশ না হয়, প্রকাশের আগে মিলিয়ে নিন।</p>
+</div>
 <form id="voterForm"><label for="voterPdf">ভোটার তালিকার PDF</label><input id="voterPdf" type="file" accept="application/pdf,.pdf" required><div class="row" style="margin-top:12px"><button id="extractVoters" type="submit">PDF পড়ুন ও যাচাইয়ের তালিকা তৈরি করুন</button></div></form>
 <div id="voterStatus" class="status" role="status" aria-live="polite"></div>
 <div id="voterReview" class="hidden"><p class="muted">নাম ও ক্রমিক নম্বর ভুল থাকলে এখানে সংশোধন করুন। ভুল/ফাঁকা রেকর্ড মুছে দিন।</p><div id="voterRows"></div><div class="row" style="margin-top:14px"><button type="button" id="publishVoters">যাচাই করা তালিকা প্রকাশ করুন</button><button type="button" id="clearVoters" style="background:#667085">বাতিল</button></div></div>
@@ -209,7 +215,7 @@ document.getElementById('publishVoters').addEventListener('click',async()=>{
    written.push(made.$id);if((i+1)%25===0||i===clean.length-1)voterMsg('সংরক্ষণ হচ্ছে: '+(i+1)+' / '+clean.length);
   }
   const oldPointer=await tables.listRows({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,queries:[Query.equal('title',[VOTER_ACTIVE]),Query.limit(1)]});
-  const pointerData={title:VOTER_ACTIVE,prompt_text:importId,prompt_content:JSON.stringify({importId,count:clean.length})};
+  const candidateName=document.getElementById('candidateName').value.trim(),candidateSymbol=document.getElementById('candidateSymbol').value.trim();if(!candidateName||!candidateSymbol){voterMsg('প্রার্থীর নাম ও নির্বাচনী মার্কা পূরণ করুন।',true);btn.disabled=false;return}const pointerData={title:VOTER_ACTIVE,prompt_text:importId,prompt_content:JSON.stringify({importId,count:clean.length,candidateName,candidateSymbol})};
   if(oldPointer.rows&&oldPointer.rows[0])await tables.updateRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:oldPointer.rows[0].$id,data:pointerData});
   else await tables.createRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:ID.unique(),data:pointerData});
   voterMsg('প্রকাশ সফল: '+clean.length+'টি নাম ও ক্রমিক নম্বর এখন সার্চ পেজে পাওয়া যাবে।');
