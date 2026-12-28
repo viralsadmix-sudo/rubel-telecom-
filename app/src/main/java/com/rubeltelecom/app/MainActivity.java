@@ -6,6 +6,8 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.graphics.Color;
+import android.graphics.BitmapFactory;
+import android.util.Base64;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.view.Gravity;
@@ -160,7 +162,16 @@ public class MainActivity extends Activity {
         page.addView(hero, heroParams);
 
         ImageView logo = new ImageView(this);
-        logo.setImageResource(R.drawable.ic_launcher);
+        try (java.io.InputStream photoStream = getAssets().open("profile-photo.jpg.b64")) {
+            java.io.ByteArrayOutputStream photoBytes = new java.io.ByteArrayOutputStream();
+            byte[] buffer = new byte[4096];
+            int count;
+            while ((count = photoStream.read(buffer)) != -1) photoBytes.write(buffer, 0, count);
+            byte[] decodedPhoto = Base64.decode(photoBytes.toByteArray(), Base64.DEFAULT);
+            logo.setImageBitmap(BitmapFactory.decodeByteArray(decodedPhoto, 0, decodedPhoto.length));
+        } catch (Exception ignored) {
+            logo.setImageResource(R.drawable.ic_launcher);
+        }
         logo.setScaleType(ImageView.ScaleType.CENTER_CROP);
         GradientDrawable logoBorder = new GradientDrawable();
         logoBorder.setShape(GradientDrawable.OVAL);
@@ -293,11 +304,12 @@ public class MainActivity extends Activity {
         if ("https".equalsIgnoreCase(scheme) && "appassets.androidplatform.net".equalsIgnoreCase(uri.getHost())) {
             return false;
         }
-        if ("http".equalsIgnoreCase(scheme) || "https".equalsIgnoreCase(scheme)
-                || "mailto".equalsIgnoreCase(scheme) || "tel".equalsIgnoreCase(scheme)) {
-            try {
-                startActivity(new Intent(Intent.ACTION_VIEW, uri));
-            } catch (ActivityNotFoundException ignored) { }
+        if ("http".equalsIgnoreCase(scheme) || "https".equalsIgnoreCase(scheme)) {
+            // Keep web navigation inside the app's WebView instead of launching an external browser.
+            if (webView != null) webView.loadUrl(uri.toString());
+            return true;
+        }
+        if ("mailto".equalsIgnoreCase(scheme) || "tel".equalsIgnoreCase(scheme)) {
             return true;
         }
         return true;
