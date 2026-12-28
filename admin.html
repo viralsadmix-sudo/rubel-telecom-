@@ -10,7 +10,7 @@
 <section class="card hidden" id="dashboard"><div class="row"><h2 style="flex:1;margin:0">🗳️ ভোটার স্লিপ ব্যবস্থাপনা</h2><button id="refresh">রিফ্রেশ</button><button id="showPrompts">✨ AI প্রম্পট</button><button id="showMovies">🎬 মুভি লিংক</button><button id="showApk" style="background:#0b7a3e;min-width:180px">📲 APK ডাউনলোড লিংক সেট করুন</button><button id="showVoters" style="background:#087a67">🗳️ PDF আপলোড ও ভোটার তালিকা</button><button id="logout">লগআউট</button></div><div id="dashStatus" class="status" role="status" aria-live="polite"></div><div id="records"></div></section>
 <section class="card hidden" id="voterPanel">
 <h2>🗳️ কেন্দ্রীয় ভোটার তালিকা আপলোড ও যাচাই</h2>
-<p class="muted">একটি PDF আপলোড করুন। টেক্সট-ভিত্তিক PDF থেকে নাম/ক্রমিক নম্বর বের হবে; প্রকাশের আগে প্রতিটি রেকর্ড যাচাই ও সংশোধন করুন। স্ক্যান করা ছবির PDF হলে স্বয়ংক্রিয় পাঠ কাজ নাও করতে পারে।</p>
+<p class="muted">একটি PDF আপলোড করুন। টেক্সট-ভিত্তিক PDF থেকে ক্রমিক, নাম ও ঠিকানা আলাদা করার চেষ্টা হবে। প্রকাশের আগে সব তথ্য যাচাই ও সংশোধন করুন। স্ক্যান করা PDF হলে OCR ছাড়া পড়া যাবে না।</p>
 <div class="card" style="background:#f3f8ff;border-color:#b9d4ed;margin:14px 0">
 <h3 style="margin:0;color:#102b59">🗳️ ভোটার স্লিপে প্রার্থীর তথ্য</h3>
 <label for="candidateName">প্রার্থীর পূর্ণ নাম</label><input id="candidateName" maxlength="160" placeholder="প্রার্থীর নাম লিখুন" required>
@@ -176,12 +176,16 @@ document.getElementById('saveCandidateInfo').addEventListener('click',async()=>{
 });
 function parseVoterLine(line){
  const digits={'০':'0','১':'1','২':'2','৩':'3','৪':'4','৫':'5','৬':'6','৭':'7','৮':'8','৯':'9'};
- const normalized=String(line||'').replace(/[০-৯]/g,ch=>digits[ch]).replace(/[\u00a0\t]+/g,' ').replace(/\s+/g,' ').trim();
- let m=normalized.match(/^(\d{1,7})\s*[.):-]?\s+(.{2,100}?)\s*$/);
- if(m)return {serial:m[1],name:m[2].trim()};
- m=normalized.match(/^(.{2,100}?)\s+(\d{1,7})\s*$/);
- if(m)return {serial:m[2],name:m[1].trim()};
- return null;
+ const normalized=String(line||'').replace(/[০-৯]/g,ch=>digits[ch]).replace(/[\u00a0\t]+/g,' ').trim();
+ let serial='',tail='';
+ let m=normalized.match(/^(\d{1,7})\s*[.):-]?\s+(.{2,220}?)\s*$/);
+ if(m){serial=m[1];tail=m[2];}
+ else{m=normalized.match(/^(.{2,220}?)\s+(\d{1,7})\s*$/);if(!m)return null;serial=m[2];tail=m[1];}
+ const columns=tail.split(/\s{2,}|\s*\|\s*/).map(x=>x.trim()).filter(Boolean);
+ const name=(columns.shift()||tail).replace(/^নাম\s*[:：-]?\s*/,'').trim();
+ const address=columns.join(' ').replace(/^ঠিকানা\s*[:：-]?\s*/,'').trim();
+ if(!name||name.length>120||/^ক্রমিক|^serial/i.test(name))return null;
+ return {serial,name,address};
 }
 async function extractVoterPdf(file){
  if(!window.pdfjsLib)throw new Error('PDF পাঠক লাইব্রেরি লোড হয়নি। পেজ রিফ্রেশ করে চেষ্টা করুন।');
@@ -189,8 +193,21 @@ async function extractVoterPdf(file){
  const data=new Uint8Array(await file.arrayBuffer()),pdf=await pdfjsLib.getDocument({data}).promise,lines=[];
  for(let n=1;n<=pdf.numPages;n++){
   const page=await pdf.getPage(n),content=await page.getTextContent(),groups=new Map();
-  for(const item of content.items){if(!item.str||!item.str.trim())continue;const y=Math.round(item.transform[5]/3)*3;const arr=groups.get(y)||[];arr.push({x:item.transform[4],text:item.str});groups.set(y,arr);}
-  for(const [,items] of [...groups.entries()].sort((a,b)=>b[0]-a[0])){const line=items.sort((a,b)=>a.x-b.x).map(x=>x.text).join(' ').replace(/\s+/g,' ').trim();if(line)lines.push(line);}
+  for(const item of content.items){
+   if(!item.str||!item.str.trim())continue;
+   const y=Math.round(item.transform[5]/3)*3,arr=groups.get(y)||[];
+   arr.push({x:item.transform[4],width:Number(item.width)||0,size:Math.abs(Number(item.transform[0]))||10,text:item.str.trim()});groups.set(y,arr);
+  }
+  for(const [,items] of [...groups.entries()].sort((a,b)=>b[0]-a[0])){
+   items.sort((x,y)=>x.x-y.x);const chunks=[];let current='',right=0,lastSize=10;
+   for(const item of items){
+    const gap=item.x-right,threshold=Math.max(10,Math.min(34,Math.max(lastSize,item.size)*1.35));
+    if(current&&gap>threshold){chunks.push(current.trim());current='';}
+    current+=(current?' ':'')+item.text;right=item.x+item.width;lastSize=item.size;
+   }
+   if(current.trim())chunks.push(current.trim());
+   const line=chunks.join('  ').trim();if(line)lines.push(line);
+  }
  }
  return lines;
 }
@@ -214,7 +231,7 @@ voterForm.addEventListener('submit',async e=>{
   const lines=await extractVoterPdf(file),seen=new Set(),parsed=[];
   for(const line of lines){const v=parseVoterLine(line);if(!v)continue;const key=v.serial+'|'+v.name.toLocaleLowerCase('bn-BD');if(!seen.has(key)){seen.add(key);parsed.push(v)}}
   if(!parsed.length)throw new Error('PDF থেকে নাম ও ক্রমিক নম্বরের মতো কোনো লাইন পাওয়া যায়নি। এটি স্ক্যান PDF হতে পারে অথবা তালিকার বিন্যাস আলাদা।');
-  voterDraft=parsed;renderVoterDraft();voterReview.classList.remove('hidden');voterMsg('মোট '+parsed.length+'টি সম্ভাব্য রেকর্ড বের হয়েছে। ঠিকানা PDF থেকে না এলে হাতে লিখুন; প্রকাশের আগে সব তথ্য যাচাই করুন।');
+  voterDraft=parsed;renderVoterDraft();voterReview.classList.remove('hidden');voterMsg('মোট '+parsed.length+'টি সম্ভাব্য রেকর্ড পাওয়া গেছে। ক্রমিক, নাম ও ঠিকানা মিলিয়ে দেখুন; ঠিকানা না এলে হাতে লিখুন। প্রকাশের আগে সব তথ্য যাচাই করুন।');
  }catch(err){voterMsg(err.message||String(err),true)}finally{btn.disabled=false}
 });
 document.getElementById('clearVoters').addEventListener('click',()=>{voterDraft=[];voterReview.classList.add('hidden');voterRows.replaceChildren();voterForm.reset();voterMsg('যাচাইয়ের তালিকা বাতিল করা হয়েছে।')});
