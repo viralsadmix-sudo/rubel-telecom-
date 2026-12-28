@@ -205,6 +205,7 @@ document.getElementById('clearVoters').addEventListener('click',()=>{voterDraft=
 document.getElementById('publishVoters').addEventListener('click',async()=>{
  const clean=voterDraft.map(v=>({name:String(v.name||'').trim(),serial:String(v.serial||'').trim()})).filter(v=>v.name&&v.serial);
  if(!clean.length){voterMsg('প্রকাশের মতো কোনো বৈধ রেকর্ড নেই।',true);return}
+ const candidateName=document.getElementById('candidateName').value.trim(),candidateSymbol=document.getElementById('candidateSymbol').value.trim();if(!candidateName||!candidateSymbol){voterMsg('প্রার্থীর নাম ও নির্বাচনী মার্কা পূরণ করুন।',true);return}
  if(clean.length!==voterDraft.length&&!confirm('নাম/ক্রমিক ফাঁকা থাকা '+(voterDraft.length-clean.length)+'টি রেকর্ড বাদ দিয়ে বাকি '+clean.length+'টি প্রকাশ করবেন?'))return;
  if(!confirm('যাচাই করা '+clean.length+'টি নাম ও ক্রমিক নম্বর প্রকাশ করবেন? আগের তালিকা নতুন তালিকা দিয়ে প্রতিস্থাপিত হবে।'))return;
  const btn=document.getElementById('publishVoters');btn.disabled=true;const importId=ID.unique();let written=[];
@@ -215,7 +216,7 @@ document.getElementById('publishVoters').addEventListener('click',async()=>{
    written.push(made.$id);if((i+1)%25===0||i===clean.length-1)voterMsg('সংরক্ষণ হচ্ছে: '+(i+1)+' / '+clean.length);
   }
   const oldPointer=await tables.listRows({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,queries:[Query.equal('title',[VOTER_ACTIVE]),Query.limit(1)]});
-  const candidateName=document.getElementById('candidateName').value.trim(),candidateSymbol=document.getElementById('candidateSymbol').value.trim();if(!candidateName||!candidateSymbol){voterMsg('প্রার্থীর নাম ও নির্বাচনী মার্কা পূরণ করুন।',true);btn.disabled=false;return}const pointerData={title:VOTER_ACTIVE,prompt_text:importId,prompt_content:JSON.stringify({importId,count:clean.length,candidateName,candidateSymbol})};
+  const pointerData={title:VOTER_ACTIVE,prompt_text:importId,prompt_content:JSON.stringify({importId,count:clean.length,candidateName,candidateSymbol})};
   if(oldPointer.rows&&oldPointer.rows[0])await tables.updateRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:oldPointer.rows[0].$id,data:pointerData});
   else await tables.createRow({databaseId:'6acef39300396782af9e',tableId:PROMPT_TABLE_ID,rowId:ID.unique(),data:pointerData});
   voterMsg('প্রকাশ সফল: '+clean.length+'টি নাম ও ক্রমিক নম্বর এখন সার্চ পেজে পাওয়া যাবে।');
