@@ -143,72 +143,78 @@ public class MainActivity extends Activity {
     private View buildNativeHome() {
         ScrollView scroll = new ScrollView(this);
         scroll.setFillViewport(true);
-        scroll.setBackgroundColor(navy);
+        scroll.setBackgroundColor(Color.rgb(239, 245, 241));
 
         LinearLayout page = new LinearLayout(this);
         page.setOrientation(LinearLayout.VERTICAL);
         page.setGravity(Gravity.CENTER_HORIZONTAL);
-        page.setPadding(dp(20), dp(36), dp(20), dp(28));
-
-        LinearLayout brandRow = new LinearLayout(this);
-        brandRow.setGravity(Gravity.CENTER);
-        brandRow.setOrientation(LinearLayout.HORIZONTAL);
-        ImageView logo = new ImageView(this);
-        logo.setImageResource(R.drawable.ic_launcher);
-        logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-        brandRow.addView(logo, new LinearLayout.LayoutParams(dp(58), dp(58)));
-        TextView name = text("Rubel Telecom", 24, white, true);
-        LinearLayout.LayoutParams nameParams = new LinearLayout.LayoutParams(-2, -2);
-        nameParams.leftMargin = dp(12);
-        brandRow.addView(name, nameParams);
-        page.addView(brandRow);
+        page.setPadding(dp(18), dp(22), dp(18), dp(28));
 
         LinearLayout hero = new LinearLayout(this);
         hero.setOrientation(LinearLayout.VERTICAL);
         hero.setGravity(Gravity.CENTER_HORIZONTAL);
-        hero.setPadding(dp(22), dp(30), dp(22), dp(28));
-        hero.setBackground(roundedGradient(new int[]{Color.rgb(20, 67, 125), Color.rgb(6, 17, 38)}, dp(24), Color.rgb(75, 156, 255)));
+        hero.setPadding(dp(20), dp(28), dp(20), dp(28));
+        hero.setBackground(roundedGradient(new int[]{Color.rgb(14, 100, 73), Color.rgb(5, 70, 53)}, dp(25), Color.rgb(185, 38, 59)));
         LinearLayout.LayoutParams heroParams = new LinearLayout.LayoutParams(-1, -2);
-        heroParams.topMargin = dp(34);
+        heroParams.bottomMargin = dp(20);
         page.addView(hero, heroParams);
 
-        TextView icon = text("🗳️", 48, white, true);
-        icon.setGravity(Gravity.CENTER);
-        hero.addView(icon);
-        TextView heading = text("ভোটার স্লিপ সিস্টেম", 25, white, true);
+        ImageView logo = new ImageView(this);
+        logo.setImageResource(R.drawable.ic_launcher);
+        logo.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        GradientDrawable logoBorder = new GradientDrawable();
+        logoBorder.setShape(GradientDrawable.OVAL);
+        logoBorder.setColor(Color.WHITE);
+        logo.setBackground(logoBorder);
+        logo.setClipToOutline(true);
+        LinearLayout.LayoutParams logoParams = new LinearLayout.LayoutParams(dp(112), dp(112));
+        logoParams.bottomMargin = dp(10);
+        hero.addView(logo, logoParams);
+
+        TextView heading = text("নির্বাচনী অফিস", 27, Color.WHITE, true);
         heading.setGravity(Gravity.CENTER);
-        LinearLayout.LayoutParams headingParams = new LinearLayout.LayoutParams(-1, -2);
-        headingParams.topMargin = dp(12);
-        hero.addView(heading, headingParams);
-        TextView description = text("PDF আপলোডের পর প্রকাশিত তালিকায় নাম, ক্রমিক নম্বর ও ঠিকানা খুঁজে ৩×৫ বা ৪×৬ ইঞ্চির স্লিপ ডাউনলোড করুন।", 14, muted, false);
-        description.setGravity(Gravity.CENTER);
-        description.setLineSpacing(dp(4), 1.0f);
-        LinearLayout.LayoutParams descParams = new LinearLayout.LayoutParams(-1, -2);
-        descParams.topMargin = dp(9);
-        hero.addView(description, descParams);
+        hero.addView(heading);
+        TextView sub = text("ভোটার স্লিপ সেবা", 17, Color.rgb(229, 248, 239), false);
+        sub.setGravity(Gravity.CENTER);
+        hero.addView(sub);
+        TextView credit = text("অ্যাপ তৈরি: সাব্বির আহমেদ রুবেল", 14, Color.rgb(229, 248, 239), false);
+        credit.setGravity(Gravity.CENTER);
+        LinearLayout.LayoutParams creditParams = new LinearLayout.LayoutParams(-1, -2);
+        creditParams.topMargin = dp(5);
+        hero.addView(credit, creditParams);
 
-        TextView primary = text("🔎   ভোটার তালিকা খুলুন", 17, Color.WHITE, true);
-        primary.setGravity(Gravity.CENTER);
-        primary.setPadding(dp(14), dp(16), dp(14), dp(16));
-        primary.setBackground(roundedGradient(new int[]{blue, cyan}, dp(14), Color.rgb(77, 220, 255)));
-        primary.setOnClickListener(v -> openInApp(BASE_URL + "voter-search.html"));
-        LinearLayout.LayoutParams primaryParams = new LinearLayout.LayoutParams(-1, -2);
-        primaryParams.topMargin = dp(22);
-        hero.addView(primary, primaryParams);
+        addTileRow(page,
+            tile("🔎", "ভোটার খুঁজুন", "নাম দিয়ে অনুসন্ধান", BASE_URL + "voter-search.html"),
+            tile("📂", "তালিকা আপলোড", "PDF তালিকা যুক্ত করুন", BASE_URL + "admin.html#voterPdf"));
+        addTileRow(page,
+            tile("⚙️", "প্রার্থীর প্রোফাইল", "নাম ও প্রতীক সংরক্ষণ", BASE_URL + "admin.html#candidateForm"),
+            tile("❓", "ব্যবহারবিধি", "কীভাবে ব্যবহার করবেন", "help"));
+        
+        TextView about = text("👤  আমার পরিচিতি", 17, Color.WHITE, true);
+        about.setGravity(Gravity.CENTER);
+        about.setPadding(dp(14), dp(14), dp(14), dp(14));
+        about.setBackground(roundedGradient(new int[]{Color.rgb(14, 100, 73), Color.rgb(5, 91, 67)}, dp(12), Color.rgb(14, 100, 73)));
+        LinearLayout.LayoutParams aboutParams = new LinearLayout.LayoutParams(-1, -2);
+        aboutParams.topMargin = dp(2);
+        page.addView(about, aboutParams);
+        about.setOnClickListener(v -> new android.app.AlertDialog.Builder(this)
+            .setTitle("আমার পরিচিতি")
+            .setMessage("নির্বাচনী অফিস — ভোটার স্লিপ সেবা।\nঅ্যাপ তৈরি: সাব্বির আহমেদ রুবেল।")
+            .setPositiveButton("ঠিক আছে", null).show());
 
-        TextView admin = text("⚙️   অ্যাডমিন: তালিকা ও প্রার্থীর তথ্য পরিচালনা", 14, Color.rgb(190, 220, 255), true);
-        admin.setGravity(Gravity.CENTER);
-        admin.setPadding(dp(12), dp(16), dp(12), dp(12));
-        admin.setOnClickListener(v -> openInApp(BASE_URL + "admin.html"));
-        LinearLayout.LayoutParams adminParams = new LinearLayout.LayoutParams(-1, -2);
-        adminParams.topMargin = dp(12);
-        hero.addView(admin, adminParams);
+        TextView status = text("ভোটার তালিকা আপলোডের পর অনুসন্ধান শুরু করুন", 14, Color.rgb(30, 48, 39), true);
+        status.setGravity(Gravity.CENTER);
+        LinearLayout.LayoutParams statusParams = new LinearLayout.LayoutParams(-1, -2);
+        statusParams.topMargin = dp(18);
+        statusParams.bottomMargin = dp(18);
+        page.addView(status, statusParams);
 
-        TextView footer = text("শুধু ভোটার তালিকা ও স্লিপের প্রয়োজনীয় সুবিধা", 12, muted, false);
-        footer.setGravity(Gravity.CENTER);
-        LinearLayout.LayoutParams footerParams = new LinearLayout.LayoutParams(-1, -2);
-        footerParams.topMargin = dp(22);
-        page.addView(footer, footerParams);
+        TextView home = text("←  হোমে ফিরুন", 16, Color.rgb(32, 48, 40), false);
+        home.setGravity(Gravity.CENTER);
+        home.setPadding(dp(12), dp(14), dp(12), dp(14));
+        home.setBackground(roundedGradient(new int[]{Color.WHITE, Color.rgb(250, 252, 250)}, dp(11), Color.rgb(207, 218, 211)));
+        page.addView(home);
+        home.setOnClickListener(v -> showNativeHome());
 
         scroll.addView(page);
         return scroll;
@@ -235,10 +241,13 @@ public class MainActivity extends Activity {
         card.setOrientation(LinearLayout.VERTICAL);
         card.setGravity(Gravity.CENTER_VERTICAL);
         card.setPadding(dp(14), dp(12), dp(10), dp(12));
-        card.setBackground(roundedGradient(new int[]{Color.rgb(17, 43, 78), panel}, dp(17), Color.rgb(36, 72, 113)));
-        TextView icon = text(item.emoji, 22, white, true);
-        TextView title = text(item.title, 14, white, true);
-        TextView subtitle = text(item.subtitle, 11, muted, false);
+        card.setBackground(roundedGradient(new int[]{Color.WHITE, Color.rgb(250, 252, 250)}, dp(17), Color.rgb(207, 218, 211)));
+        card.setElevation(dp(2));
+        View topAccent = new View(this);
+        topAccent.setBackgroundColor(Color.rgb(14, 100, 73));
+        TextView icon = text(item.emoji, 22, Color.rgb(14, 100, 73), true);
+        TextView title = text(item.title, 16, Color.rgb(25, 39, 31), true);
+        TextView subtitle = text(item.subtitle, 11, Color.rgb(95, 112, 101), false);
         LinearLayout.LayoutParams titleParams = new LinearLayout.LayoutParams(-1, -2);
         titleParams.topMargin = dp(5);
         card.addView(icon);
@@ -248,7 +257,14 @@ public class MainActivity extends Activity {
         card.addView(subtitle, subParams);
         card.setClickable(true);
         card.setFocusable(true);
-        card.setOnClickListener(v -> openInApp(item.url));
+        card.setOnClickListener(v -> {
+            if ("help".equals(item.url)) {
+                new android.app.AlertDialog.Builder(this)
+                    .setTitle("ব্যবহারবিধি")
+                    .setMessage("১. তালিকা আপলোড থেকে PDF দিন।\n২. প্রার্থীর প্রোফাইলে নাম, পদ ও প্রতীক সংরক্ষণ করুন।\n৩. ভোটার খুঁজুন থেকে নাম লিখে ভোটার নির্বাচন করুন।\n৪. ৩×৫ বা ৪×৬ ইঞ্চি স্লিপ PNG হিসেবে ডাউনলোড করুন।")
+                    .setPositiveButton("বুঝেছি", null).show();
+            } else openInApp(item.url);
+        });
         return card;
     }
 
