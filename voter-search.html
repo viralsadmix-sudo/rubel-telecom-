@@ -37,8 +37,8 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
   const pointer=await tables.listRows({databaseId:DB,tableId:TABLE,queries:[A.Query.equal('title',[ACTIVE]),A.Query.limit(1)]});
   const activeRow=(pointer.rows||[])[0];if(!activeRow)throw new Error('অ্যাডমিন এখনো কোনো ভোটার তালিকা প্রকাশ করেননি।');
   const active=JSON.parse(activeRow.prompt_content||'{}');
-  const all=await tables.listRows({databaseId:DB,tableId:TABLE,queries:[A.Query.equal('title',[ROW]),A.Query.limit(5000)]});
-  voters=(all.rows||[]).map(r=>{try{return JSON.parse(r.prompt_content||'{}')}catch(e){return null}}).filter(v=>v&&v.importId===active.importId&&v.name&&v.serial);
+  const all=[];for(let offset=0;;offset+=100){const page=await tables.listRows({databaseId:DB,tableId:TABLE,queries:[A.Query.equal('title',[ROW]),A.Query.limit(100),A.Query.offset(offset)]});all.push(...(page.rows||[]));if(!page.rows||page.rows.length<100)break;}
+  voters=all.map(r=>{try{return JSON.parse(r.prompt_content||'{}')}catch(e){return null}}).filter(v=>v&&v.importId===active.importId&&v.name&&v.serial);
   say(voters.length?'তালিকা প্রস্তুত। মোট '+voters.length.toLocaleString('bn-BD')+'টি নাম।':'প্রকাশিত তালিকায় কোনো রেকর্ড পাওয়া যায়নি।');
  }catch(e){say(e.message||'তালিকা লোড করা যায়নি। Appwrite Table-এর public read permission যাচাই করতে হবে।');}
  function render(){
