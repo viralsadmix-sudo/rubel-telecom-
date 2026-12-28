@@ -6,7 +6,7 @@
 /* Admin is intentionally reduced to voter-list and slip controls. */
 #dashboard #refresh,#dashboard #showPrompts,#dashboard #showMovies,#dashboard #showApk,#records,#apkPanel,#moviePanel,#promptPanel{display:none!important}#dashboard .row{align-items:center}#dashboard #showVoters{display:inline-flex;flex:1;min-height:44px;font-size:16px;justify-content:center}#voterPanel{border:1px solid #087a67;box-shadow:0 12px 30px #087a6718}#voterPanel>h2{font-size:23px;color:#087a67}#voterPanel>.card{background:linear-gradient(145deg,#f4fffb,#edf8f5)!important;border-color:#9bd8c4!important}#voterPanel>.card h3{color:#075b49!important}#voterPanel button{border-radius:11px;min-height:42px}#voterPanel input{border-radius:11px}#voterPanel #publishVoters{background:#087a67}
 </style><link rel="stylesheet" href="./rubel-neon.css?v=2">\n</head><body><header><h1>Rubel Telecom</h1><p>মালিকের অ্যাডমিন প্যানেল</p></header><main>
-<section class="card" id="login"><h2>🔐 মালিকের লগইন</h2><p>আপনার Appwrite অ্যাকাউন্টের ইমেইল ও পাসওয়ার্ড দিয়ে লগইন করুন।</p><form id="loginForm"><label for="email">ইমেইল</label><input id="email" type="email" autocomplete="username" required><label for="password">পাসওয়ার্ড</label><input id="password" type="password" autocomplete="current-password" required><div class="row" style="margin-top:14px"><button id="loginBtn" type="submit">লগইন করুন</button></div></form><div id="loginStatus" class="status" role="status" aria-live="polite"></div><p class="muted">পাসওয়ার্ড এই পেজে সংরক্ষণ করা হয় না।</p></section>
+<section class="card" id="login"><h2>🔐 মালিকের লগইন</h2><p>আপনার Appwrite অ্যাকাউন্টের ইমেইল ও পাসওয়ার্ড দিয়ে লগইন করুন।</p><form id="loginForm"><label for="email">ইমেইল</label><input id="email" type="email" autocomplete="username" required><label for="password">পাসওয়ার্ড</label><input id="password" type="password" autocomplete="current-password" required><div class="row" style="margin-top:14px"><button id="loginBtn" type="submit">লগইন করুন</button><button id="forgotPassword" type="button" style="background:#245b4b">পাসওয়ার্ড ভুলে গেছেন?</button></div></form><form id="recoveryForm" class="hidden" style="margin-top:16px"><h3>নতুন পাসওয়ার্ড সেট করুন</h3><label for="newPassword">নতুন পাসওয়ার্ড</label><input id="newPassword" type="password" minlength="8" autocomplete="new-password" required><label for="confirmPassword">পাসওয়ার্ড নিশ্চিত করুন</label><input id="confirmPassword" type="password" minlength="8" autocomplete="new-password" required><button type="submit" id="recoverySubmit">পাসওয়ার্ড পরিবর্তন</button></form><div id="loginStatus" class="status" role="status" aria-live="polite"></div><p class="muted">পাসওয়ার্ড এই পেজে সংরক্ষণ করা হয় না।</p></section>
 <section class="card hidden" id="dashboard"><div class="row"><h2 style="flex:1;margin:0">🗳️ ভোটার স্লিপ ব্যবস্থাপনা</h2><button id="refresh">রিফ্রেশ</button><button id="showPrompts">✨ AI প্রম্পট</button><button id="showMovies">🎬 মুভি লিংক</button><button id="showApk" style="background:#0b7a3e;min-width:180px">📲 APK ডাউনলোড লিংক সেট করুন</button><button id="showVoters" style="background:#087a67">🗳️ PDF আপলোড ও ভোটার তালিকা</button><button id="logout">লগআউট</button></div><div id="dashStatus" class="status" role="status" aria-live="polite"></div><div id="records"></div></section>
 <section class="card hidden" id="voterPanel">
 <h2>🗳️ কেন্দ্রীয় ভোটার তালিকা আপলোড ও যাচাই</h2>
@@ -114,6 +114,42 @@ promptForm.addEventListener('submit',async e=>{
  finally{btn.disabled=false}
 });
 
+
+// Appwrite password recovery: send a reset link to the account email.
+const forgotBtn=document.getElementById('forgotPassword');
+const recoveryForm=document.getElementById('recoveryForm');
+const recoveryParams=new URLSearchParams(window.location.search);
+const recoveryUserId=recoveryParams.get('userId');
+const recoverySecret=recoveryParams.get('secret');
+if(recoveryUserId&&recoverySecret){
+ loginForm.classList.add('hidden');forgotBtn.classList.add('hidden');recoveryForm.classList.remove('hidden');
+ msg(loginStatus,'ইমেইলের রিসেট লিংক যাচাই হয়েছে। নতুন পাসওয়ার্ড দিন।');
+}
+forgotBtn.addEventListener('click',async()=>{
+ const email=document.getElementById('email').value.trim();
+ if(!email){msg(loginStatus,'আগে আপনার Appwrite অ্যাকাউন্টের ইমেইল লিখুন, তারপর “পাসওয়ার্ড ভুলে গেছেন?” চাপুন।',true);document.getElementById('email').focus();return;}
+ forgotBtn.disabled=true;msg(loginStatus,'পাসওয়ার্ড রিসেট লিংক পাঠানো হচ্ছে…');
+ try{
+  const callback=new URL(window.location.href);callback.search='';callback.hash='';
+  await account.createRecovery({email,url:callback.toString()});
+  msg(loginStatus,'অ্যাকাউন্টের ইমেইল থাকলে সেখানে পাসওয়ার্ড রিসেট লিংক পাঠানো হয়েছে। Inbox/Spam দেখুন।');
+ }catch(err){msg(loginStatus,'রিসেট ইমেইল পাঠানো যায়নি: '+niceError(err)+(err&&err.code?' (কোড: '+err.code+')':''),true);}
+ finally{forgotBtn.disabled=false;}
+});
+recoveryForm.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const password=document.getElementById('newPassword').value,confirm=document.getElementById('confirmPassword').value,btn=document.getElementById('recoverySubmit');
+ if(password.length<8){msg(loginStatus,'নতুন পাসওয়ার্ড অন্তত ৮ অক্ষরের হতে হবে।',true);return;}
+ if(password!==confirm){msg(loginStatus,'দুটি পাসওয়ার্ড মিলছে না। আবার লিখুন।',true);return;}
+ btn.disabled=true;msg(loginStatus,'নতুন পাসওয়ার্ড সংরক্ষণ হচ্ছে…');
+ try{
+  await account.updateRecovery({userId:recoveryUserId,secret:recoverySecret,password,passwordAgain:confirm});
+  recoveryForm.classList.add('hidden');loginForm.classList.remove('hidden');forgotBtn.classList.remove('hidden');
+  loginForm.reset();const clean=new URL(window.location.href);clean.search='';clean.hash='';history.replaceState({},'',clean.toString());
+  msg(loginStatus,'পাসওয়ার্ড সফলভাবে পরিবর্তন হয়েছে। এখন নতুন পাসওয়ার্ড দিয়ে লগইন করুন।');
+ }catch(err){msg(loginStatus,'পাসওয়ার্ড পরিবর্তন হয়নি: '+niceError(err)+(err&&err.code?' (কোড: '+err.code+')':''),true);}
+ finally{btn.disabled=false;}
+});
 loginForm.addEventListener('submit',async e=>{
  e.preventDefault();loginBtn.disabled=true;msg(loginStatus,'লগইন হচ্ছে…');
  try{
