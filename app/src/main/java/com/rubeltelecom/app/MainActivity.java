@@ -167,7 +167,7 @@ public class MainActivity extends Activity {
         LinearLayout.LayoutParams headingParams = new LinearLayout.LayoutParams(-1, -2);
         headingParams.topMargin = dp(12);
         hero.addView(heading, headingParams);
-        TextView description = text("ভোটারের নাম ও ক্রমিক নম্বর খুঁজুন এবং প্রার্থীর নাম ও নির্বাচনী মার্কাসহ স্লিপ প্রিন্ট করুন।", 14, muted, false);
+        TextView description = text("PDF থেকে প্রকাশিত ভোটার তালিকায় নাম, ক্রমিক নম্বর ও ঠিকানা খুঁজুন এবং ৩×৫ বা ৪×৬ ইঞ্চির স্লিপ ডাউনলোড করুন।", 14, muted, false);
         description.setGravity(Gravity.CENTER);
         description.setLineSpacing(dp(4), 1.0f);
         LinearLayout.LayoutParams descParams = new LinearLayout.LayoutParams(-1, -2);
