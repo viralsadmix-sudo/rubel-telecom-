@@ -23,17 +23,18 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
 <div class="top"><a href="./index.html">← Rubel Telecom</a><a href="./admin.html">অ্যাডমিন</a></div>
 <section class="card">
 <h1>🔎 ভোটার তালিকা অনুসন্ধান</h1>
-<p class="sub">ভোটারের নাম লিখে তালিকায় থাকা ক্রমিক নম্বর খুঁজুন।</p>
+<p class="sub">PDF থেকে প্রকাশিত তালিকায় নাম লিখে ভোটারের ক্রমিক নম্বর ও ঠিকানা খুঁজুন।</p>
+<label for="slipSize">স্লিপের সাইজ</label><select id="slipSize" style="width:100%;padding:12px;margin:6px 0 14px;border-radius:10px;background:#06172a;color:white;border:1px solid #287a65;font:inherit"><option value="3x5">৩ × ৫ ইঞ্চি</option><option value="4x6">৪ × ৬ ইঞ্চি</option></select>
 <label for="search">ভোটারের নাম অথবা পিতার নাম</label>
 <input id="search" type="search" autocomplete="off" placeholder="ভোটারের নাম বা পিতার নাম লিখুন…" aria-describedby="status">
 <div id="status" class="status" role="status" aria-live="polite">তালিকা লোড হচ্ছে…</div>
 <div id="results" class="results"></div>
-<p class="notice">এই পৃষ্ঠায় শুধু তালিকায় থাকা নাম ও ক্রমিক নম্বর দেখানো হয়। তথ্যের নির্ভুলতা মূল অনুমোদিত ভোটার তালিকার সঙ্গে মিলিয়ে যাচাই করুন। ব্যক্তিগত তথ্যের অপব্যবহার করবেন না।</p>
+<p class="notice">এই পৃষ্ঠায় তালিকায় থাকা নাম, ক্রমিক নম্বর ও ঠিকানা দেখানো হয়। তথ্যের নির্ভুলতা মূল অনুমোদিত ভোটার তালিকার সঙ্গে মিলিয়ে যাচাই করুন। ব্যক্তিগত তথ্যের অপব্যবহার করবেন না।</p>
 </section></main>
 <script src="https://cdn.jsdelivr.net/npm/appwrite@28.3.0"></script>
 <script>
 (async()=>{
- const status=document.getElementById('status'),input=document.getElementById('search'),results=document.getElementById('results');
+ const status=document.getElementById('status'),input=document.getElementById('search'),results=document.getElementById('results'),sizeSelect=document.getElementById('slipSize');
  const A=window.Appwrite,client=new A.Client().setEndpoint('https://nyc.cloud.appwrite.io/v1').setProject('6aceec5b0017856576f7'),tables=new A.TablesDB(client);
  const DB='6acef39300396782af9e',TABLE='6ad1fc8a0021938fb676',ROW='__RT_VOTER__',ACTIVE='__RT_VOTER_ACTIVE__';
  let voters=[],candidateInfo={candidateName:'',candidateSymbol:''};
@@ -50,10 +51,34 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
   const q=input.value.trim().toLocaleLowerCase('bn-BD');results.replaceChildren();
   if(!q){return}
   if(!voters.length){results.innerHTML='<div class="empty">অনুসন্ধানের জন্য তালিকা উপলব্ধ নয়।</div>';return}
-  const matches=voters.filter(v=>String(v.name).toLocaleLowerCase('bn-BD').includes(q)||String(v.fatherName||'').toLocaleLowerCase('bn-BD').includes(q)).slice(0,100);
+  const matches=voters.filter(v=>String(v.name).toLocaleLowerCase('bn-BD').includes(q)||String(v.address||'').toLocaleLowerCase('bn-BD').includes(q)).slice(0,100);
   if(!matches.length){results.innerHTML='<div class="empty">মিল পাওয়া যায়নি। বানান যাচাই করে আবার চেষ্টা করুন।</div>';return}
-  for(const v of matches){const row=document.createElement('div');row.className='item';const name=document.createElement('div');name.className='name';name.textContent=v.name;const serial=document.createElement('div');serial.className='serial';serial.textContent='ভোটার ক্রমিক নম্বর: '+v.serial;const slip=document.createElement('div');slip.className='slip';const head=document.createElement('div');head.className='slip-head';head.textContent='RUBEL TELECOM — ভোটার স্লিপ';const voter=document.createElement('p');voter.textContent='ভোটারের নাম: '+v.name;const father=document.createElement('p');father.textContent='পিতার নাম: '+(v.fatherName||'তথ্য দেওয়া হয়নি');const no=document.createElement('p');no.textContent='ভোটার ক্রমিক নম্বর: '+v.serial;const cand=document.createElement('p');cand.className='candidate';cand.textContent='প্রার্থীর নাম: '+(candidateInfo.candidateName||'অ্যাডমিন সেট করেননি');const symbol=document.createElement('p');symbol.className='symbol';symbol.textContent='নির্বাচনী মার্কা: '+(candidateInfo.candidateSymbol||'অ্যাডমিন সেট করেননি');const print=document.createElement('button');print.type='button';print.textContent='স্লিপ প্রিন্ট করুন';print.addEventListener('click',()=>{document.querySelectorAll('.item').forEach(x=>x.style.display='none');row.style.display='block';window.print();document.querySelectorAll('.item').forEach(x=>x.style.display='')});slip.append(head,voter,father,no,cand,symbol,print);row.append(name,serial,slip);results.append(row)}
+  for(const v of matches){
+   const row=document.createElement('div');row.className='item';
+   const name=document.createElement('div');name.className='name';name.textContent=v.name;
+   const serial=document.createElement('div');serial.className='serial';serial.textContent='ক্রমিক নম্বর: '+v.serial;
+   const slip=document.createElement('div');slip.className='slip';
+   const head=document.createElement('div');head.className='slip-head';head.textContent='ভোটার স্লিপ';
+   const voter=document.createElement('p');voter.textContent='নাম: '+v.name;
+   const no=document.createElement('p');no.textContent='ক্রমিক নম্বর: '+v.serial;
+   const address=document.createElement('p');address.textContent='ঠিকানা: '+(v.address||'তথ্য পাওয়া যায়নি');
+   const download=document.createElement('button');download.type='button';download.textContent='⬇️ স্লিপ ডাউনলোড';download.addEventListener('click',()=>downloadSlip(v));
+   slip.append(head,voter,no,address,download);row.append(name,serial,slip);results.append(row)
+  }
   if(matches.length===100)say('প্রথম ১০০টি মিল দেখানো হয়েছে। আরও নির্দিষ্ট নাম লিখুন।');else say('মোট '+matches.length.toLocaleString('bn-BD')+'টি মিল পাওয়া গেছে।');
+ }
+
+ function downloadSlip(v){
+  const [w,h]=sizeSelect.value==='4x6'?[1200,1800]:[900,1500],canvas=document.createElement('canvas');
+  canvas.width=w;canvas.height=h;const ctx=canvas.getContext('2d'),pad=Math.round(w*.07);
+  ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);ctx.strokeStyle='#075b43';ctx.lineWidth=Math.max(8,w*.008);ctx.strokeRect(18,18,w-36,h-36);
+  ctx.fillStyle='#075b43';ctx.fillRect(20,20,w-40,Math.round(h*.2));
+  ctx.textAlign='center';ctx.fillStyle='#fff';ctx.font='bold '+Math.round(w*.065)+'px sans-serif';ctx.fillText('ভোটার স্লিপ',w/2,Math.round(h*.12));
+  ctx.textAlign='left';ctx.fillStyle='#173b30';let y=Math.round(h*.32),fs=Math.round(w*.048),line=Math.round(fs*1.9);ctx.font='bold '+fs+'px sans-serif';
+  const entries=[['ক্রমিক নম্বর',v.serial],['নাম',v.name],['ঠিকানা',v.address||'তথ্য পাওয়া যায়নি']];
+  for(const [label,value] of entries){ctx.fillStyle='#087653';ctx.fillText(label+':',pad,y);y+=line;ctx.fillStyle='#172b25';ctx.font=fs+'px sans-serif';const words=String(value||'').split(/\\s+/);let lineText='';for(const word of words){const test=lineText?lineText+' '+word:word;if(ctx.measureText(test).width>w-2*pad){ctx.fillText(lineText,pad,y);y+=line;lineText=word;}else lineText=test;}if(lineText)ctx.fillText(lineText,pad,y);y+=line*1.5;ctx.font='bold '+fs+'px sans-serif';}
+  ctx.textAlign='center';ctx.fillStyle='#58766a';ctx.font=Math.round(w*.025)+'px sans-serif';ctx.fillText('Rubel Telecom',w/2,h-Math.round(h*.06));
+  const a=document.createElement('a');a.download='voter-slip-'+String(v.serial||'').replace(/[^0-9০-৯]/g,'')+'.png';a.href=canvas.toDataURL('image/png');a.click();
  }
  input.addEventListener('input',render);
 })();
