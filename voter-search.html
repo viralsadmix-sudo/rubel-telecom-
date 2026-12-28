@@ -16,7 +16,6 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
 .slip-head{font-weight:900;color:#9affd9;text-align:center;border-bottom:1px solid #21644c;padding-bottom:6px}
 .slip p{margin:5px 0}.slip .candidate{font-weight:800;color:#fff}.slip .symbol{font-size:18px;color:#7fffe0;font-weight:900}
 .slip button{margin-top:8px;border:0;border-radius:8px;padding:8px 12px;background:#00b982;color:#001b12;font-weight:900}
-@media print{body{background:#fff;color:#111}.top,.sub,#search,#status,.notice,.slip button{display:none!important}main{width:100%;margin:0}.card{box-shadow:none;border:0;background:#fff;color:#111}.results{display:block}.item{display:block;break-inside:avoid;border:1px solid #555;background:#fff;color:#111;margin:0 0 10px}.name,.serial{color:#111}.slip{background:#fff;color:#111;border:1px dashed #333}.slip-head,.slip .candidate,.slip .symbol{color:#111}}
 </style>
 </head>
 <body><main>
@@ -25,8 +24,8 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
 <h1>🔎 ভোটার তালিকা অনুসন্ধান</h1>
 <p class="sub">PDF থেকে প্রকাশিত তালিকায় নাম লিখে ভোটারের ক্রমিক নম্বর ও ঠিকানা খুঁজুন।</p>
 <label for="slipSize">স্লিপের সাইজ</label><select id="slipSize" style="width:100%;padding:12px;margin:6px 0 14px;border-radius:10px;background:#06172a;color:white;border:1px solid #287a65;font:inherit"><option value="3x5">৩ × ৫ ইঞ্চি</option><option value="4x6">৪ × ৬ ইঞ্চি</option></select>
-<label for="search">ভোটারের নাম অথবা পিতার নাম</label>
-<input id="search" type="search" autocomplete="off" placeholder="ভোটারের নাম বা পিতার নাম লিখুন…" aria-describedby="status">
+<label for="search">ভোটারের নাম</label>
+<input id="search" type="search" autocomplete="off" placeholder="ভোটারের নাম লিখুন…" aria-describedby="status">
 <div id="status" class="status" role="status" aria-live="polite">তালিকা লোড হচ্ছে…</div>
 <div id="results" class="results"></div>
 <p class="notice">এই পৃষ্ঠায় তালিকায় থাকা নাম, ক্রমিক নম্বর ও ঠিকানা দেখানো হয়। তথ্যের নির্ভুলতা মূল অনুমোদিত ভোটার তালিকার সঙ্গে মিলিয়ে যাচাই করুন। ব্যক্তিগত তথ্যের অপব্যবহার করবেন না।</p>
@@ -51,7 +50,7 @@ input{width:100%;padding:15px;border-radius:12px;border:1px solid #287a65;backgr
   const q=input.value.trim().toLocaleLowerCase('bn-BD');results.replaceChildren();
   if(!q){return}
   if(!voters.length){results.innerHTML='<div class="empty">অনুসন্ধানের জন্য তালিকা উপলব্ধ নয়।</div>';return}
-  const matches=voters.filter(v=>String(v.name).toLocaleLowerCase('bn-BD').includes(q)||String(v.address||'').toLocaleLowerCase('bn-BD').includes(q)).slice(0,100);
+  const matches=voters.filter(v=>String(v.name).toLocaleLowerCase('bn-BD').includes(q)).slice(0,100);
   if(!matches.length){results.innerHTML='<div class="empty">মিল পাওয়া যায়নি। বানান যাচাই করে আবার চেষ্টা করুন।</div>';return}
   for(const v of matches){
    const row=document.createElement('div');row.className='item';
