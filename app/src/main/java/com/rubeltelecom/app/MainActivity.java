@@ -134,105 +134,67 @@ public class MainActivity extends Activity {
 
         LinearLayout page = new LinearLayout(this);
         page.setOrientation(LinearLayout.VERTICAL);
-        page.setPadding(dp(18), dp(22), dp(18), dp(24));
+        page.setGravity(Gravity.CENTER_HORIZONTAL);
+        page.setPadding(dp(20), dp(36), dp(20), dp(28));
 
         LinearLayout brandRow = new LinearLayout(this);
-        brandRow.setGravity(Gravity.CENTER_VERTICAL);
+        brandRow.setGravity(Gravity.CENTER);
         brandRow.setOrientation(LinearLayout.HORIZONTAL);
-
         ImageView logo = new ImageView(this);
         logo.setImageResource(R.drawable.ic_launcher);
         logo.setScaleType(ImageView.ScaleType.FIT_CENTER);
         brandRow.addView(logo, new LinearLayout.LayoutParams(dp(58), dp(58)));
-
-        LinearLayout brandText = new LinearLayout(this);
-        brandText.setOrientation(LinearLayout.VERTICAL);
-        brandText.setPadding(dp(12), 0, 0, 0);
-        TextView name = text("Rubel Telecom", 23, white, true);
-        TextView tagline = text("আপনার বিশ্বস্ত ডিজিটাল সেবা কেন্দ্র", 12, muted, false);
-        brandText.addView(name);
-        brandText.addView(tagline);
-        brandRow.addView(brandText, new LinearLayout.LayoutParams(0, -2, 1));
+        TextView name = text("Rubel Telecom", 24, white, true);
+        LinearLayout.LayoutParams nameParams = new LinearLayout.LayoutParams(-2, -2);
+        nameParams.leftMargin = dp(12);
+        brandRow.addView(name, nameParams);
         page.addView(brandRow);
 
         LinearLayout hero = new LinearLayout(this);
         hero.setOrientation(LinearLayout.VERTICAL);
-        hero.setPadding(dp(20), dp(21), dp(20), dp(20));
-        hero.setBackground(roundedGradient(new int[]{Color.rgb(15, 54, 101), Color.rgb(8, 26, 53)}, dp(22), Color.rgb(36, 108, 166)));
+        hero.setGravity(Gravity.CENTER_HORIZONTAL);
+        hero.setPadding(dp(22), dp(30), dp(22), dp(28));
+        hero.setBackground(roundedGradient(new int[]{Color.rgb(10, 61, 66), Color.rgb(8, 26, 53)}, dp(24), Color.rgb(0, 210, 175)));
         LinearLayout.LayoutParams heroParams = new LinearLayout.LayoutParams(-1, -2);
-        heroParams.topMargin = dp(22);
+        heroParams.topMargin = dp(34);
         page.addView(hero, heroParams);
 
-        TextView chip = text("●  RUBEL TELECOM • DIGITAL SERVICES", 10, Color.rgb(151, 239, 255), true);
-        hero.addView(chip);
-        TextView heading = text("সব ডিজিটাল সেবা\nএখন এক অ্যাপে", 27, white, true);
-        heading.setLineSpacing(dp(2), 1.0f);
+        TextView icon = text("🗳️", 48, white, true);
+        icon.setGravity(Gravity.CENTER);
+        hero.addView(icon);
+        TextView heading = text("ভোটার স্লিপ সিস্টেম", 25, white, true);
+        heading.setGravity(Gravity.CENTER);
         LinearLayout.LayoutParams headingParams = new LinearLayout.LayoutParams(-1, -2);
         headingParams.topMargin = dp(12);
         hero.addView(heading, headingParams);
-        TextView description = text("ছবি ও ডকুমেন্ট জমা দিন, AI প্রম্পট দেখুন, চাকরি ও দরকারি লিংক খুলুন—সহজেই।", 14, muted, false);
-        description.setLineSpacing(dp(3), 1.0f);
+        TextView description = text("ভোটারের নাম ও ক্রমিক নম্বর খুঁজুন এবং প্রার্থীর নাম ও নির্বাচনী মার্কাসহ স্লিপ প্রিন্ট করুন।", 14, muted, false);
+        description.setGravity(Gravity.CENTER);
+        description.setLineSpacing(dp(4), 1.0f);
         LinearLayout.LayoutParams descParams = new LinearLayout.LayoutParams(-1, -2);
-        descParams.topMargin = dp(8);
+        descParams.topMargin = dp(9);
         hero.addView(description, descParams);
-        TextView primary = text("📷   ছবি / ডকুমেন্ট জমা দিন", 15, Color.WHITE, true);
+
+        TextView primary = text("🔎   ভোটার তালিকা খুলুন", 17, Color.WHITE, true);
         primary.setGravity(Gravity.CENTER);
-        primary.setPadding(dp(12), dp(13), dp(12), dp(13));
-        primary.setBackground(roundedGradient(new int[]{blue, cyan}, dp(13), Color.rgb(77, 220, 255)));
-        primary.setOnClickListener(v -> openInApp(BASE_URL + "customer.html"));
+        primary.setPadding(dp(14), dp(16), dp(14), dp(16));
+        primary.setBackground(roundedGradient(new int[]{blue, cyan}, dp(14), Color.rgb(77, 220, 255)));
+        primary.setOnClickListener(v -> openInApp(BASE_URL + "voter-search.html"));
         LinearLayout.LayoutParams primaryParams = new LinearLayout.LayoutParams(-1, -2);
-        primaryParams.topMargin = dp(16);
+        primaryParams.topMargin = dp(22);
         hero.addView(primary, primaryParams);
 
-        TextView section = text("আপনার প্রয়োজনীয় সেবা", 19, white, true);
-        LinearLayout.LayoutParams sectionParams = new LinearLayout.LayoutParams(-1, -2);
-        sectionParams.topMargin = dp(25);
-        sectionParams.bottomMargin = dp(12);
-        page.addView(section, sectionParams);
+        TextView admin = text("⚙️   অ্যাডমিন: তালিকা ও প্রার্থীর তথ্য পরিচালনা", 14, Color.rgb(151, 239, 255), true);
+        admin.setGravity(Gravity.CENTER);
+        admin.setPadding(dp(12), dp(16), dp(12), dp(12));
+        admin.setOnClickListener(v -> openInApp(BASE_URL + "admin.html"));
+        LinearLayout.LayoutParams adminParams = new LinearLayout.LayoutParams(-1, -2);
+        adminParams.topMargin = dp(12);
+        hero.addView(admin, adminParams);
 
-        addTileRow(page,
-            tile("✨", "AI প্রম্পট", "ছবির জন্য প্রম্পট", BASE_URL + "#ai"),
-            tile("🪄", "ফটো HD / Enhance", "ছবি পরিষ্কার করুন", BASE_URL + "#enhance"));
-        addTileRow(page,
-            tile("💼", "চাকরির খবর", "চাকরি ও আবেদন", BASE_URL + "#jobs"),
-            tile("🎬", "মুভি ও সিরিজ", "ভিডিও লিংক", BASE_URL + "#movies"));
-        addTileRow(page,
-            tile("🏏", "T Sports Live", "ক্রিকেট লাইভ পেজ", BASE_URL + "tsports.html"),
-            tile("📲", "APK / অ্যাপ", "অ্যাপ ডাউনলোড", BASE_URL + "#app-download"));
-        addTileRow(page,
-            tile("🛍️", "দোকানের সেবা", "সেবা ও তথ্য", BASE_URL + "#shop-services"),
-            tile("☎️", "যোগাযোগ", "ফোন ও ঠিকানা", BASE_URL + "contact.html"));
-        addTileRow(page,
-            tile("🔐", "অ্যাডমিন প্যানেল", "মালিকের লগইন", BASE_URL + "admin.html"),
-            tile("🌐", "ওয়েবসাইট খুলুন", "সম্পূর্ণ ওয়েবসাইট", BASE_URL + "#home"));
-
-        addTileRow(page,
-            tile("🗳️", "ভোটার তালিকা", "নাম ও ক্রমিক নম্বর খুঁজুন", BASE_URL + "voter-search.html"),
-            tile("🎙️", "সাব্বির ভয়েস", "বাংলায় কথা বলুন", "sabbir://open"));
-
-        addTileRow(page,
-            tile("🧭", "সেবা খুঁজুন", "ওয়েবসাইটের সেবা", BASE_URL + "#home"),
-            tile("📷", "ছবি / ডকুমেন্ট", "কাস্টমার জমা", BASE_URL + "customer.html"));
-
-        LinearLayout footer = new LinearLayout(this);
-        footer.setOrientation(LinearLayout.VERTICAL);
+        TextView footer = text("শুধু ভোটার তালিকা ও স্লিপের প্রয়োজনীয় সুবিধা", 12, muted, false);
         footer.setGravity(Gravity.CENTER);
-        footer.setPadding(dp(12), dp(18), dp(12), dp(8));
-        TextView phone = text("📞 01784904304", 14, Color.rgb(131, 225, 255), true);
-        phone.setGravity(Gravity.CENTER);
-        footer.addView(phone);
-        TextView address = text("Nandina Khondkar Bazar, Gaibandha Sadar, Gaibandha", 11, muted, false);
-        address.setGravity(Gravity.CENTER);
-        LinearLayout.LayoutParams addressParams = new LinearLayout.LayoutParams(-1, -2);
-        addressParams.topMargin = dp(5);
-        footer.addView(address, addressParams);
-        TextView copyright = text("Rubel Telecom • আপনার সেবায়", 11, Color.rgb(115, 143, 180), false);
-        copyright.setGravity(Gravity.CENTER);
-        LinearLayout.LayoutParams copyParams = new LinearLayout.LayoutParams(-1, -2);
-        copyParams.topMargin = dp(9);
-        footer.addView(copyright, copyParams);
         LinearLayout.LayoutParams footerParams = new LinearLayout.LayoutParams(-1, -2);
-        footerParams.topMargin = dp(10);
+        footerParams.topMargin = dp(22);
         page.addView(footer, footerParams);
 
         scroll.addView(page);
