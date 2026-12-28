@@ -1,6 +1,6 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-27T22:14:45+00:00",
+  "updatedAt": "2026-12-28T06:23:53+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
@@ -284,24 +284,6 @@
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "মালী",
-      "openings": "02",
-      "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://biwta.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15860"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "তোপাষ",
-      "openings": "19",
-      "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://biwta.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15859"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
       "title": "লস্কর",
       "openings": "18",
       "deadline": "2027-01-20T11:00:00.000Z",
@@ -338,6 +320,15 @@
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
+      "title": "মালী",
+      "openings": "02",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://biwta.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15860"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
       "title": "মার্কম্যান",
       "openings": "21",
       "deadline": "2027-01-20T11:00:00.000Z",
@@ -371,6 +362,15 @@
       "url": "https://biwta.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15848"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
+      "title": "তোপাষ",
+      "openings": "19",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://biwta.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15859"
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
@@ -461,6 +461,24 @@
       "url": "https://mbcmlp.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15877"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
+      "title": "নিরাপত্তা প্রহরী",
+      "openings": "124",
+      "deadline": "2027-01-28T11:00:00.000Z",
+      "url": "https://biwtc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15885"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন করপোরেশন",
+      "title": "গাড়ি চালক",
+      "openings": "08",
+      "deadline": "2027-01-28T11:00:00.000Z",
+      "url": "https://biwtc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15884"
     },
     {
       "organization": "জেলা পরিষদ জয়পুরহাট",
