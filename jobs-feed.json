@@ -1,6 +1,6 @@
 {
   "source": "https://alljobs.teletalk.com.bd/bn/",
-  "updatedAt": "2026-12-28T22:25:15+00:00",
+  "updatedAt": "2026-12-29T07:02:09+00:00",
   "note": "Active government jobs from the official Teletalk Alljobs API. Open the official listing to verify details, eligibility, fees and deadline.",
   "jobs": [
     {
@@ -56,24 +56,6 @@
       "url": "https://gsb.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15802"
-    },
-    {
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "title": "ভূপদার্থিক সহকারী",
-      "openings": "01",
-      "deadline": "2027-01-06T11:00:00.000Z",
-      "url": "https://gsb.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15801"
-    },
-    {
-      "organization": "Geological Survey of Bangladesh (GSB)",
-      "title": "পরীক্ষাগার সহকারী",
-      "openings": "01",
-      "deadline": "2027-01-06T11:00:00.000Z",
-      "url": "https://gsb.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15799"
     },
     {
       "organization": "Ministry of Religious Affairs (MORA)",
@@ -140,6 +122,15 @@
     },
     {
       "organization": "বন অধিদপ্তর",
+      "title": "সাঁটমুদ্রাক্ষরিক কাম-কম্পিউটার অপারেটর",
+      "openings": "16",
+      "deadline": "2027-01-14T11:00:00.000Z",
+      "url": "https://ccffd.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15869"
+    },
+    {
+      "organization": "বন অধিদপ্তর",
       "title": "সার্ভেয়ার",
       "openings": "08",
       "deadline": "2027-01-14T11:00:00.000Z",
@@ -155,24 +146,6 @@
       "url": "https://ccffd.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15870"
-    },
-    {
-      "organization": "বন অধিদপ্তর",
-      "title": "সাঁটমুদ্রাক্ষরিক কাম-কম্পিউটার অপারেটর",
-      "openings": "16",
-      "deadline": "2027-01-14T11:00:00.000Z",
-      "url": "https://ccffd.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15869"
-    },
-    {
-      "organization": "পুলিশ সুপারের কার্যালয় মানিকগঞ্জ",
-      "title": "অফিস সহায়ক",
-      "openings": "01",
-      "deadline": "2027-01-16T11:00:00.000Z",
-      "url": "https://spmanikganj.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15780"
     },
     {
       "organization": "Magura District (DCMAGURA)",
@@ -211,13 +184,103 @@
       "jobId": "15835"
     },
     {
-      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
-      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
-      "openings": "03",
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "কার্য সহকারী",
+      "openings": "27",
       "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://djmu.teletalk.com.bd/",
+      "url": "https://dscc.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15845"
+      "jobId": "15896"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "ক্যাটালগার(পাঠাগার)",
+      "openings": "02",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15895"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "গ্রহণ ও বিতরণ সহকারী",
+      "openings": "07",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15894"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "হিসাব সহকারী",
+      "openings": "12",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15893"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "40",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15892"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "কেয়ারটেকার",
+      "openings": "8",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15891"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "রেন্ট অ্যাসিস্ট্যান্ট",
+      "openings": "12",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15890"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "লেজার কিপার",
+      "openings": "20",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15889"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "লাইসেন্স ও বিজ্ঞাপন সুপারভাইজার",
+      "openings": "10",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15888"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "রেভিনিউ সুপারভাইজার",
+      "openings": "27",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15887"
+    },
+    {
+      "organization": "Dhaka South City Corporation (DSCC)",
+      "title": "উপকর কর্মকর্তা",
+      "openings": "07",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://dscc.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15886"
     },
     {
       "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
@@ -227,6 +290,15 @@
       "url": "https://djmu.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15847"
+    },
+    {
+      "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
+      "title": "অফিস সহকারী-কাম-কম্পিউটার মুদ্রাক্ষরিক",
+      "openings": "03",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://djmu.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15845"
     },
     {
       "organization": "জুলাই গণঅভ্যুত্থান অধিদপ্তর",
@@ -257,39 +329,21 @@
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "প্রশিক্ষক (ড্রেজার)",
-      "openings": "01",
+      "title": "মালী",
+      "openings": "02",
       "deadline": "2027-01-20T11:00:00.000Z",
       "url": "https://biwta.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15863"
+      "jobId": "15860"
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "প্রশিক্ষক (ইঞ্জিন)",
-      "openings": "01",
+      "title": "মার্কম্যান",
+      "openings": "21",
       "deadline": "2027-01-20T11:00:00.000Z",
       "url": "https://biwta.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15862"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "উর্ধ্বতন প্রশিক্ষক (ইঞ্জিন)",
-      "openings": "01",
-      "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://biwta.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15861"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "লস্কর",
-      "openings": "18",
-      "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://biwta.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15856"
+      "jobId": "15857"
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
@@ -320,24 +374,6 @@
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "মালী",
-      "openings": "02",
-      "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://biwta.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15860"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "মার্কম্যান",
-      "openings": "21",
-      "deadline": "2027-01-20T11:00:00.000Z",
-      "url": "https://biwta.teletalk.com.bd/",
-      "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15857"
-    },
-    {
-      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
       "title": "সহকারী নৌ-স্থপতি এবং প্রকল্প কর্মকর্তা",
       "openings": "02",
       "deadline": "2027-01-20T11:00:00.000Z",
@@ -356,12 +392,30 @@
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
-      "title": "সহকারী পরিচালক/তৎসম",
-      "openings": "06",
+      "title": "প্রশিক্ষক (ড্রেজার)",
+      "openings": "01",
       "deadline": "2027-01-20T11:00:00.000Z",
       "url": "https://biwta.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
-      "jobId": "15848"
+      "jobId": "15863"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
+      "title": "প্রশিক্ষক (ইঞ্জিন)",
+      "openings": "01",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://biwta.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15862"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
+      "title": "উর্ধ্বতন প্রশিক্ষক (ইঞ্জিন)",
+      "openings": "01",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://biwta.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15861"
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
@@ -383,6 +437,15 @@
     },
     {
       "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
+      "title": "লস্কর",
+      "openings": "18",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://biwta.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15856"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
       "title": "গ্রীজার",
       "openings": "34",
       "deadline": "2027-01-20T11:00:00.000Z",
@@ -398,6 +461,15 @@
       "url": "https://biwta.teletalk.com.bd/",
       "source": "https://alljobs.teletalk.com.bd/bn/",
       "jobId": "15854"
+    },
+    {
+      "organization": "বাংলাদেশ অভ্যন্তরীণ নৌ-পরিবহন কর্তৃপক্ষ",
+      "title": "সহকারী পরিচালক/তৎসম",
+      "openings": "06",
+      "deadline": "2027-01-20T11:00:00.000Z",
+      "url": "https://biwta.teletalk.com.bd/",
+      "source": "https://alljobs.teletalk.com.bd/bn/",
+      "jobId": "15848"
     },
     {
       "organization": "Mosque Based Child and Mass Literacy Program( MBCMLP)",
